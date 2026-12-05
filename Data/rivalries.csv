@@ -1,7 +1,12 @@
 team_id,team_name,rival_team,rival_team_id
+0,Audax Italiano,Unión Española,20
 0,Audax Italiano,Palestino,11
+1,Cobresal,Cobreloa,23
 2,Colo-Colo,Universidad de Chile,14
 2,Colo-Colo,Universidad Católica,13
+2,Colo-Colo,Cobreloa,23
+7,Everton,Santiago Wanderers,19
+11,Palestino,Unión Española,20
 11,Palestino,Audax Italiano,0
 13,Universidad Católica,Universidad de Chile,14
 13,Universidad Católica,Colo-Colo,2

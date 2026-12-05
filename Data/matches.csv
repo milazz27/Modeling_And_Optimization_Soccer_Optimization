@@ -1,0 +1,1538 @@
+,id,matchDate,Season,homeTeam,awayTeam,homeTeamGoals,awayTeamGoals,away_team_id,home_team_id,homeTeamWin
+0,105640,07-12-25 22:00,2025,Colo-Colo,Audax Italiano,1,2,0,2,0
+1,105641,07-12-25 22:00,2025,Ñublense,Cobresal,5,0,1,9,1
+2,105642,06-12-25 22:00,2025,Coquimbo Unido,Unión Española,4,2,20,3,1
+3,105643,06-12-25 22:00,2025,Deportes Iquique,Universidad de Chile,2,3,14,18,0
+4,105644,06-12-25 22:00,2025,Deportes Limache,Deportes La Serena,1,0,5,6,1
+5,105645,06-12-25 22:00,2025,O'Higgins,Everton,1,0,7,10,1
+6,105646,06-12-25 22:00,2025,Universidad Católica,Unión La Calera,2,1,12,13,1
+7,105647,06-12-25 00:00,2025,Palestino,Huachipato,2,2,8,11,
+8,105648,02-12-25 22:00,2025,Universidad de Chile,Coquimbo Unido,1,1,3,14,
+9,105649,02-12-25 00:00,2025,Audax Italiano,Ñublense,1,0,9,0,1
+10,105650,30-11-25 22:00,2025,Everton,Deportes Iquique,0,1,18,7,0
+11,105651,30-11-25 22:00,2025,Unión Española,O'Higgins,2,4,10,20,0
+12,105652,30-11-25 22:00,2025,Unión La Calera,Deportes Limache,0,1,6,12,0
+13,105653,29-11-25 22:00,2025,Deportes La Serena,Palestino,0,3,11,5,0
+14,105654,29-11-25 16:00,2025,Huachipato,Universidad Católica,0,0,13,8,
+15,105655,28-11-25 22:30,2025,Cobresal,Colo-Colo,3,0,2,1,1
+16,105656,25-11-25 00:00,2025,Ñublense,Huachipato,0,1,8,9,0
+17,105657,24-11-25 00:30,2025,Colo-Colo,Unión La Calera,4,1,12,2,1
+18,105658,23-11-25 22:00,2025,O'Higgins,Universidad de Chile,0,1,14,10,0
+19,105659,23-11-25 00:30,2025,Universidad Católica,Palestino,2,1,11,13,1
+20,105660,22-11-25 22:00,2025,Coquimbo Unido,Deportes La Serena,2,1,5,3,1
+21,105661,22-11-25 00:00,2025,Audax Italiano,Everton,2,0,7,0,1
+22,105662,22-11-25 00:00,2025,Deportes Iquique,Cobresal,2,1,1,18,1
+23,105663,22-11-25 00:00,2025,Deportes Limache,Unión Española,1,0,20,6,1
+24,105664,10-11-25 00:00,2025,Cobresal,Everton,1,2,7,1,0
+25,105665,09-11-25 21:30,2025,Universidad de Chile,Deportes Limache,4,3,6,14,1
+26,105666,09-11-25 19:00,2025,Huachipato,Audax Italiano,2,1,0,8,1
+27,105667,09-11-25 00:30,2025,O'Higgins,Ñublense,4,2,9,10,1
+28,105668,08-11-25 21:30,2025,Palestino,Coquimbo Unido,1,2,3,11,0
+29,105669,08-11-25 19:00,2025,Unión Española,Colo-Colo,1,2,2,20,0
+30,105670,08-11-25 16:30,2025,Deportes La Serena,Universidad Católica,0,1,13,5,0
+31,105671,08-11-25 00:00,2025,Unión La Calera,Deportes Iquique,1,2,18,12,0
+32,105672,05-11-25 21:30,2025,Universidad de Chile,Everton,2,0,7,14,1
+33,105673,03-11-25 23:00,2025,Palestino,Deportes Limache,2,1,6,11,1
+34,105674,03-11-25 00:30,2025,Everton,Unión Española,0,0,20,7,
+35,105675,02-11-25 21:30,2025,Coquimbo Unido,Unión La Calera,2,0,12,3,1
+36,105676,02-11-25 21:30,2025,Universidad Católica,O'Higgins,0,2,10,13,0
+37,105677,02-11-25 16:30,2025,Huachipato,Universidad de Chile,1,0,14,8,1
+38,105678,01-11-25 22:00,2025,Ñublense,Colo-Colo,0,1,2,9,0
+39,105679,31-10-25 21:30,2025,Deportes Iquique,Deportes La Serena,1,2,5,18,0
+40,105680,31-10-25 19:00,2025,Audax Italiano,Cobresal,1,2,1,0,0
+41,105681,27-10-25 22:00,2025,Colo-Colo,Deportes Limache,2,2,6,2,
+42,105682,26-10-25 22:30,2025,O'Higgins,Coquimbo Unido,0,1,3,10,0
+43,105683,26-10-25 22:30,2025,Unión La Calera,Ñublense,3,0,9,12,1
+44,105684,26-10-25 20:00,2025,Cobresal,Unión Española,1,0,20,1,1
+45,105685,26-10-25 16:30,2025,Universidad Católica,Universidad de Chile,1,0,14,13,1
+46,105686,25-10-25 22:30,2025,Huachipato,Deportes Iquique,1,1,18,8,
+47,105687,25-10-25 20:00,2025,Deportes La Serena,Audax Italiano,2,1,0,5,1
+48,105688,24-10-25 22:00,2025,Palestino,Everton,2,1,7,11,1
+49,105689,19-10-25 20:00,2025,Everton,Universidad Católica,0,3,13,7,0
+50,105690,19-10-25 17:30,2025,Coquimbo Unido,Colo-Colo,1,0,2,3,1
+51,105691,18-10-25 22:30,2025,Deportes Limache,Cobresal,2,0,1,6,1
+52,105692,18-10-25 20:00,2025,Deportes La Serena,Ñublense,1,1,9,5,
+53,105693,18-10-25 01:30,2025,Deportes Iquique,O'Higgins,2,3,10,18,0
+54,105694,17-10-25 23:00,2025,Audax Italiano,Unión La Calera,4,3,12,0,1
+55,105695,13-10-25 21:00,2025,Universidad de Chile,Palestino,2,1,11,14,1
+56,105696,12-10-25 17:00,2025,Unión Española,Huachipato,4,2,8,20,1
+57,105697,10-10-25 01:30,2025,Universidad Católica,Ñublense,1,0,9,13,1
+58,105698,28-09-25 20:00,2025,Deportes La Serena,Universidad de Chile,1,1,14,5,
+59,105699,27-09-25 00:00,2025,Colo-Colo,Deportes Iquique,4,0,18,2,1
+60,105700,14-09-25 01:00,2025,Deportes Limache,Universidad Católica,0,1,13,6,0
+61,105701,13-09-25 22:30,2025,Cobresal,Huachipato,3,2,8,1,1
+62,105702,13-09-25 20:00,2025,Palestino,O'Higgins,1,2,10,11,0
+63,105703,13-09-25 17:30,2025,Unión Española,Audax Italiano,3,4,0,20,0
+64,105704,13-09-25 01:30,2025,Unión La Calera,Everton,1,0,7,12,1
+65,105705,12-09-25 23:00,2025,Coquimbo Unido,Ñublense,2,1,9,3,1
+66,105706,07-09-25 20:00,2025,Cobresal,Palestino,2,1,11,1,1
+67,105707,01-09-25 00:30,2025,Ñublense,Unión Española,1,2,20,9,0
+68,105708,31-08-25 21:00,2025,Colo-Colo,Universidad de Chile,1,0,14,2,1
+69,105709,31-08-25 02:00,2025,Deportes Iquique,Deportes Limache,2,1,6,18,1
+70,105710,30-08-25 23:30,2025,Universidad Católica,Cobresal,2,1,1,13,1
+71,105711,30-08-25 21:00,2025,O'Higgins,Audax Italiano,3,2,0,10,1
+72,105712,30-08-25 18:30,2025,Huachipato,Coquimbo Unido,0,1,3,8,0
+73,105713,30-08-25 01:00,2025,Unión La Calera,Palestino,1,2,11,12,0
+74,105714,29-08-25 01:00,2025,Everton,Deportes La Serena,3,1,5,7,1
+75,105715,24-08-25 23:30,2025,Deportes Iquique,Ñublense,0,2,9,18,0
+76,105716,24-08-25 18:30,2025,Deportes La Serena,Huachipato,0,2,8,5,0
+77,105717,24-08-25 02:00,2025,Universidad Católica,Unión Española,2,0,20,13,1
+78,105718,23-08-25 23:30,2025,Audax Italiano,Coquimbo Unido,0,1,3,0,0
+79,105719,23-08-25 21:00,2025,Cobresal,Unión La Calera,1,0,12,1,1
+80,105720,23-08-25 02:30,2025,Deportes Limache,O'Higgins,2,2,10,6,
+81,105721,22-08-25 21:00,2025,Palestino,Colo-Colo,0,0,2,11,
+82,105722,17-08-25 23:30,2025,Coquimbo Unido,Everton,2,1,7,3,1
+83,105723,17-08-25 21:00,2025,Huachipato,Deportes Limache,4,0,6,8,1
+84,105724,17-08-25 18:30,2025,Universidad de Chile,Audax Italiano,1,3,0,14,0
+85,105725,17-08-25 00:30,2025,O'Higgins,Cobresal,1,0,1,10,1
+86,105726,16-08-25 21:00,2025,Colo-Colo,Universidad Católica,1,4,13,2,0
+87,105727,16-08-25 18:00,2025,Ñublense,Palestino,1,0,11,9,1
+88,105728,16-08-25 02:00,2025,Unión La Calera,Deportes La Serena,1,1,5,12,
+89,105729,15-08-25 21:00,2025,Unión Española,Deportes Iquique,2,2,18,20,
+90,105730,12-08-25 01:00,2025,Deportes Limache,Audax Italiano,4,0,0,6,1
+91,105731,10-08-25 21:00,2025,Cobresal,Coquimbo Unido,1,2,3,1,0
+92,105732,10-08-25 18:30,2025,Everton,Colo-Colo,1,1,2,7,
+93,105733,09-08-25 23:30,2025,Deportes La Serena,O'Higgins,3,3,10,5,
+94,105734,09-08-25 21:00,2025,Universidad de Chile,Unión Española,4,1,20,14,1
+95,105735,09-08-25 18:30,2025,Huachipato,Unión La Calera,1,0,12,8,1
+96,105736,08-08-25 21:00,2025,Palestino,Deportes Iquique,2,0,18,11,1
+97,105737,05-08-25 00:00,2025,Universidad de Chile,Cobresal,0,1,1,14,0
+98,105738,03-08-25 23:30,2025,Ñublense,Everton,1,0,7,9,1
+99,105739,03-08-25 21:00,2025,Colo-Colo,Huachipato,2,2,8,2,
+100,105740,03-08-25 18:30,2025,O'Higgins,Unión La Calera,1,0,12,10,1
+101,105741,02-08-25 23:30,2025,Deportes Iquique,Universidad Católica,2,2,13,18,
+102,105742,02-08-25 21:00,2025,Coquimbo Unido,Deportes Limache,2,1,6,3,1
+103,105743,02-08-25 18:30,2025,Unión Española,Deportes La Serena,1,0,5,20,1
+104,105744,02-08-25 01:00,2025,Audax Italiano,Palestino,1,1,11,0,
+105,105745,29-07-25 00:00,2025,Unión La Calera,Universidad de Chile,0,4,14,12,0
+106,105746,28-07-25 00:00,2025,Deportes Iquique,Audax Italiano,1,0,0,18,1
+107,105747,27-07-25 21:00,2025,Palestino,Unión Española,1,0,20,11,1
+108,105748,27-07-25 21:00,2025,Universidad Católica,Coquimbo Unido,0,3,3,13,0
+109,105749,27-07-25 18:30,2025,O'Higgins,Colo-Colo,1,1,2,10,
+110,105750,26-07-25 23:30,2025,Everton,Huachipato,4,1,8,7,1
+111,105751,26-07-25 21:00,2025,Deportes La Serena,Cobresal,0,2,1,5,0
+112,105752,26-07-25 01:00,2025,Deportes Limache,Ñublense,0,1,9,6,0
+113,105753,22-07-25 01:00,2025,Huachipato,O'Higgins,2,1,10,8,1
+114,105754,20-07-25 21:00,2025,Ñublense,Universidad de Chile,2,2,14,9,
+115,105755,20-07-25 18:30,2025,Audax Italiano,Universidad Católica,1,1,13,0,
+116,105756,19-07-25 23:30,2025,Coquimbo Unido,Deportes Iquique,4,1,18,3,1
+117,105757,19-07-25 21:00,2025,Colo-Colo,Deportes La Serena,2,1,5,2,1
+118,105758,19-07-25 18:30,2025,Unión Española,Unión La Calera,3,1,12,20,1
+119,105759,19-07-25 01:00,2025,Everton,Deportes Limache,0,0,6,7,
+120,105760,12-07-25 21:00,2025,Universidad de Chile,Colo-Colo,2,1,2,14,1
+121,105761,06-07-25 21:00,2025,Universidad Católica,Colo-Colo,2,0,2,13,1
+122,105762,05-07-25 21:00,2025,Unión Española,Universidad de Chile,0,2,14,20,0
+123,105763,23-06-25 02:00,2025,Everton,O'Higgins,0,1,10,7,0
+124,105764,22-06-25 23:30,2025,Cobresal,Ñublense,1,1,9,1,
+125,105765,22-06-25 21:00,2025,Audax Italiano,Colo-Colo,2,1,2,0,1
+126,105766,22-06-25 18:30,2025,Deportes La Serena,Deportes Limache,1,1,6,5,
+127,105767,21-06-25 23:30,2025,Huachipato,Palestino,2,2,11,8,
+128,105768,21-06-25 21:00,2025,Universidad de Chile,Deportes Iquique,3,1,18,14,1
+129,105769,21-06-25 18:30,2025,Unión Española,Coquimbo Unido,0,2,3,20,0
+130,105770,20-06-25 23:30,2025,Unión La Calera,Universidad Católica,1,1,13,12,
+131,105771,18-06-25 00:00,2025,Colo-Colo,Cobresal,4,0,1,2,1
+132,105772,17-06-25 02:00,2025,Deportes Iquique,Everton,1,2,7,18,0
+133,105773,16-06-25 02:00,2025,Ñublense,Audax Italiano,2,3,0,9,0
+134,105774,15-06-25 21:00,2025,Coquimbo Unido,Universidad de Chile,1,0,14,3,1
+135,105775,15-06-25 18:30,2025,O'Higgins,Unión Española,1,0,20,10,1
+136,105776,14-06-25 21:00,2025,Universidad Católica,Huachipato,1,0,8,13,1
+137,105777,14-06-25 18:30,2025,Palestino,Deportes La Serena,2,1,5,11,1
+138,105778,14-06-25 02:00,2025,Deportes Limache,Unión La Calera,0,1,12,6,0
+139,105779,13-06-25 02:00,2025,Deportes Iquique,Colo-Colo,2,2,2,18,
+140,105780,03-06-25 21:00,2025,Unión Española,Deportes Limache,2,2,6,20,
+141,105781,03-06-25 00:00,2025,Cobresal,Deportes Iquique,2,1,18,1,1
+142,105782,01-06-25 23:30,2025,Unión La Calera,Colo-Colo,0,1,2,12,0
+143,105783,01-06-25 21:00,2025,Palestino,Universidad Católica,1,1,13,11,
+144,105784,01-06-25 02:00,2025,Everton,Audax Italiano,1,1,0,7,
+145,105785,31-05-25 21:00,2025,Universidad de Chile,O'Higgins,6,0,10,14,1
+146,105786,31-05-25 18:30,2025,Huachipato,Ñublense,0,1,9,8,0
+147,105787,31-05-25 18:30,2025,Deportes La Serena,Coquimbo Unido,2,4,3,5,0
+148,105788,27-05-25 01:30,2025,Audax Italiano,Huachipato,4,3,8,0,1
+149,105789,26-05-25 02:00,2025,Deportes Iquique,Unión La Calera,0,1,12,18,0
+150,105790,25-05-25 21:00,2025,Universidad Católica,Deportes La Serena,1,3,5,13,0
+151,105791,25-05-25 18:30,2025,Ñublense,O'Higgins,0,1,10,9,0
+152,105792,25-05-25 02:00,2025,Coquimbo Unido,Palestino,0,0,11,3,
+153,105793,24-05-25 23:30,2025,Colo-Colo,Unión Española,4,1,20,2,1
+154,105794,24-05-25 21:00,2025,Everton,Cobresal,2,2,1,7,
+155,105795,24-05-25 00:00,2025,Deportes Limache,Universidad de Chile,2,0,14,6,1
+156,105796,20-05-25 02:30,2025,Deportes La Serena,Deportes Iquique,2,1,18,5,1
+157,105797,20-05-25 00:00,2025,Colo-Colo,Ñublense,2,2,9,2,
+158,105798,19-05-25 21:00,2025,Unión Española,Everton,0,3,7,20,0
+159,105799,19-05-25 00:30,2025,Universidad de Chile,Huachipato,5,1,8,14,1
+160,105800,18-05-25 21:00,2025,Deportes Limache,Palestino,0,1,11,6,0
+161,105801,17-05-25 23:30,2025,O'Higgins,Universidad Católica,2,0,13,10,1
+162,105802,17-05-25 21:00,2025,Cobresal,Audax Italiano,0,1,0,1,0
+163,105803,17-05-25 02:00,2025,Unión La Calera,Coquimbo Unido,0,1,3,12,0
+164,105804,05-05-25 02:00,2025,Ñublense,Unión La Calera,1,1,12,9,
+165,105805,04-05-25 23:30,2025,Audax Italiano,Deportes La Serena,2,1,5,0,1
+166,105806,04-05-25 21:00,2025,Deportes Iquique,Huachipato,3,0,8,18,1
+167,105807,04-05-25 00:30,2025,Coquimbo Unido,O'Higgins,2,0,10,3,1
+168,105808,03-05-25 22:00,2025,Universidad de Chile,Universidad Católica,1,0,13,14,1
+169,105809,03-05-25 18:30,2025,Everton,Palestino,1,2,11,7,0
+170,105810,03-05-25 02:30,2025,Unión Española,Cobresal,0,1,1,20,0
+171,105811,02-05-25 22:00,2025,Deportes Limache,Colo-Colo,1,0,2,6,1
+172,105812,27-04-25 23:30,2025,Huachipato,Unión Española,2,1,20,8,1
+173,105813,27-04-25 21:00,2025,Palestino,Universidad de Chile,2,3,14,11,0
+174,105814,27-04-25 18:30,2025,O'Higgins,Deportes Iquique,2,2,18,10,
+175,105815,26-04-25 22:00,2025,Colo-Colo,Coquimbo Unido,2,0,3,2,1
+176,105816,26-04-25 20:00,2025,Cobresal,Deportes Limache,3,1,6,1,1
+177,105817,26-04-25 02:30,2025,Universidad Católica,Everton,6,0,7,13,1
+178,105818,26-04-25 00:00,2025,Ñublense,Deportes La Serena,2,0,5,9,1
+179,105819,26-04-25 00:00,2025,Unión La Calera,Audax Italiano,1,0,0,12,1
+180,105820,21-04-25 02:00,2025,Ñublense,Coquimbo Unido,0,0,3,9,
+181,105821,20-04-25 21:00,2025,O'Higgins,Palestino,1,0,11,10,1
+182,105822,20-04-25 18:30,2025,Everton,Unión La Calera,1,1,12,7,
+183,105823,19-04-25 23:30,2025,Universidad Católica,Deportes Limache,2,1,6,13,1
+184,105824,19-04-25 21:00,2025,Huachipato,Cobresal,0,1,1,8,0
+185,105825,19-04-25 00:00,2025,Audax Italiano,Unión Española,2,0,20,0,1
+186,105826,18-04-25 00:00,2025,Universidad de Chile,Deportes La Serena,3,1,5,14,1
+187,105827,15-04-25 02:30,2025,Deportes Limache,Deportes Iquique,2,0,18,6,1
+188,105828,15-04-25 00:00,2025,Unión Española,Ñublense,3,0,9,20,1
+189,105829,14-04-25 21:00,2025,Palestino,Unión La Calera,1,0,12,11,1
+190,105830,13-04-25 18:30,2025,Deportes La Serena,Everton,2,1,7,5,1
+191,105831,13-04-25 02:00,2025,Audax Italiano,O'Higgins,1,0,10,0,1
+192,105832,12-04-25 21:00,2025,Cobresal,Universidad Católica,1,1,13,1,
+193,105833,12-04-25 18:30,2025,Coquimbo Unido,Huachipato,0,0,8,3,
+194,105834,31-03-25 01:30,2025,Unión La Calera,Cobresal,2,1,1,12,1
+195,105835,30-03-25 23:00,2025,Coquimbo Unido,Audax Italiano,2,1,0,3,1
+196,105836,30-03-25 17:00,2025,Huachipato,Deportes La Serena,3,1,5,8,1
+197,105837,29-03-25 22:00,2025,O'Higgins,Deportes Limache,3,1,6,10,1
+198,105838,29-03-25 00:30,2025,Ñublense,Deportes Iquique,1,1,18,9,
+199,105839,28-03-25 22:15,2025,Unión Española,Universidad Católica,1,2,13,20,0
+200,105840,28-03-25 00:30,2025,Everton,Universidad de Chile,2,0,14,7,1
+201,105841,27-03-25 22:15,2025,Colo-Colo,Palestino,1,1,11,2,
+202,105842,17-03-25 00:30,2025,Deportes Iquique,Unión Española,0,4,20,18,0
+203,105843,16-03-25 22:00,2025,Cobresal,O'Higgins,0,0,10,1,
+204,105844,16-03-25 22:00,2025,Palestino,Ñublense,2,0,9,11,1
+205,105845,16-03-25 16:00,2025,Deportes La Serena,Unión La Calera,1,0,12,5,1
+206,105846,16-03-25 00:30,2025,Everton,Coquimbo Unido,0,0,3,7,
+207,105847,15-03-25 00:30,2025,Deportes Limache,Huachipato,2,3,8,6,0
+208,105848,14-03-25 22:00,2025,Audax Italiano,Universidad de Chile,1,1,14,0,
+209,105849,10-03-25 00:30,2025,Colo-Colo,Everton,2,0,7,2,1
+210,105850,09-03-25 22:00,2025,O'Higgins,Deportes La Serena,1,1,5,10,
+211,105851,09-03-25 16:00,2025,Coquimbo Unido,Cobresal,1,1,1,3,
+212,105852,09-03-25 00:30,2025,Audax Italiano,Deportes Limache,3,1,6,0,1
+213,105853,09-03-25 00:30,2025,Deportes Iquique,Palestino,1,3,11,18,0
+214,105854,08-03-25 22:00,2025,Ñublense,Universidad Católica,1,1,13,9,
+215,105855,08-03-25 00:00,2025,Unión La Calera,Huachipato,1,0,8,12,1
+216,105856,03-03-25 00:30,2025,Unión La Calera,O'Higgins,2,2,10,12,
+217,105857,02-03-25 22:00,2025,Cobresal,Universidad de Chile,2,1,14,1,1
+218,105858,02-03-25 16:00,2025,Huachipato,Colo-Colo,2,1,2,8,1
+219,105859,02-03-25 00:30,2025,Everton,Ñublense,1,2,9,7,0
+220,105860,01-03-25 22:00,2025,Palestino,Audax Italiano,0,2,0,11,0
+221,105861,01-03-25 22:00,2025,Universidad Católica,Deportes Iquique,1,0,18,13,1
+222,105862,01-03-25 16:00,2025,Deportes La Serena,Unión Española,1,0,20,5,1
+223,105863,01-03-25 00:00,2025,Deportes Limache,Coquimbo Unido,1,2,3,6,0
+224,105864,25-02-25 00:00,2025,Colo-Colo,O'Higgins,0,1,10,2,0
+225,105865,24-02-25 00:30,2025,Universidad de Chile,Unión La Calera,1,0,12,14,1
+226,105866,23-02-25 22:00,2025,Cobresal,Deportes La Serena,3,1,5,1,1
+227,105867,23-02-25 16:00,2025,Huachipato,Everton,4,0,7,8,1
+228,105868,23-02-25 00:30,2025,Ñublense,Deportes Limache,1,1,6,9,
+229,105869,22-02-25 22:00,2025,Coquimbo Unido,Universidad Católica,1,0,13,3,1
+230,105870,21-02-25 22:00,2025,Audax Italiano,Deportes Iquique,4,2,18,0,1
+231,105871,21-02-25 22:00,2025,Unión Española,Palestino,0,3,11,20,0
+232,105872,18-02-25 00:30,2025,Unión La Calera,Unión Española,4,0,20,12,1
+233,105873,17-02-25 22:00,2025,Universidad Católica,Audax Italiano,3,1,0,13,1
+234,105874,17-02-25 00:30,2025,Deportes Limache,Everton,1,1,7,6,
+235,105875,16-02-25 16:00,2025,Deportes La Serena,Colo-Colo,1,3,2,5,0
+236,105876,16-02-25 00:30,2025,Universidad de Chile,Ñublense,5,0,9,14,1
+237,105877,15-02-25 22:00,2025,O'Higgins,Huachipato,0,0,8,10,
+238,105878,15-02-25 22:00,2025,Palestino,Cobresal,2,1,1,11,1
+239,105879,15-02-25 01:00,2025,Deportes Iquique,Coquimbo Unido,0,3,3,18,0
+240,105400,10-11-24 20:00,2024,Deportes Copiapó,Colo-Colo,1,1,2,21,
+241,105401,10-11-24 20:00,2024,Universidad de Chile,Everton,1,1,7,14,
+242,105402,10-11-24 16:00,2024,Huachipato,Ñublense,1,0,9,8,1
+243,105403,10-11-24 16:00,2024,O'Higgins,Cobreloa,0,3,23,10,0
+244,105404,10-11-24 16:00,2024,Palestino,Audax Italiano,2,0,0,11,1
+245,105405,10-11-24 16:00,2024,Unión La Calera,Cobresal,3,0,1,12,1
+246,105406,09-11-24 22:00,2024,Deportes Iquique,Unión Española,2,0,20,18,1
+247,105407,09-11-24 22:00,2024,Universidad Católica,Coquimbo Unido,1,2,3,13,0
+248,105408,03-11-24 22:00,2024,Colo-Colo,Deportes Iquique,3,0,18,2,1
+249,105409,03-11-24 22:00,2024,Ñublense,Universidad de Chile,1,4,14,9,0
+250,105410,02-11-24 22:00,2024,Audax Italiano,Deportes Copiapó,4,1,21,0,1
+251,105411,02-11-24 22:00,2024,Cobreloa,Universidad Católica,2,2,13,23,
+252,105412,02-11-24 22:00,2024,Cobresal,O'Higgins,3,1,10,1,1
+253,105413,02-11-24 22:00,2024,Coquimbo Unido,Unión La Calera,0,0,12,3,
+254,105414,02-11-24 22:00,2024,Everton,Huachipato,1,0,8,7,1
+255,105415,02-11-24 22:00,2024,Unión Española,Palestino,2,3,11,20,0
+256,105416,20-10-24 22:30,2024,Audax Italiano,Huachipato,0,2,8,0,0
+257,105417,20-10-24 22:30,2024,Deportes Copiapó,Everton,3,5,7,21,0
+258,105418,20-10-24 22:30,2024,Coquimbo Unido,Cobresal,2,0,1,3,1
+259,105419,20-10-24 22:30,2024,Deportes Iquique,Cobreloa,4,1,23,18,1
+260,105420,20-10-24 22:30,2024,Unión La Calera,Unión Española,0,2,20,12,0
+261,105421,20-10-24 20:00,2024,Palestino,Colo-Colo,2,3,2,11,0
+262,105422,19-10-24 23:00,2024,Universidad Católica,Universidad de Chile,1,2,14,13,0
+263,105423,19-10-24 20:00,2024,O'Higgins,Ñublense,1,3,9,10,0
+264,105424,17-10-24 00:00,2024,Unión La Calera,Colo-Colo,0,1,2,12,0
+265,105425,13-10-24 17:00,2024,Huachipato,Colo-Colo,1,2,2,8,0
+266,105426,13-10-24 01:00,2024,Everton,Unión La Calera,0,1,12,7,0
+267,105427,08-10-24 01:00,2024,Cobreloa,Deportes Copiapó,4,1,21,23,1
+268,105428,07-10-24 01:00,2024,Colo-Colo,Audax Italiano,2,1,0,2,1
+269,105429,06-10-24 22:30,2024,Unión Española,Huachipato,3,1,8,20,1
+270,105430,06-10-24 20:00,2024,O'Higgins,Universidad Católica,0,2,13,10,0
+271,105431,06-10-24 17:30,2024,Palestino,Coquimbo Unido,2,0,3,11,1
+272,105432,06-10-24 02:00,2024,Universidad de Chile,Unión La Calera,1,0,12,14,1
+273,105433,06-10-24 01:00,2024,Ñublense,Deportes Iquique,2,0,18,9,1
+274,105434,05-10-24 20:00,2024,Cobresal,Everton,2,1,7,1,1
+275,105435,04-10-24 01:00,2024,Colo-Colo,Universidad Católica,1,0,13,2,1
+276,105436,01-10-24 01:30,2024,Audax Italiano,O'Higgins,2,0,10,0,1
+277,105437,30-09-24 23:00,2024,Huachipato,Coquimbo Unido,3,2,3,8,1
+278,105438,30-09-24 01:00,2024,Universidad Católica,Unión Española,0,2,20,13,0
+279,105439,29-09-24 22:30,2024,Deportes Iquique,Universidad de Chile,3,0,14,18,1
+280,105440,29-09-24 20:00,2024,Deportes Copiapó,Palestino,2,1,11,21,1
+281,105441,29-09-24 17:30,2024,Ñublense,Unión La Calera,0,1,12,9,0
+282,105442,29-09-24 01:00,2024,Colo-Colo,Cobresal,2,0,1,2,1
+283,105443,28-09-24 22:30,2024,Everton,Cobreloa,2,0,23,7,1
+284,105444,26-09-24 01:30,2024,Universidad Católica,Deportes Copiapó,4,1,21,13,1
+285,105445,25-09-24 23:00,2024,Unión Española,O'Higgins,0,1,10,20,0
+286,105446,25-09-24 20:00,2024,Cobresal,Audax Italiano,0,1,0,1,0
+287,105447,25-09-24 01:00,2024,Coquimbo Unido,Everton,2,2,7,3,
+288,105448,25-09-24 01:00,2024,Universidad de Chile,Huachipato,2,1,8,14,1
+289,105449,24-09-24 22:30,2024,Cobreloa,Ñublense,0,1,9,23,0
+290,105450,24-09-24 20:00,2024,Palestino,Deportes Iquique,2,0,18,11,1
+291,105451,15-09-24 22:30,2024,Universidad de Chile,Palestino,1,0,11,14,1
+292,105452,15-09-24 20:00,2024,Deportes Iquique,Huachipato,3,1,8,18,1
+293,105453,15-09-24 17:30,2024,Deportes Copiapó,Unión Española,2,3,20,21,0
+294,105454,15-09-24 01:00,2024,Audax Italiano,Cobreloa,2,0,23,0,1
+295,105455,14-09-24 22:30,2024,O'Higgins,Coquimbo Unido,1,1,3,10,
+296,105456,14-09-24 20:00,2024,Ñublense,Cobresal,1,0,1,9,1
+297,105457,08-09-24 17:00,2024,Huachipato,O'Higgins,1,0,10,8,1
+298,105458,02-09-24 02:00,2024,Unión La Calera,Audax Italiano,2,1,0,12,1
+299,105459,01-09-24 23:30,2024,Deportes Copiapó,Cobresal,2,2,1,21,
+300,105460,01-09-24 21:00,2024,Cobreloa,Colo-Colo,0,1,2,23,0
+301,105461,01-09-24 18:30,2024,Palestino,Ñublense,1,1,9,11,
+302,105462,01-09-24 02:00,2024,Everton,Unión Española,3,2,20,7,1
+303,105463,31-08-24 23:30,2024,Universidad Católica,Deportes Iquique,2,2,18,13,
+304,105464,31-08-24 21:00,2024,Coquimbo Unido,Universidad de Chile,0,1,14,3,0
+305,105465,30-08-24 02:30,2024,Huachipato,Palestino,2,2,11,8,
+306,105466,30-08-24 00:00,2024,Colo-Colo,Ñublense,2,1,9,2,1
+307,105467,29-08-24 02:30,2024,Audax Italiano,Everton,1,2,7,0,0
+308,105468,29-08-24 00:00,2024,O'Higgins,Unión La Calera,1,1,12,10,
+309,105469,28-08-24 21:00,2024,Cobresal,Universidad Católica,3,1,13,1,1
+310,105470,28-08-24 02:30,2024,Cobreloa,Coquimbo Unido,1,0,3,23,1
+311,105471,28-08-24 02:30,2024,Deportes Iquique,Deportes Copiapó,2,1,21,18,1
+312,105472,28-08-24 00:00,2024,Universidad de Chile,Unión Española,2,0,20,14,1
+313,105473,25-08-24 23:30,2024,Universidad Católica,Huachipato,4,0,8,13,1
+314,105474,25-08-24 21:00,2024,Everton,Colo-Colo,0,1,2,7,0
+315,105475,25-08-24 18:30,2024,Palestino,Cobresal,3,0,1,11,1
+316,105476,24-08-24 23:30,2024,Deportes Iquique,O'Higgins,1,3,10,18,0
+317,105477,24-08-24 21:00,2024,Coquimbo Unido,Audax Italiano,1,1,0,3,
+318,105478,24-08-24 01:00,2024,Universidad de Chile,Cobreloa,4,0,23,14,1
+319,105479,24-08-24 01:00,2024,Unión La Calera,Deportes Copiapó,3,3,21,12,
+320,105480,23-08-24 01:00,2024,Ñublense,Unión Española,0,0,20,9,
+321,105481,18-08-24 21:00,2024,Audax Italiano,Universidad Católica,2,1,13,0,1
+322,105482,18-08-24 21:00,2024,Cobresal,Deportes Iquique,2,1,18,1,1
+323,105483,18-08-24 18:00,2024,Unión La Calera,Palestino,2,1,11,12,1
+324,105484,18-08-24 02:00,2024,Ñublense,Everton,1,1,7,9,
+325,105485,17-08-24 23:30,2024,O'Higgins,Universidad de Chile,0,4,14,10,0
+326,105486,17-08-24 21:00,2024,Deportes Copiapó,Huachipato,0,2,8,21,0
+327,105487,17-08-24 18:30,2024,Unión Española,Cobreloa,3,0,23,20,1
+328,105488,17-08-24 01:00,2024,Colo-Colo,Coquimbo Unido,2,0,3,2,1
+329,105489,11-08-24 21:00,2024,Everton,Universidad Católica,0,0,13,7,
+330,105490,11-08-24 18:30,2024,Audax Italiano,Unión Española,1,1,20,0,
+331,105491,11-08-24 01:00,2024,Coquimbo Unido,Deportes Iquique,1,2,18,3,0
+332,105492,10-08-24 21:00,2024,Universidad de Chile,Colo-Colo,0,0,2,14,
+333,105493,10-08-24 18:00,2024,Deportes Copiapó,Ñublense,0,1,9,21,0
+334,105494,10-08-24 02:30,2024,Cobreloa,Unión La Calera,2,0,12,23,1
+335,105495,10-08-24 00:00,2024,Huachipato,Cobresal,0,0,1,8,
+336,105496,09-08-24 21:00,2024,Palestino,O'Higgins,4,1,10,11,1
+337,105497,04-08-24 23:30,2024,Universidad de Chile,Deportes Copiapó,1,0,21,14,1
+338,105498,04-08-24 21:00,2024,Cobresal,Cobreloa,3,2,23,1,1
+339,105499,04-08-24 18:30,2024,Audax Italiano,Ñublense,0,1,9,0,0
+340,105500,04-08-24 02:00,2024,Deportes Iquique,Unión La Calera,1,1,12,18,
+341,105501,03-08-24 23:30,2024,Universidad Católica,Palestino,1,1,11,13,
+342,105502,03-08-24 18:30,2024,Everton,O'Higgins,1,1,10,7,
+343,105503,03-08-24 02:00,2024,Coquimbo Unido,Unión Española,2,2,20,3,
+344,105504,30-07-24 02:00,2024,Cobreloa,Palestino,3,1,11,23,1
+345,105505,29-07-24 02:00,2024,Unión La Calera,Huachipato,2,1,8,12,1
+346,105506,28-07-24 23:30,2024,Audax Italiano,Universidad de Chile,1,0,14,0,1
+347,105507,28-07-24 21:00,2024,Ñublense,Universidad Católica,1,2,13,9,0
+348,105508,27-07-24 23:30,2024,Colo-Colo,O'Higgins,2,1,10,2,1
+349,105509,27-07-24 21:00,2024,Unión Española,Cobresal,2,1,1,20,1
+350,105510,27-07-24 18:30,2024,Deportes Copiapó,Coquimbo Unido,3,0,3,21,1
+351,105511,27-07-24 01:00,2024,Everton,Deportes Iquique,1,1,18,7,
+352,105512,21-07-24 23:30,2024,Colo-Colo,Unión Española,2,1,20,2,1
+353,105513,21-07-24 21:00,2024,Cobresal,Universidad de Chile,3,3,14,1,
+354,105514,21-07-24 18:30,2024,Palestino,Everton,1,4,7,11,0
+355,105515,21-07-24 02:00,2024,Deportes Iquique,Audax Italiano,2,1,0,18,1
+356,105516,20-07-24 23:30,2024,Universidad Católica,Unión La Calera,2,0,12,13,1
+357,105517,20-07-24 21:00,2024,O'Higgins,Deportes Copiapó,2,0,21,10,1
+358,105518,20-07-24 18:30,2024,Coquimbo Unido,Ñublense,1,0,9,3,1
+359,105519,20-07-24 01:00,2024,Huachipato,Cobreloa,1,1,23,8,
+360,105520,20-06-24 21:00,2024,Ñublense,Huachipato,3,0,8,9,1
+361,105521,08-06-24 01:00,2024,Unión Española,Unión La Calera,0,1,12,20,0
+362,105522,06-06-24 23:30,2024,Coquimbo Unido,Palestino,0,0,11,3,
+363,105523,03-06-24 02:00,2024,Coquimbo Unido,Universidad Católica,2,0,13,3,1
+364,105524,02-06-24 23:30,2024,Colo-Colo,Deportes Copiapó,0,1,21,2,0
+365,105525,02-06-24 21:00,2024,Cobresal,Unión La Calera,2,1,12,1,1
+366,105526,02-06-24 18:30,2024,Everton,Universidad de Chile,1,2,14,7,0
+367,105527,02-06-24 02:00,2024,Audax Italiano,Palestino,1,2,11,0,0
+368,105528,01-06-24 23:30,2024,Unión Española,Deportes Iquique,4,3,18,20,1
+369,105529,01-06-24 02:30,2024,Cobreloa,O'Higgins,0,4,10,23,0
+370,105530,26-05-24 23:30,2024,Universidad de Chile,Ñublense,0,0,9,14,
+371,105531,26-05-24 21:00,2024,Deportes Copiapó,Audax Italiano,2,1,0,21,1
+372,105532,26-05-24 02:00,2024,O'Higgins,Cobresal,2,2,1,10,
+373,105533,25-05-24 23:30,2024,Universidad Católica,Cobreloa,4,1,23,13,1
+374,105534,25-05-24 21:00,2024,Deportes Iquique,Colo-Colo,0,3,2,18,0
+375,105535,25-05-24 18:30,2024,Huachipato,Everton,1,0,7,8,1
+376,105536,25-05-24 01:00,2024,Unión La Calera,Coquimbo Unido,1,2,3,12,0
+377,105537,24-05-24 21:30,2024,Palestino,Unión Española,0,1,20,11,0
+378,105538,21-05-24 02:30,2024,Huachipato,Audax Italiano,0,1,0,8,0
+379,105539,21-05-24 00:00,2024,Cobresal,Coquimbo Unido,2,3,3,1,0
+380,105540,19-05-24 23:30,2024,Colo-Colo,Palestino,2,0,11,2,1
+381,105541,19-05-24 18:30,2024,Ñublense,O'Higgins,2,2,10,9,
+382,105542,18-05-24 23:30,2024,Universidad de Chile,Universidad Católica,1,2,13,14,0
+383,105543,18-05-24 21:00,2024,Cobreloa,Deportes Iquique,2,2,18,23,
+384,105544,18-05-24 18:30,2024,Everton,Deportes Copiapó,1,0,21,7,1
+385,105545,14-05-24 01:00,2024,Unión La Calera,Universidad de Chile,1,3,14,12,0
+386,105546,13-05-24 02:00,2024,Deportes Iquique,Ñublense,2,1,9,18,1
+387,105547,12-05-24 21:00,2024,Audax Italiano,Colo-Colo,1,4,2,0,0
+388,105548,12-05-24 18:30,2024,Deportes Copiapó,Cobreloa,4,0,23,21,1
+389,105549,12-05-24 02:00,2024,Everton,Cobresal,3,3,1,7,
+390,105550,11-05-24 23:30,2024,Universidad Católica,O'Higgins,3,2,10,13,1
+391,105551,11-05-24 18:30,2024,Huachipato,Unión Española,2,2,20,8,
+392,105552,06-05-24 02:00,2024,O'Higgins,Audax Italiano,0,5,0,10,0
+393,105553,05-05-24 23:30,2024,Cobreloa,Everton,1,2,7,23,0
+394,105554,05-05-24 21:00,2024,Universidad de Chile,Deportes Iquique,2,2,18,14,
+395,105555,05-05-24 18:30,2024,Unión La Calera,Ñublense,2,1,9,12,1
+396,105556,05-05-24 02:00,2024,Unión Española,Universidad Católica,1,2,13,20,0
+397,105557,04-05-24 21:00,2024,Cobresal,Colo-Colo,2,2,2,1,
+398,105558,04-05-24 01:00,2024,Coquimbo Unido,Huachipato,3,1,8,3,1
+399,105559,03-05-24 21:30,2024,Palestino,Deportes Copiapó,3,1,21,11,1
+400,105560,30-04-24 02:30,2024,Audax Italiano,Cobresal,0,1,1,0,0
+401,105561,29-04-24 02:30,2024,Deportes Iquique,Palestino,2,1,11,18,1
+402,105562,29-04-24 00:00,2024,Colo-Colo,Unión La Calera,3,1,12,2,1
+403,105563,28-04-24 21:00,2024,Huachipato,Universidad de Chile,0,4,14,8,0
+404,105564,28-04-24 18:30,2024,Everton,Coquimbo Unido,1,2,3,7,0
+405,105565,27-04-24 23:30,2024,Ñublense,Cobreloa,6,0,23,9,1
+406,105566,27-04-24 21:00,2024,Deportes Copiapó,Universidad Católica,0,1,13,21,0
+407,105567,27-04-24 01:00,2024,O'Higgins,Unión Española,2,2,20,10,
+408,105568,22-04-24 02:00,2024,Cobreloa,Audax Italiano,0,3,0,23,0
+409,105569,21-04-24 23:30,2024,Unión Española,Deportes Copiapó,5,3,21,20,1
+410,105570,21-04-24 21:00,2024,Palestino,Universidad de Chile,2,2,14,11,
+411,105571,21-04-24 18:30,2024,Huachipato,Deportes Iquique,2,1,18,8,1
+412,105572,21-04-24 02:30,2024,Coquimbo Unido,O'Higgins,2,0,10,3,1
+413,105573,20-04-24 23:30,2024,Universidad Católica,Colo-Colo,0,1,2,13,0
+414,105574,20-04-24 21:00,2024,Cobresal,Ñublense,2,2,9,1,
+415,105575,20-04-24 02:30,2024,Unión La Calera,Everton,0,1,7,12,0
+416,105576,17-04-24 21:30,2024,Palestino,Huachipato,2,0,8,11,1
+417,105577,16-04-24 02:30,2024,Colo-Colo,Cobreloa,0,2,23,2,0
+418,105578,16-04-24 00:00,2024,Cobresal,Deportes Copiapó,3,0,21,1,1
+419,105579,15-04-24 02:00,2024,Audax Italiano,Unión La Calera,2,2,12,0,
+420,105580,14-04-24 21:00,2024,Ñublense,Palestino,0,2,11,9,0
+421,105581,14-04-24 18:30,2024,O'Higgins,Huachipato,0,0,8,10,
+422,105582,14-04-24 18:30,2024,Universidad de Chile,Coquimbo Unido,1,1,3,14,
+423,105583,14-04-24 02:00,2024,Deportes Iquique,Universidad Católica,2,3,13,18,0
+424,105584,13-04-24 23:30,2024,Unión Española,Everton,4,2,7,20,1
+425,105585,08-04-24 02:00,2024,Unión Española,Universidad de Chile,0,1,14,20,0
+426,105586,07-04-24 23:30,2024,Coquimbo Unido,Cobreloa,2,1,23,3,1
+427,105587,07-04-24 21:00,2024,Unión La Calera,O'Higgins,2,3,10,12,0
+428,105588,07-04-24 01:00,2024,Everton,Audax Italiano,2,0,0,7,1
+429,105589,06-04-24 22:30,2024,Universidad Católica,Cobresal,2,0,1,13,1
+430,105590,06-04-24 20:00,2024,Ñublense,Colo-Colo,3,0,2,9,1
+431,105591,06-04-24 17:30,2024,Deportes Copiapó,Deportes Iquique,3,0,18,21,1
+432,105592,01-04-24 01:30,2024,Unión Española,Ñublense,5,3,9,20,1
+433,105593,31-03-24 23:00,2024,Cobreloa,Universidad de Chile,1,3,14,23,0
+434,105594,31-03-24 00:30,2024,Deportes Copiapó,Unión La Calera,2,0,12,21,1
+435,105595,30-03-24 22:00,2024,Colo-Colo,Everton,4,1,7,2,1
+436,105596,30-03-24 16:00,2024,Huachipato,Universidad Católica,0,0,13,8,
+437,105597,30-03-24 00:30,2024,Cobresal,Palestino,0,2,11,1,0
+438,105598,29-03-24 00:30,2024,O'Higgins,Deportes Iquique,0,3,18,10,0
+439,105599,28-03-24 22:00,2024,Audax Italiano,Coquimbo Unido,0,1,3,0,0
+440,105600,25-03-24 23:00,2024,Universidad de Chile,Cobresal,2,2,1,14,
+441,105601,23-03-24 22:00,2024,Everton,Palestino,0,0,11,7,
+442,105602,22-03-24 23:00,2024,Unión La Calera,Universidad Católica,0,0,13,12,
+443,105603,18-03-24 00:30,2024,Universidad Católica,Audax Italiano,0,0,0,13,
+444,105604,17-03-24 22:00,2024,Palestino,Unión La Calera,0,0,12,11,
+445,105605,17-03-24 16:00,2024,Coquimbo Unido,Colo-Colo,0,0,2,3,
+446,105606,17-03-24 16:00,2024,Huachipato,Deportes Copiapó,2,1,21,8,1
+447,105607,17-03-24 00:30,2024,Cobreloa,Unión Española,1,0,20,23,1
+448,105608,16-03-24 22:00,2024,Universidad de Chile,O'Higgins,1,0,10,14,1
+449,105609,16-03-24 16:00,2024,Everton,Ñublense,3,2,9,7,1
+450,105610,16-03-24 00:30,2024,Deportes Iquique,Cobresal,1,0,1,18,1
+451,105611,12-03-24 01:30,2024,Unión La Calera,Cobreloa,0,2,23,12,0
+452,105612,11-03-24 23:00,2024,Universidad Católica,Everton,2,4,7,13,0
+453,105613,11-03-24 01:00,2024,Ñublense,Deportes Copiapó,1,0,21,9,1
+454,105614,10-03-24 22:00,2024,Colo-Colo,Universidad de Chile,0,1,14,2,0
+455,105615,10-03-24 16:00,2024,Deportes Iquique,Coquimbo Unido,4,2,3,18,1
+456,105616,10-03-24 00:30,2024,O'Higgins,Palestino,0,1,11,10,0
+457,105617,10-03-24 00:30,2024,Unión Española,Audax Italiano,3,0,0,20,1
+458,105618,09-03-24 22:00,2024,Cobresal,Huachipato,1,2,8,1,0
+459,105619,04-03-24 23:00,2024,Deportes Copiapó,Universidad de Chile,1,3,14,21,0
+460,105620,04-03-24 00:30,2024,Unión La Calera,Deportes Iquique,1,3,18,12,0
+461,105621,03-03-24 22:00,2024,Colo-Colo,Huachipato,2,0,8,2,1
+462,105622,03-03-24 00:30,2024,Ñublense,Audax Italiano,1,2,0,9,0
+463,105623,03-03-24 00:30,2024,Unión Española,Coquimbo Unido,1,0,3,20,1
+464,105624,02-03-24 22:00,2024,O'Higgins,Everton,2,1,7,10,1
+465,105625,02-03-24 22:00,2024,Palestino,Universidad Católica,0,2,13,11,0
+466,105626,02-03-24 00:30,2024,Cobreloa,Cobresal,2,1,1,23,1
+467,105627,26-02-24 00:30,2024,Cobresal,Unión Española,2,2,20,1,
+468,105628,25-02-24 22:00,2024,O'Higgins,Colo-Colo,1,0,2,10,1
+469,105629,25-02-24 16:00,2024,Deportes Iquique,Everton,1,1,7,18,
+470,105630,25-02-24 16:00,2024,Huachipato,Unión La Calera,0,1,12,8,0
+471,105631,24-02-24 22:00,2024,Palestino,Cobreloa,5,0,23,11,1
+472,105632,24-02-24 22:00,2024,Universidad de Chile,Audax Italiano,1,0,0,14,1
+473,105633,24-02-24 01:30,2024,Coquimbo Unido,Deportes Copiapó,3,1,21,3,1
+474,105634,23-02-24 23:00,2024,Universidad Católica,Ñublense,0,1,9,13,0
+475,105635,20-02-24 00:00,2024,Audax Italiano,Deportes Iquique,2,3,18,0,0
+476,105636,19-02-24 00:30,2024,Cobreloa,Huachipato,1,1,8,23,
+477,105637,18-02-24 00:30,2024,Deportes Copiapó,O'Higgins,1,3,10,21,0
+478,105638,17-02-24 22:00,2024,Unión Española,Colo-Colo,0,3,2,20,0
+479,105639,17-02-24 01:30,2024,Ñublense,Coquimbo Unido,0,0,3,9,
+480,105160,09-12-23 22:00,2023,Deportes Copiapó,Everton,2,0,7,21,1
+481,105161,09-12-23 22:00,2023,Magallanes,Coquimbo Unido,2,3,3,24,0
+482,105162,09-12-23 22:00,2023,O'Higgins,Palestino,0,1,11,10,0
+483,105163,09-12-23 22:00,2023,Universidad de Chile,Ñublense,3,1,9,14,1
+484,105164,09-12-23 22:00,2023,Unión La Calera,Universidad Católica,0,3,13,12,0
+485,105165,08-12-23 22:00,2023,Curicó Unido,Colo-Colo,0,1,2,16,0
+486,105166,08-12-23 22:00,2023,Huachipato,Audax Italiano,2,0,0,8,1
+487,105167,08-12-23 22:00,2023,Unión Española,Cobresal,1,0,1,20,1
+488,105168,03-12-23 22:00,2023,Cobresal,Universidad de Chile,4,3,14,1,1
+489,105169,03-12-23 22:00,2023,Colo-Colo,Unión Española,0,2,20,2,0
+490,105170,03-12-23 22:00,2023,Ñublense,Huachipato,0,1,8,9,0
+491,105171,03-12-23 00:30,2023,Everton,O'Higgins,0,2,10,7,0
+492,105172,02-12-23 22:00,2023,Audax Italiano,Magallanes,0,2,24,0,0
+493,105173,02-12-23 22:00,2023,Palestino,Curicó Unido,4,0,16,11,1
+494,105174,02-12-23 22:00,2023,Universidad Católica,Deportes Copiapó,2,2,21,13,
+495,105175,02-12-23 00:00,2023,Coquimbo Unido,Unión La Calera,1,2,12,3,0
+496,105176,27-11-23 00:30,2023,Deportes Copiapó,Ñublense,1,1,9,21,
+497,105177,27-11-23 00:30,2023,Curicó Unido,Magallanes,3,4,24,16,0
+498,105178,26-11-23 22:00,2023,Audax Italiano,Colo-Colo,0,1,2,0,0
+499,105179,25-11-23 22:00,2023,Huachipato,Universidad Católica,1,1,13,8,
+500,105180,25-11-23 22:00,2023,O'Higgins,Cobresal,0,0,1,10,
+501,105181,25-11-23 00:30,2023,Unión La Calera,Unión Española,4,0,20,12,1
+502,105182,24-11-23 22:00,2023,Universidad de Chile,Coquimbo Unido,1,2,3,14,0
+503,105183,23-11-23 22:00,2023,Palestino,Everton,0,2,7,11,0
+504,105184,13-11-23 00:00,2023,Coquimbo Unido,Deportes Copiapó,1,0,21,3,1
+505,105185,13-11-23 00:00,2023,Unión Española,O'Higgins,3,3,10,20,
+506,105186,12-11-23 21:30,2023,Colo-Colo,Unión La Calera,2,0,12,2,1
+507,105187,12-11-23 19:00,2023,Everton,Curicó Unido,1,1,16,7,
+508,105188,12-11-23 16:30,2023,Magallanes,Huachipato,1,1,8,24,
+509,105189,12-11-23 01:00,2023,Ñublense,Palestino,1,1,11,9,
+510,105190,11-11-23 22:30,2023,Cobresal,Audax Italiano,3,4,0,1,0
+511,105191,11-11-23 19:00,2023,Universidad Católica,Universidad de Chile,1,3,14,13,0
+512,105192,07-11-23 22:00,2023,Magallanes,Colo-Colo,1,2,2,24,0
+513,105193,06-11-23 23:00,2023,Universidad de Chile,Everton,1,2,7,14,0
+514,105194,09-10-23 01:00,2023,Audax Italiano,Ñublense,1,0,9,0,1
+515,105195,08-10-23 20:00,2023,Palestino,Colo-Colo,1,0,2,11,1
+516,105196,08-10-23 17:30,2023,Deportes Copiapó,Magallanes,2,1,24,21,1
+517,105197,08-10-23 01:00,2023,Coquimbo Unido,Unión Española,3,1,20,3,1
+518,105198,07-10-23 20:00,2023,O'Higgins,Universidad Católica,0,3,13,10,0
+519,105199,07-10-23 17:30,2023,Curicó Unido,Cobresal,1,2,1,16,0
+520,105200,07-10-23 00:00,2023,Unión La Calera,Huachipato,2,4,8,12,0
+521,105201,03-10-23 00:00,2023,Universidad de Chile,Audax Italiano,2,0,0,14,1
+522,105202,01-10-23 23:00,2023,Cobresal,Palestino,2,1,11,1,1
+523,105203,01-10-23 20:00,2023,Colo-Colo,Universidad Católica,2,1,13,2,1
+524,105204,01-10-23 16:15,2023,O'Higgins,Unión La Calera,0,1,12,10,0
+525,105205,01-10-23 01:00,2023,Unión Española,Curicó Unido,2,2,16,20,
+526,105206,30-09-23 22:30,2023,Huachipato,Deportes Copiapó,1,0,21,8,1
+527,105207,30-09-23 20:00,2023,Magallanes,Everton,1,4,7,24,0
+528,105208,30-09-23 17:30,2023,Coquimbo Unido,Ñublense,1,3,9,3,0
+529,105209,25-09-23 01:00,2023,Audax Italiano,Unión La Calera,2,1,12,0,1
+530,105210,24-09-23 22:30,2023,Universidad Católica,Magallanes,1,0,24,13,1
+531,105211,24-09-23 20:00,2023,Deportes Copiapó,Universidad de Chile,3,1,14,21,1
+532,105212,24-09-23 01:00,2023,Everton,Huachipato,1,2,8,7,0
+533,105213,23-09-23 22:30,2023,Colo-Colo,Cobresal,6,0,1,2,1
+534,105214,23-09-23 20:00,2023,Curicó Unido,Ñublense,0,3,9,16,0
+535,105215,23-09-23 17:30,2023,Palestino,Unión Española,2,1,20,11,1
+536,105216,23-09-23 01:30,2023,Coquimbo Unido,O'Higgins,2,1,10,3,1
+537,105217,15-09-23 00:00,2023,Colo-Colo,Deportes Copiapó,1,1,21,2,
+538,105218,15-09-23 00:00,2023,Huachipato,Palestino,2,2,11,8,
+539,105219,13-09-23 23:30,2023,Curicó Unido,O'Higgins,1,3,10,16,0
+540,105220,04-09-23 01:00,2023,Ñublense,Everton,1,0,7,9,1
+541,105221,03-09-23 22:30,2023,O'Higgins,Audax Italiano,2,1,0,10,1
+542,105222,03-09-23 20:00,2023,Cobresal,Coquimbo Unido,3,2,3,1,1
+543,105223,03-09-23 17:30,2023,Magallanes,Palestino,2,0,11,24,1
+544,105224,03-09-23 00:00,2023,Huachipato,Curicó Unido,3,0,16,8,1
+545,105225,02-09-23 21:00,2023,Universidad de Chile,Colo-Colo,1,1,2,14,
+546,105226,02-09-23 01:00,2023,Unión La Calera,Deportes Copiapó,1,1,21,12,
+547,105227,01-09-23 02:00,2023,Unión Española,Universidad Católica,2,2,13,20,
+548,105228,29-08-23 01:00,2023,Everton,Cobresal,2,2,1,7,
+549,105229,26-08-23 23:30,2023,Universidad Católica,Ñublense,2,1,9,13,1
+550,105230,26-08-23 21:00,2023,Deportes Copiapó,Unión Española,4,3,20,21,1
+551,105231,26-08-23 00:00,2023,Unión La Calera,Universidad de Chile,2,1,14,12,1
+552,105232,25-08-23 21:30,2023,Audax Italiano,Coquimbo Unido,1,1,3,0,
+553,105233,15-08-23 18:30,2023,Ñublense,Unión La Calera,1,1,12,9,
+554,105234,15-08-23 02:00,2023,Universidad de Chile,Curicó Unido,1,1,16,14,
+555,105235,14-08-23 00:00,2023,Audax Italiano,Everton,0,1,7,0,0
+556,105236,13-08-23 21:00,2023,Palestino,Universidad Católica,3,0,13,11,1
+557,105237,13-08-23 02:00,2023,Unión Española,Huachipato,0,1,8,20,0
+558,105238,12-08-23 23:30,2023,O'Higgins,Deportes Copiapó,1,1,21,10,
+559,105239,12-08-23 21:00,2023,Coquimbo Unido,Colo-Colo,2,2,2,3,
+560,105240,11-08-23 23:00,2023,Cobresal,Magallanes,3,1,24,1,1
+561,105241,08-08-23 02:00,2023,Universidad de Chile,O'Higgins,2,5,10,14,0
+562,105242,07-08-23 02:00,2023,Unión La Calera,Palestino,2,3,11,12,0
+563,105243,06-08-23 23:30,2023,Deportes Copiapó,Curicó Unido,1,1,16,21,
+564,105244,06-08-23 21:00,2023,Everton,Colo-Colo,1,2,2,7,0
+565,105245,06-08-23 18:30,2023,Ñublense,Cobresal,1,2,1,9,0
+566,105246,05-08-23 23:30,2023,Universidad Católica,Audax Italiano,0,2,0,13,0
+567,105247,05-08-23 21:00,2023,Huachipato,Coquimbo Unido,2,2,3,8,
+568,105248,05-08-23 18:30,2023,Magallanes,Unión Española,1,0,20,24,1
+569,105249,31-07-23 02:00,2023,Coquimbo Unido,Everton,0,2,7,3,0
+570,105250,30-07-23 23:30,2023,Curicó Unido,Unión La Calera,0,3,12,16,0
+571,105251,30-07-23 21:00,2023,Palestino,Deportes Copiapó,2,0,21,11,1
+572,105252,30-07-23 18:30,2023,Magallanes,Universidad de Chile,2,1,14,24,1
+573,105253,30-07-23 02:00,2023,Unión Española,Audax Italiano,3,0,0,20,1
+574,105254,29-07-23 23:30,2023,Colo-Colo,Huachipato,3,1,8,2,1
+575,105255,29-07-23 21:00,2023,Cobresal,Universidad Católica,2,2,13,1,
+576,105256,29-07-23 00:00,2023,O'Higgins,Ñublense,1,2,9,10,0
+577,105257,26-07-23 00:00,2023,Ñublense,Colo-Colo,0,0,2,9,
+578,105258,25-07-23 02:30,2023,Audax Italiano,Curicó Unido,3,0,16,0,1
+579,105259,24-07-23 00:00,2023,Universidad Católica,Coquimbo Unido,2,1,3,13,1
+580,105260,23-07-23 21:00,2023,Everton,Unión Española,1,0,20,7,1
+581,105261,23-07-23 02:00,2023,Universidad de Chile,Palestino,0,1,11,14,0
+582,105262,22-07-23 23:30,2023,Huachipato,O'Higgins,2,0,10,8,1
+583,105263,22-07-23 21:00,2023,Deportes Copiapó,Cobresal,0,3,1,21,0
+584,105264,22-07-23 00:00,2023,Unión La Calera,Magallanes,2,1,24,12,1
+585,105265,18-07-23 00:30,2023,Unión Española,Universidad de Chile,3,0,14,20,1
+586,105266,17-07-23 21:00,2023,Palestino,Coquimbo Unido,1,1,3,11,
+587,105267,17-07-23 02:00,2023,Curicó Unido,Universidad Católica,2,0,13,16,1
+588,105268,16-07-23 23:30,2023,Everton,Unión La Calera,1,2,12,7,0
+589,105269,16-07-23 21:00,2023,Magallanes,Ñublense,1,1,9,24,
+590,105270,16-07-23 18:30,2023,Deportes Copiapó,Audax Italiano,1,0,0,21,1
+591,105271,15-07-23 18:30,2023,Colo-Colo,O'Higgins,2,0,10,2,1
+592,105272,14-07-23 23:00,2023,Cobresal,Huachipato,2,0,8,1,1
+593,105273,13-07-23 01:00,2023,Coquimbo Unido,Curicó Unido,1,0,16,3,1
+594,105274,10-07-23 00:00,2023,O'Higgins,Magallanes,1,2,24,10,0
+595,105275,09-07-23 02:00,2023,Unión La Calera,Cobresal,1,1,1,12,
+596,105276,08-07-23 23:30,2023,Universidad Católica,Everton,0,1,7,13,0
+597,105277,08-07-23 18:30,2023,Huachipato,Universidad de Chile,1,2,14,8,0
+598,105278,08-07-23 00:00,2023,Audax Italiano,Palestino,0,3,11,0,0
+599,105279,07-07-23 01:00,2023,Ñublense,Unión Española,0,1,20,9,0
+600,105280,03-07-23 18:00,2023,Huachipato,Magallanes,1,1,24,8,
+601,105281,29-06-23 00:00,2023,Universidad de Chile,Universidad Católica,3,0,13,14,1
+602,105282,21-05-23 23:30,2023,Cobresal,Unión Española,0,0,20,1,
+603,105283,21-05-23 02:00,2023,Universidad Católica,Unión La Calera,1,1,12,13,
+604,105284,20-05-23 23:30,2023,Everton,Deportes Copiapó,2,1,21,7,1
+605,105285,20-05-23 21:00,2023,Ñublense,Universidad de Chile,1,1,14,9,
+606,105286,20-05-23 02:30,2023,Coquimbo Unido,Magallanes,1,0,24,3,1
+607,105287,20-05-23 00:00,2023,Audax Italiano,Huachipato,1,0,8,0,1
+608,105288,19-05-23 21:30,2023,Palestino,O'Higgins,0,1,10,11,0
+609,105289,19-05-23 02:00,2023,Colo-Colo,Curicó Unido,0,1,16,2,0
+610,105290,16-05-23 02:30,2023,O'Higgins,Everton,1,1,7,10,
+611,105291,16-05-23 00:00,2023,Universidad de Chile,Cobresal,0,0,1,14,
+612,105292,15-05-23 02:00,2023,Curicó Unido,Palestino,0,1,11,16,0
+613,105293,14-05-23 23:30,2023,Deportes Copiapó,Universidad Católica,1,4,13,21,0
+614,105294,14-05-23 21:00,2023,Unión La Calera,Coquimbo Unido,1,2,3,12,0
+615,105295,14-05-23 18:30,2023,Huachipato,Ñublense,2,0,9,8,1
+616,105296,14-05-23 00:00,2023,Unión Española,Colo-Colo,1,1,2,20,
+617,105297,13-05-23 21:30,2023,Magallanes,Audax Italiano,1,2,0,24,0
+618,105298,12-05-23 02:30,2023,Everton,Palestino,2,2,11,7,
+619,105299,11-05-23 02:30,2023,Universidad Católica,Huachipato,1,2,8,13,0
+620,105300,11-05-23 00:00,2023,Cobresal,O'Higgins,1,0,10,1,1
+621,105301,11-05-23 00:00,2023,Coquimbo Unido,Universidad de Chile,2,1,14,3,1
+622,105302,10-05-23 02:30,2023,Colo-Colo,Audax Italiano,2,1,0,2,1
+623,105303,10-05-23 00:00,2023,Ñublense,Deportes Copiapó,1,0,21,9,1
+624,105304,10-05-23 00:00,2023,Unión Española,Unión La Calera,3,2,12,20,1
+625,105305,09-05-23 21:30,2023,Magallanes,Curicó Unido,1,2,16,24,0
+626,105306,01-05-23 02:30,2023,Deportes Copiapó,Coquimbo Unido,1,0,3,21,1
+627,105307,01-05-23 00:00,2023,O'Higgins,Unión Española,1,1,20,10,
+628,105308,30-04-23 02:00,2023,Audax Italiano,Cobresal,1,0,1,0,1
+629,105309,29-04-23 23:30,2023,Curicó Unido,Everton,2,3,7,16,0
+630,105310,29-04-23 18:30,2023,Palestino,Ñublense,1,2,9,11,0
+631,105311,29-04-23 00:00,2023,Unión La Calera,Colo-Colo,0,0,2,12,
+632,105312,25-04-23 02:30,2023,Ñublense,Audax Italiano,2,5,0,9,0
+633,105313,24-04-23 02:00,2023,Unión Española,Coquimbo Unido,2,0,3,20,1
+634,105314,23-04-23 23:30,2023,Colo-Colo,Palestino,3,1,11,2,1
+635,105315,23-04-23 21:00,2023,Cobresal,Curicó Unido,2,0,16,1,1
+636,105316,23-04-23 21:00,2023,Magallanes,Deportes Copiapó,0,2,21,24,0
+637,105317,23-04-23 02:00,2023,Universidad Católica,O'Higgins,0,1,10,13,0
+638,105318,22-04-23 23:30,2023,Everton,Universidad de Chile,1,2,14,7,0
+639,105319,22-04-23 21:00,2023,Huachipato,Unión La Calera,2,3,12,8,0
+640,105320,18-04-23 02:30,2023,Curicó Unido,Unión Española,0,1,20,16,0
+641,105321,17-04-23 02:30,2023,Unión La Calera,O'Higgins,0,1,10,12,0
+642,105322,16-04-23 21:30,2023,Audax Italiano,Universidad de Chile,1,2,14,0,0
+643,105323,16-04-23 02:30,2023,Deportes Copiapó,Huachipato,1,1,8,21,
+644,105324,15-04-23 21:00,2023,Universidad Católica,Colo-Colo,0,0,2,13,
+645,105325,15-04-23 02:30,2023,Everton,Magallanes,2,0,24,7,1
+646,105326,15-04-23 00:00,2023,Ñublense,Coquimbo Unido,1,3,3,9,0
+647,105327,14-04-23 21:30,2023,Palestino,Cobresal,1,5,1,11,0
+648,105328,06-04-23 01:00,2023,Huachipato,Unión Española,1,0,20,8,1
+649,105329,01-04-23 22:30,2023,Palestino,Magallanes,3,2,24,11,1
+650,105330,01-04-23 17:00,2023,Huachipato,Colo-Colo,0,1,2,8,0
+651,105331,01-04-23 00:00,2023,Ñublense,O'Higgins,2,1,10,9,1
+652,105332,20-03-23 00:30,2023,Magallanes,Universidad Católica,1,1,13,24,
+653,105333,20-03-23 00:30,2023,Unión Española,Palestino,2,0,11,20,1
+654,105334,19-03-23 22:00,2023,Universidad de Chile,Deportes Copiapó,0,0,21,14,
+655,105335,19-03-23 00:30,2023,Unión La Calera,Audax Italiano,0,0,0,12,
+656,105336,18-03-23 22:00,2023,Cobresal,Colo-Colo,3,1,2,1,1
+657,105337,18-03-23 22:00,2023,O'Higgins,Coquimbo Unido,0,2,3,10,0
+658,105338,18-03-23 16:00,2023,Huachipato,Everton,3,0,7,8,1
+659,105339,17-03-23 23:00,2023,Ñublense,Curicó Unido,1,2,16,9,0
+660,105340,14-03-23 00:30,2023,Audax Italiano,O'Higgins,2,2,10,0,
+661,105342,12-03-23 22:00,2023,Colo-Colo,Universidad de Chile,0,0,14,2,
+662,105343,12-03-23 16:00,2023,Universidad Católica,Unión Española,2,2,20,13,
+663,105344,12-03-23 00:30,2023,Curicó Unido,Huachipato,1,3,8,16,0
+664,105345,11-03-23 16:00,2023,Everton,Ñublense,1,0,9,7,1
+665,105346,11-03-23 00:30,2023,Deportes Copiapó,Unión La Calera,0,0,12,21,
+666,105347,06-03-23 00:30,2023,Cobresal,Everton,3,2,7,1,1
+667,105348,05-03-23 22:00,2023,Colo-Colo,Magallanes,2,0,24,2,1
+668,105349,05-03-23 00:30,2023,Unión Española,Deportes Copiapó,3,0,21,20,1
+669,105350,04-03-23 22:00,2023,O'Higgins,Curicó Unido,2,2,16,10,
+670,105351,04-03-23 00:30,2023,Ñublense,Universidad Católica,1,2,13,9,0
+671,105352,03-03-23 22:00,2023,Coquimbo Unido,Audax Italiano,3,1,0,3,1
+672,105353,03-03-23 22:00,2023,Palestino,Huachipato,2,1,8,11,1
+673,105354,03-03-23 00:30,2023,Universidad de Chile,Unión La Calera,1,1,12,14,
+674,105355,28-02-23 00:30,2023,Deportes Copiapó,O'Higgins,2,2,10,21,
+675,105356,28-02-23 00:30,2023,Everton,Audax Italiano,3,1,0,7,1
+676,105357,27-02-23 00:30,2023,Colo-Colo,Coquimbo Unido,2,3,3,2,0
+677,105358,26-02-23 22:00,2023,Magallanes,Cobresal,2,1,1,24,1
+678,105359,26-02-23 22:00,2023,Unión La Calera,Ñublense,1,1,9,12,
+679,105360,26-02-23 00:15,2023,Universidad Católica,Palestino,5,2,11,13,1
+680,105361,25-02-23 00:00,2023,Curicó Unido,Universidad de Chile,1,3,14,16,0
+681,105362,20-02-23 22:00,2023,Palestino,Unión La Calera,1,1,12,11,
+682,105363,20-02-23 00:30,2023,Colo-Colo,Everton,1,1,7,2,
+683,105364,19-02-23 22:00,2023,O'Higgins,Universidad de Chile,0,1,14,10,0
+684,105365,19-02-23 00:45,2023,Audax Italiano,Universidad Católica,1,2,13,0,0
+685,105366,18-02-23 22:00,2023,Cobresal,Ñublense,1,1,9,1,
+686,105367,18-02-23 15:00,2023,Coquimbo Unido,Huachipato,1,2,8,3,0
+687,105368,17-02-23 22:00,2023,Unión Española,Magallanes,1,2,24,20,0
+688,105369,17-02-23 00:30,2023,Curicó Unido,Deportes Copiapó,1,2,21,16,0
+689,105370,14-02-23 00:00,2023,Colo-Colo,Ñublense,1,0,9,2,1
+690,105371,12-02-23 23:00,2023,Universidad Católica,Cobresal,3,3,1,13,
+691,105372,12-02-23 00:30,2023,Everton,Coquimbo Unido,2,0,3,7,1
+692,105373,11-02-23 16:00,2023,Universidad de Chile,Magallanes,2,1,24,14,1
+693,105374,11-02-23 01:00,2023,Deportes Copiapó,Palestino,1,3,11,21,0
+694,105375,11-02-23 01:00,2023,Unión La Calera,Curicó Unido,3,2,16,12,1
+695,105376,10-02-23 01:00,2023,Audax Italiano,Unión Española,1,1,20,0,
+696,105377,07-02-23 00:00,2023,O'Higgins,Huachipato,0,1,8,10,0
+697,105378,06-02-23 00:30,2023,Cobresal,Deportes Copiapó,1,0,21,1,1
+698,105379,05-02-23 22:00,2023,Palestino,Universidad de Chile,2,0,14,11,1
+699,105380,05-02-23 00:30,2023,Unión Española,Everton,1,1,7,20,
+700,105381,04-02-23 22:00,2023,Magallanes,Unión La Calera,1,1,12,24,
+701,105382,04-02-23 01:00,2023,Curicó Unido,Audax Italiano,2,1,0,16,1
+702,105383,03-02-23 22:30,2023,Coquimbo Unido,Universidad Católica,2,1,13,3,1
+703,105384,30-01-23 00:30,2023,Audax Italiano,Deportes Copiapó,3,0,21,0,1
+704,105385,29-01-23 22:00,2023,O'Higgins,Colo-Colo,5,1,2,10,1
+705,105386,29-01-23 16:00,2023,Huachipato,Cobresal,2,1,1,8,1
+706,105387,29-01-23 00:30,2023,Universidad Católica,Curicó Unido,3,1,16,13,1
+707,105388,28-01-23 22:00,2023,Universidad de Chile,Unión Española,1,0,20,14,1
+708,105389,28-01-23 16:00,2023,Coquimbo Unido,Palestino,1,1,11,3,
+709,105390,28-01-23 01:00,2023,Unión La Calera,Everton,3,2,7,12,1
+710,105391,27-01-23 22:30,2023,Ñublense,Magallanes,3,2,24,9,1
+711,105392,23-01-23 23:00,2023,Universidad de Chile,Huachipato,1,3,8,14,0
+712,105393,23-01-23 01:00,2023,Curicó Unido,Coquimbo Unido,1,0,3,16,1
+713,105394,22-01-23 22:30,2023,Deportes Copiapó,Colo-Colo,2,5,2,21,0
+714,105395,22-01-23 16:00,2023,Everton,Universidad Católica,0,3,13,7,0
+715,105396,22-01-23 00:30,2023,Cobresal,Unión La Calera,3,1,12,1,1
+716,105397,21-01-23 22:00,2023,Palestino,Audax Italiano,1,1,0,11,
+717,105398,21-01-23 00:30,2023,Unión Española,Ñublense,0,1,9,20,0
+718,105399,20-01-23 22:00,2023,Magallanes,O'Higgins,0,1,10,24,0
+719,104890,06-11-22 23:00,2022,Unión La Calera,Unión Española,2,1,20,12,1
+720,104891,06-11-22 20:00,2022,Audax Italiano,Deportes La Serena,3,0,5,0,1
+721,104892,06-11-22 20:00,2022,Deportes Antofagasta,Universidad Católica,0,2,13,17,0
+722,104893,06-11-22 20:00,2022,Coquimbo Unido,Curicó Unido,1,1,16,3,
+723,104894,06-11-22 20:00,2022,Ñublense,Colo-Colo,1,1,2,9,
+724,104895,05-11-22 16:30,2022,O'Higgins,Everton,2,0,7,10,1
+725,104896,05-11-22 16:30,2022,Palestino,Huachipato,5,0,8,11,1
+726,104897,05-11-22 16:30,2022,Universidad de Chile,Cobresal,3,4,1,14,0
+727,104898,01-11-22 00:00,2022,Universidad Católica,Audax Italiano,0,0,0,13,
+728,104899,31-10-22 21:30,2022,Curicó Unido,Ñublense,1,2,9,16,0
+729,104900,30-10-22 21:30,2022,Colo-Colo,O'Higgins,2,0,10,2,1
+730,104901,30-10-22 19:00,2022,Everton,Deportes Antofagasta,3,0,17,7,1
+731,104902,30-10-22 19:00,2022,Deportes La Serena,Unión La Calera,2,1,12,5,1
+732,104903,30-10-22 19:00,2022,Unión Española,Coquimbo Unido,1,3,3,20,0
+733,104904,30-10-22 16:30,2022,Huachipato,Universidad de Chile,4,0,14,8,1
+734,104905,30-10-22 01:00,2022,Cobresal,Palestino,1,0,11,1,1
+735,104906,25-10-22 01:30,2022,Audax Italiano,Curicó Unido,1,1,16,0,
+736,104907,24-10-22 00:00,2022,Unión La Calera,Universidad Católica,4,0,13,12,1
+737,104908,23-10-22 20:00,2022,Deportes Antofagasta,Unión Española,2,0,20,17,1
+738,104909,23-10-22 20:00,2022,Coquimbo Unido,Colo-Colo,0,2,2,3,0
+739,104910,23-10-22 20:00,2022,Palestino,Deportes La Serena,5,0,5,11,1
+740,104911,23-10-22 01:00,2022,Universidad de Chile,Everton,1,1,7,14,
+741,104912,22-10-22 22:30,2022,Ñublense,Huachipato,2,0,8,9,1
+742,104913,22-10-22 00:30,2022,O'Higgins,Cobresal,1,0,1,10,1
+743,104914,20-10-22 00:00,2022,Unión Española,Universidad Católica,1,2,13,20,0
+744,104916,10-10-22 22:30,2022,Audax Italiano,Unión La Calera,0,2,12,0,0
+745,104917,10-10-22 01:15,2022,Everton,Cobresal,3,3,1,7,
+746,104918,09-10-22 22:30,2022,Colo-Colo,Curicó Unido,1,1,16,2,
+747,104919,09-10-22 17:30,2022,Deportes La Serena,Universidad de Chile,1,2,14,5,0
+748,104920,09-10-22 01:00,2022,Unión Española,O'Higgins,0,0,10,20,
+749,104921,08-10-22 20:00,2022,Universidad Católica,Ñublense,2,2,9,13,
+750,104922,08-10-22 00:00,2022,Huachipato,Coquimbo Unido,0,1,3,8,0
+751,104923,05-10-22 00:00,2022,Colo-Colo,Universidad Católica,0,0,13,2,
+752,104924,03-10-22 23:00,2022,Universidad de Chile,Audax Italiano,2,3,0,14,0
+753,104925,02-10-22 23:00,2022,Cobresal,Unión Española,2,0,20,1,1
+754,104926,02-10-22 17:00,2022,Ñublense,O'Higgins,2,2,10,9,
+755,104927,02-10-22 01:00,2022,Curicó Unido,Deportes La Serena,1,0,5,16,1
+756,104928,01-10-22 20:00,2022,Palestino,Everton,1,4,7,11,0
+757,104929,01-10-22 17:00,2022,Huachipato,Deportes Antofagasta,1,0,17,8,1
+758,104930,01-10-22 01:00,2022,Unión La Calera,Coquimbo Unido,2,0,3,12,1
+759,104931,15-09-22 23:00,2022,Deportes Antofagasta,Curicó Unido,0,0,16,17,
+760,104932,15-09-22 20:30,2022,Palestino,Universidad de Chile,1,2,14,11,0
+761,104933,15-09-22 01:30,2022,Universidad Católica,Huachipato,1,0,8,13,1
+762,104934,14-09-22 23:00,2022,Everton,Ñublense,1,1,9,7,
+763,104935,14-09-22 22:00,2022,Cobresal,Colo-Colo,0,2,2,1,0
+764,104936,14-09-22 20:30,2022,Unión Española,Deportes La Serena,0,1,5,20,0
+765,104937,14-09-22 01:30,2022,O'Higgins,Unión La Calera,2,2,12,10,
+766,104938,13-09-22 23:00,2022,Coquimbo Unido,Audax Italiano,0,1,0,3,0
+767,104939,10-09-22 23:30,2022,Ñublense,Palestino,2,0,11,9,1
+768,104940,10-09-22 21:00,2022,Deportes La Serena,Universidad Católica,0,4,13,5,0
+769,104941,10-09-22 02:30,2022,Huachipato,Everton,1,1,7,8,
+770,104942,10-09-22 00:00,2022,O'Higgins,Deportes Antofagasta,1,0,17,10,1
+771,104943,09-09-22 02:30,2022,Curicó Unido,Unión La Calera,2,0,12,16,1
+772,104944,09-09-22 00:00,2022,Colo-Colo,Unión Española,4,0,20,2,1
+773,104945,08-09-22 02:30,2022,Audax Italiano,Cobresal,2,2,1,0,
+774,104946,07-09-22 21:30,2022,Universidad de Chile,Coquimbo Unido,0,0,3,14,
+775,104947,29-08-22 02:00,2022,Unión Española,Audax Italiano,2,3,0,20,0
+776,104948,28-08-22 23:30,2022,Unión La Calera,Colo-Colo,2,1,2,12,1
+777,104949,28-08-22 21:00,2022,Cobresal,Huachipato,2,0,8,1,1
+778,104950,28-08-22 18:30,2022,Deportes Antofagasta,Ñublense,1,0,9,17,1
+779,104951,28-08-22 00:00,2022,Coquimbo Unido,O'Higgins,0,1,10,3,0
+780,104952,27-08-22 21:00,2022,Universidad de Chile,Universidad Católica,0,3,13,14,0
+781,104953,27-08-22 18:00,2022,Palestino,Curicó Unido,2,1,16,11,1
+782,104954,27-08-22 02:00,2022,Everton,Deportes La Serena,4,0,5,7,1
+783,104955,15-08-22 02:00,2022,Ñublense,Unión Española,1,2,20,9,0
+784,104956,14-08-22 23:30,2022,Colo-Colo,Palestino,1,0,11,2,1
+785,104957,14-08-22 21:00,2022,Deportes La Serena,Huachipato,0,1,8,5,0
+786,104958,14-08-22 02:30,2022,Unión La Calera,Deportes Antofagasta,1,1,17,12,
+787,104959,13-08-22 21:45,2022,Curicó Unido,Universidad de Chile,3,1,14,16,1
+788,104960,13-08-22 19:15,2022,Audax Italiano,Everton,1,0,7,0,1
+789,104961,13-08-22 02:30,2022,Coquimbo Unido,Cobresal,3,1,1,3,1
+790,104962,12-08-22 02:15,2022,Universidad Católica,O'Higgins,2,2,10,13,
+791,104963,08-08-22 23:30,2022,Huachipato,Unión La Calera,3,4,12,8,0
+792,104964,08-08-22 02:45,2022,Ñublense,Coquimbo Unido,2,1,3,9,1
+793,104965,08-08-22 00:15,2022,Colo-Colo,Deportes Antofagasta,1,0,17,2,1
+794,104966,07-08-22 21:45,2022,Unión Española,Universidad de Chile,1,1,14,20,
+795,104967,07-08-22 19:15,2022,Palestino,Audax Italiano,3,3,0,11,
+796,104968,06-08-22 23:30,2022,Everton,Universidad Católica,1,1,13,7,
+797,104969,06-08-22 21:00,2022,Cobresal,Deportes La Serena,1,1,5,1,
+798,104970,06-08-22 18:30,2022,O'Higgins,Curicó Unido,0,0,16,10,
+799,104971,01-08-22 00:00,2022,Audax Italiano,O'Higgins,2,1,10,0,1
+800,104972,31-07-22 19:30,2022,Universidad de Chile,Colo-Colo,1,3,2,14,0
+801,104973,31-07-22 02:30,2022,Curicó Unido,Everton,0,4,7,16,0
+802,104974,31-07-22 00:00,2022,Universidad Católica,Cobresal,1,0,1,13,1
+803,104975,30-07-22 21:00,2022,Deportes La Serena,Ñublense,3,0,9,5,1
+804,104976,30-07-22 18:30,2022,Deportes Antofagasta,Coquimbo Unido,2,1,3,17,1
+805,104977,30-07-22 02:30,2022,Unión La Calera,Palestino,2,2,11,12,
+806,104978,30-07-22 00:00,2022,Huachipato,Unión Española,2,5,20,8,0
+807,104979,26-07-22 00:00,2022,Unión Española,Curicó Unido,1,3,16,20,0
+808,104980,24-07-22 23:30,2022,Universidad Católica,Palestino,0,1,11,13,0
+809,104981,24-07-22 21:00,2022,O'Higgins,Universidad de Chile,1,0,14,10,1
+810,104982,24-07-22 02:00,2022,Everton,Unión La Calera,0,1,12,7,0
+811,104983,23-07-22 23:30,2022,Colo-Colo,Huachipato,1,0,8,2,1
+812,104984,23-07-22 21:00,2022,Coquimbo Unido,Deportes La Serena,2,0,5,3,1
+813,104985,23-07-22 18:30,2022,Deportes Antofagasta,Audax Italiano,2,3,0,17,0
+814,104986,23-07-22 01:00,2022,Ñublense,Cobresal,3,2,1,9,1
+815,104987,18-07-22 02:00,2022,Huachipato,O'Higgins,1,2,10,8,0
+816,104988,17-07-22 23:30,2022,Curicó Unido,Universidad Católica,3,2,13,16,1
+817,104989,17-07-22 21:00,2022,Universidad de Chile,Ñublense,0,1,9,14,0
+818,104990,17-07-22 18:30,2022,Deportes La Serena,Deportes Antofagasta,0,1,17,5,0
+819,104991,17-07-22 02:45,2022,Everton,Unión Española,2,1,20,7,1
+820,104992,17-07-22 00:15,2022,Cobresal,Unión La Calera,3,1,12,1,1
+821,104993,16-07-22 21:45,2022,Audax Italiano,Colo-Colo,1,2,2,0,0
+822,104994,16-07-22 19:15,2022,Palestino,Coquimbo Unido,5,1,3,11,1
+823,104995,11-07-22 02:30,2022,Unión La Calera,Ñublense,2,2,9,12,
+824,104996,11-07-22 00:00,2022,Colo-Colo,Deportes La Serena,3,0,5,2,1
+825,104997,10-07-22 21:30,2022,Deportes Antofagasta,Universidad de Chile,1,1,14,17,
+826,104998,10-07-22 02:00,2022,Coquimbo Unido,Everton,1,1,7,3,
+827,104999,09-07-22 23:30,2022,Audax Italiano,Huachipato,1,1,8,0,
+828,105000,09-07-22 21:00,2022,Curicó Unido,Cobresal,1,0,1,16,1
+829,105001,09-07-22 02:30,2022,O'Higgins,Palestino,1,2,11,10,0
+830,105002,04-07-22 02:00,2022,Cobresal,Deportes Antofagasta,2,1,17,1,1
+831,105003,03-07-22 23:30,2022,Universidad Católica,Coquimbo Unido,2,0,3,13,1
+832,105004,03-07-22 21:00,2022,Deportes La Serena,O'Higgins,1,0,10,5,1
+833,105005,03-07-22 02:00,2022,Huachipato,Curicó Unido,2,2,16,8,
+834,105006,02-07-22 23:30,2022,Universidad de Chile,Unión La Calera,2,1,12,14,1
+835,105007,02-07-22 21:00,2022,Palestino,Unión Española,1,0,20,11,1
+836,105008,02-07-22 00:00,2022,Everton,Colo-Colo,1,1,2,7,
+837,105009,01-07-22 01:00,2022,Ñublense,Audax Italiano,1,2,0,9,0
+838,105010,31-05-22 02:30,2022,Everton,O'Higgins,0,0,10,7,
+839,105011,31-05-22 00:00,2022,Colo-Colo,Ñublense,0,0,9,2,
+840,105012,30-05-22 02:00,2022,Unión Española,Unión La Calera,1,1,12,20,
+841,105013,29-05-22 23:30,2022,Universidad Católica,Deportes Antofagasta,1,0,17,13,1
+842,105014,29-05-22 02:00,2022,Huachipato,Palestino,2,1,11,8,1
+843,105015,28-05-22 23:30,2022,Cobresal,Universidad de Chile,1,0,14,1,1
+844,105016,28-05-22 21:00,2022,Deportes La Serena,Audax Italiano,3,2,0,5,1
+845,105017,28-05-22 02:30,2022,Curicó Unido,Coquimbo Unido,3,0,3,16,1
+846,105018,23-05-22 02:00,2022,Ñublense,Curicó Unido,3,1,16,9,1
+847,105019,22-05-22 21:00,2022,O'Higgins,Colo-Colo,1,1,2,10,
+848,105020,22-05-22 18:00,2022,Palestino,Cobresal,3,1,1,11,1
+849,105021,22-05-22 02:00,2022,Unión La Calera,Deportes La Serena,1,1,5,12,
+850,105022,21-05-22 23:30,2022,Universidad de Chile,Huachipato,3,2,8,14,1
+851,105023,21-05-22 21:00,2022,Audax Italiano,Universidad Católica,3,2,13,0,1
+852,105024,21-05-22 21:00,2022,Deportes Antofagasta,Everton,2,2,7,17,
+853,105025,21-05-22 01:00,2022,Coquimbo Unido,Unión Española,2,4,20,3,0
+854,105026,17-05-22 02:30,2022,Curicó Unido,Audax Italiano,4,1,0,16,1
+855,105027,15-05-22 23:30,2022,Huachipato,Ñublense,1,3,9,8,0
+856,105028,15-05-22 20:45,2022,Cobresal,O'Higgins,2,0,10,1,1
+857,105029,15-05-22 00:00,2022,Colo-Colo,Coquimbo Unido,4,0,3,2,1
+858,105030,14-05-22 21:30,2022,Everton,Universidad de Chile,2,1,14,7,1
+859,105031,14-05-22 18:30,2022,Deportes La Serena,Palestino,0,0,11,5,
+860,105032,14-05-22 02:30,2022,Unión Española,Deportes Antofagasta,2,0,17,20,1
+861,105033,14-05-22 00:00,2022,Universidad Católica,Unión La Calera,3,0,12,13,1
+862,105034,10-05-22 02:30,2022,Unión La Calera,Audax Italiano,1,0,0,12,1
+863,105035,10-05-22 00:00,2022,Curicó Unido,Colo-Colo,1,2,2,16,0
+864,105036,09-05-22 21:00,2022,Cobresal,Everton,0,0,7,1,
+865,105037,09-05-22 02:00,2022,Coquimbo Unido,Huachipato,1,2,8,3,0
+866,105038,08-05-22 23:30,2022,Ñublense,Universidad Católica,4,0,13,9,1
+867,105039,08-05-22 18:00,2022,Palestino,Deportes Antofagasta,1,0,17,11,1
+868,105040,07-05-22 23:30,2022,Universidad de Chile,Deportes La Serena,2,0,5,14,1
+869,105041,07-05-22 21:00,2022,O'Higgins,Unión Española,2,2,20,10,
+870,105042,30-04-22 18:00,2022,Deportes Antofagasta,O'Higgins,1,0,10,17,1
+871,105043,29-04-22 20:00,2022,Audax Italiano,Universidad de Chile,2,0,14,0,1
+872,105044,27-04-22 02:00,2022,Unión Española,Cobresal,2,2,1,20,
+873,105045,25-04-22 02:00,2022,Coquimbo Unido,Unión La Calera,3,2,12,3,1
+874,105046,24-04-22 23:30,2022,O'Higgins,Ñublense,1,0,9,10,1
+875,105047,24-04-22 18:30,2022,Universidad Católica,Colo-Colo,1,1,2,13,
+876,105048,23-04-22 21:00,2022,Deportes La Serena,Curicó Unido,1,3,16,5,0
+877,105049,23-04-22 18:30,2022,Deportes Antofagasta,Huachipato,0,0,8,17,
+878,105050,23-04-22 02:00,2022,Everton,Palestino,0,0,11,7,
+879,105051,19-04-22 02:30,2022,Unión La Calera,O'Higgins,0,0,10,12,
+880,105052,19-04-22 00:00,2022,Ñublense,Everton,2,1,7,9,1
+881,105053,18-04-22 00:00,2022,Colo-Colo,Cobresal,2,1,1,2,1
+882,105054,17-04-22 21:30,2022,Huachipato,Universidad Católica,1,0,13,8,1
+883,105055,17-04-22 18:30,2022,Curicó Unido,Deportes Antofagasta,2,0,17,16,1
+884,105056,16-04-22 23:30,2022,Universidad de Chile,Palestino,0,0,11,14,
+885,105057,16-04-22 21:00,2022,Audax Italiano,Coquimbo Unido,1,1,3,0,
+886,105058,15-04-22 22:30,2022,Deportes La Serena,Unión Española,1,2,20,5,0
+887,105059,11-04-22 02:00,2022,Unión La Calera,Curicó Unido,0,0,16,12,
+888,105060,10-04-22 23:30,2022,Unión Española,Colo-Colo,2,1,2,20,1
+889,105061,10-04-22 21:00,2022,Palestino,Ñublense,1,1,9,11,
+890,105062,10-04-22 18:30,2022,Cobresal,Audax Italiano,0,1,0,1,0
+891,105063,10-04-22 02:00,2022,Universidad Católica,Deportes La Serena,0,2,5,13,0
+892,105064,09-04-22 23:30,2022,Coquimbo Unido,Universidad de Chile,1,0,14,3,1
+893,105065,09-04-22 21:00,2022,Everton,Huachipato,0,1,8,7,0
+894,105066,05-04-22 02:30,2022,Curicó Unido,Palestino,0,0,11,16,
+895,105067,03-04-22 23:30,2022,Audax Italiano,Unión Española,0,1,20,0,0
+896,105068,03-04-22 21:00,2022,Huachipato,Cobresal,1,0,1,8,1
+897,105069,02-04-22 23:00,2022,Universidad Católica,Universidad de Chile,2,1,14,13,1
+898,105070,02-04-22 20:00,2022,Ñublense,Deportes Antofagasta,1,1,17,9,
+899,105071,02-04-22 01:30,2022,O'Higgins,Coquimbo Unido,2,1,3,10,1
+900,105072,01-04-22 22:30,2022,Deportes La Serena,Everton,1,3,7,5,0
+901,105073,01-04-22 00:00,2022,Colo-Colo,Unión La Calera,4,0,12,2,1
+902,105074,27-03-22 21:00,2022,Universidad de Chile,Unión Española,2,0,20,14,1
+903,105075,22-03-22 00:30,2022,Unión Española,Ñublense,1,0,9,20,1
+904,105076,21-03-22 22:00,2022,Deportes Antofagasta,Unión La Calera,0,0,12,17,
+905,105077,21-03-22 00:30,2022,Everton,Audax Italiano,0,0,0,7,
+906,105078,20-03-22 21:30,2022,Palestino,Colo-Colo,0,5,2,11,0
+907,105079,20-03-22 16:00,2022,Huachipato,Deportes La Serena,2,3,5,8,0
+908,105080,20-03-22 00:30,2022,Cobresal,Coquimbo Unido,2,1,3,1,1
+909,105081,19-03-22 22:00,2022,O'Higgins,Universidad Católica,2,1,13,10,1
+910,105082,18-03-22 00:30,2022,Universidad de Chile,Curicó Unido,1,1,16,14,
+911,105083,14-03-22 22:00,2022,Deportes Antofagasta,Colo-Colo,0,1,2,17,0
+912,105084,14-03-22 00:30,2022,Audax Italiano,Palestino,3,1,11,0,1
+913,105085,13-03-22 22:00,2022,Curicó Unido,O'Higgins,5,0,10,16,1
+914,105086,13-03-22 00:30,2022,Unión La Calera,Huachipato,1,0,8,12,1
+915,105087,12-03-22 22:00,2022,Universidad Católica,Everton,0,1,7,13,0
+916,105088,12-03-22 16:00,2022,Coquimbo Unido,Ñublense,0,1,9,3,0
+917,105089,11-03-22 22:00,2022,Deportes La Serena,Cobresal,2,3,1,5,0
+918,105090,07-03-22 00:30,2022,Cobresal,Universidad Católica,3,1,13,1,1
+919,105091,06-03-22 22:00,2022,O'Higgins,Audax Italiano,2,2,0,10,
+920,105092,06-03-22 16:00,2022,Colo-Colo,Universidad de Chile,4,1,14,2,1
+921,105093,06-03-22 00:30,2022,Everton,Curicó Unido,1,1,16,7,
+922,105094,05-03-22 22:00,2022,Unión Española,Huachipato,1,0,8,20,1
+923,105095,05-03-22 16:00,2022,Coquimbo Unido,Deportes Antofagasta,3,2,17,3,1
+924,105096,05-03-22 00:30,2022,Ñublense,Deportes La Serena,3,1,5,9,1
+925,105097,04-03-22 22:00,2022,Palestino,Unión La Calera,0,0,12,11,
+926,105098,01-03-22 00:30,2022,Universidad de Chile,O'Higgins,0,1,10,14,0
+927,105099,28-02-22 22:00,2022,Curicó Unido,Unión Española,0,1,20,16,0
+928,105100,27-02-22 22:00,2022,Palestino,Universidad Católica,3,2,13,11,1
+929,105101,27-02-22 16:00,2022,Huachipato,Colo-Colo,1,0,2,8,1
+930,105102,27-02-22 00:30,2022,Audax Italiano,Deportes Antofagasta,0,3,17,0,0
+931,105103,26-02-22 22:00,2022,Cobresal,Ñublense,1,1,9,1,
+932,105104,26-02-22 16:00,2022,Deportes La Serena,Coquimbo Unido,1,1,3,5,
+933,105105,26-02-22 00:00,2022,Unión La Calera,Everton,1,1,7,12,
+934,105106,21-02-22 22:00,2022,Ñublense,Universidad de Chile,3,2,14,9,1
+935,105107,21-02-22 00:30,2022,Universidad Católica,Curicó Unido,1,0,16,13,1
+936,105108,20-02-22 22:00,2022,Unión La Calera,Cobresal,0,2,1,12,0
+937,105109,20-02-22 16:00,2022,Coquimbo Unido,Palestino,2,2,11,3,
+938,105110,20-02-22 00:30,2022,Deportes Antofagasta,Deportes La Serena,2,2,5,17,
+939,105111,19-02-22 22:00,2022,Colo-Colo,Audax Italiano,1,1,0,2,
+940,105112,19-02-22 00:30,2022,Unión Española,Everton,1,1,7,20,
+941,105113,18-02-22 22:00,2022,O'Higgins,Huachipato,1,1,8,10,
+942,105114,15-02-22 00:30,2022,Cobresal,Curicó Unido,2,3,16,1,0
+943,105115,14-02-22 22:00,2022,Ñublense,Unión La Calera,0,0,12,9,
+944,105116,14-02-22 00:30,2022,Universidad Católica,Unión Española,2,1,20,13,1
+945,105117,13-02-22 22:00,2022,Deportes La Serena,Colo-Colo,1,1,2,5,
+946,105118,13-02-22 00:30,2022,Universidad de Chile,Deportes Antofagasta,2,1,17,14,1
+947,105119,12-02-22 22:00,2022,Huachipato,Audax Italiano,2,1,0,8,1
+948,105120,12-02-22 00:30,2022,Everton,Coquimbo Unido,2,0,3,7,1
+949,105121,11-02-22 22:00,2022,Palestino,O'Higgins,1,0,10,11,1
+950,105122,08-02-22 00:30,2022,Curicó Unido,Huachipato,4,0,8,16,1
+951,105123,07-02-22 22:00,2022,Audax Italiano,Ñublense,1,2,9,0,0
+952,105124,07-02-22 00:30,2022,Colo-Colo,Everton,2,0,7,2,1
+953,105125,06-02-22 22:00,2022,Unión La Calera,Universidad de Chile,2,4,14,12,0
+954,105126,06-02-22 16:00,2022,Deportes Antofagasta,Cobresal,0,1,1,17,0
+955,105127,06-02-22 00:30,2022,Coquimbo Unido,Universidad Católica,2,3,13,3,0
+956,105128,05-02-22 22:00,2022,Unión Española,Palestino,1,1,11,20,
+957,105129,05-02-22 00:00,2022,O'Higgins,Deportes La Serena,3,0,5,10,1
+958,104618,05-12-21 22:00,2021,Audax Italiano,Curicó Unido,1,1,16,0,
+959,104619,05-12-21 22:00,2021,Huachipato,Deportes Melipilla,3,1,22,8,1
+960,104620,05-12-21 22:00,2021,Universidad de Chile,Unión La Calera,3,2,12,14,1
+961,104621,05-12-21 22:00,2021,Unión Española,Cobresal,0,1,1,20,0
+962,104622,04-12-21 22:00,2021,Deportes Antofagasta,Colo-Colo,1,0,2,17,1
+963,104623,04-12-21 22:00,2021,Everton,Universidad Católica,0,3,13,7,0
+964,104624,04-12-21 22:00,2021,Deportes La Serena,Santiago Wanderers,0,0,19,5,
+965,104625,04-12-21 22:00,2021,Palestino,Ñublense,1,4,9,11,0
+966,104626,28-11-21 22:00,2021,Colo-Colo,Unión Española,0,1,20,2,0
+967,104627,28-11-21 22:00,2021,Curicó Unido,Palestino,1,1,11,16,
+968,104628,28-11-21 22:00,2021,Universidad Católica,Huachipato,2,0,8,13,1
+969,104629,28-11-21 22:00,2021,Unión La Calera,Deportes La Serena,1,2,5,12,0
+970,104630,28-11-21 16:00,2021,Santiago Wanderers,Audax Italiano,2,2,0,19,
+971,104631,27-11-21 22:00,2021,Cobresal,Universidad de Chile,0,0,14,1,
+972,104632,27-11-21 22:00,2021,Deportes Melipilla,Everton,1,0,7,22,1
+973,104633,27-11-21 22:00,2021,O'Higgins,Deportes Antofagasta,0,0,17,10,
+974,104634,16-11-21 00:00,2021,Universidad de Chile,O'Higgins,0,0,10,14,
+975,104635,15-11-21 21:30,2021,Huachipato,Santiago Wanderers,2,0,19,8,1
+976,104636,14-11-21 22:30,2021,Curicó Unido,Colo-Colo,0,0,2,16,
+977,104637,14-11-21 20:00,2021,Palestino,Cobresal,2,1,1,11,1
+978,104638,14-11-21 16:30,2021,Audax Italiano,Deportes Antofagasta,0,0,17,0,
+979,104639,14-11-21 01:00,2021,Everton,Unión La Calera,1,2,12,7,0
+980,104640,13-11-21 19:30,2021,Deportes La Serena,Universidad Católica,0,2,13,5,0
+981,104641,13-11-21 16:30,2021,Ñublense,Unión Española,6,1,20,9,1
+982,104642,10-11-21 23:00,2021,Colo-Colo,Deportes Melipilla,1,0,22,2,1
+983,104643,09-11-21 23:00,2021,Santiago Wanderers,Curicó Unido,0,3,16,19,0
+984,104644,09-11-21 00:30,2021,Unión Española,Palestino,1,3,11,20,0
+985,104645,08-11-21 22:00,2021,Deportes Antofagasta,Deportes La Serena,0,0,5,17,
+986,104646,08-11-21 01:00,2021,Unión La Calera,Huachipato,0,2,8,12,0
+987,104647,07-11-21 22:30,2021,Cobresal,Everton,2,2,7,1,
+988,104648,07-11-21 20:00,2021,O'Higgins,Ñublense,1,1,9,10,
+989,104649,07-11-21 16:00,2021,Universidad Católica,Universidad de Chile,1,0,14,13,1
+990,104650,06-11-21 22:00,2021,Colo-Colo,Santiago Wanderers,3,0,19,2,1
+991,104651,05-11-21 00:30,2021,Ñublense,Universidad de Chile,1,0,14,9,1
+992,104652,04-11-21 22:00,2021,Universidad Católica,Deportes Antofagasta,4,0,17,13,1
+993,104653,04-11-21 19:30,2021,Palestino,Unión La Calera,1,2,12,11,0
+994,104654,04-11-21 01:00,2021,Curicó Unido,O'Higgins,0,2,10,16,0
+995,104655,03-11-21 22:30,2021,Huachipato,Unión Española,1,0,20,8,1
+996,104656,03-11-21 20:00,2021,Deportes Melipilla,Cobresal,2,1,1,22,1
+997,104657,03-11-21 01:00,2021,Everton,Audax Italiano,1,2,0,7,0
+998,104658,01-11-21 00:30,2021,Unión La Calera,Deportes Melipilla,2,3,22,12,0
+999,104659,31-10-21 22:00,2021,O'Higgins,Universidad Católica,1,3,13,10,0
+1000,104660,31-10-21 16:30,2021,Deportes Antofagasta,Ñublense,2,1,9,17,1
+1001,104661,30-10-21 23:30,2021,Unión Española,Everton,3,2,7,20,1
+1002,104662,30-10-21 21:00,2021,Universidad de Chile,Curicó Unido,1,2,16,14,0
+1003,104663,29-10-21 22:50,2021,Deportes La Serena,Huachipato,2,2,8,5,
+1004,104664,29-10-21 20:30,2021,Santiago Wanderers,Palestino,1,1,11,19,
+1005,104665,28-10-21 23:00,2021,Audax Italiano,Colo-Colo,2,0,2,0,1
+1006,104666,26-10-21 16:00,2021,Cobresal,O'Higgins,2,3,10,1,0
+1007,104667,26-10-21 02:00,2021,Curicó Unido,Unión La Calera,1,1,12,16,
+1008,104668,25-10-21 21:00,2021,Palestino,Deportes La Serena,3,3,5,11,
+1009,104669,25-10-21 17:30,2021,Santiago Wanderers,Deportes Antofagasta,0,1,17,19,0
+1010,104670,25-10-21 01:00,2021,Huachipato,Audax Italiano,0,0,0,8,
+1011,104671,24-10-21 21:30,2021,Colo-Colo,Universidad Católica,2,1,13,2,1
+1012,104672,24-10-21 17:00,2021,Deportes Melipilla,Universidad de Chile,3,0,14,22,1
+1013,104673,23-10-21 23:00,2021,Ñublense,Everton,1,1,7,9,
+1014,104674,22-10-21 02:00,2021,Unión La Calera,Cobresal,1,2,1,12,0
+1015,104675,21-10-21 23:30,2021,Universidad de Chile,Palestino,0,1,11,14,0
+1016,104676,21-10-21 21:00,2021,Deportes Antofagasta,Unión Española,1,2,20,17,0
+1017,104677,21-10-21 02:00,2021,Everton,Huachipato,1,0,8,7,1
+1018,104678,20-10-21 23:30,2021,Universidad Católica,Santiago Wanderers,3,2,19,13,1
+1019,104679,20-10-21 19:00,2021,Deportes La Serena,Colo-Colo,1,4,2,5,0
+1020,104680,20-10-21 02:00,2021,O'Higgins,Deportes Melipilla,1,2,22,10,0
+1021,104681,19-10-21 23:30,2021,Audax Italiano,Ñublense,0,3,9,0,0
+1022,104682,17-10-21 01:00,2021,Deportes Melipilla,Deportes La Serena,1,1,5,22,
+1023,104683,16-10-21 22:30,2021,Unión Española,Curicó Unido,2,1,16,20,1
+1024,104684,16-10-21 20:00,2021,Santiago Wanderers,Everton,2,1,7,19,1
+1025,104685,16-10-21 16:00,2021,Cobresal,Universidad Católica,1,3,13,1,0
+1026,104686,16-10-21 02:00,2021,Ñublense,Unión La Calera,0,2,12,9,0
+1027,104687,15-10-21 23:30,2021,Universidad de Chile,Audax Italiano,0,1,0,14,0
+1028,104688,15-10-21 21:00,2021,Palestino,O'Higgins,2,2,10,11,
+1029,104689,15-10-21 17:30,2021,Huachipato,Deportes Antofagasta,0,1,17,8,0
+1030,104690,12-10-21 01:30,2021,Curicó Unido,Ñublense,0,0,9,16,
+1031,104691,11-10-21 21:00,2021,O'Higgins,Santiago Wanderers,1,0,19,10,1
+1032,104692,10-10-21 19:00,2021,Deportes La Serena,Cobresal,2,1,1,5,1
+1033,104693,10-10-21 01:30,2021,Colo-Colo,Huachipato,2,0,8,2,1
+1034,104694,09-10-21 23:00,2021,Deportes Antofagasta,Deportes Melipilla,1,0,22,17,1
+1035,104695,09-10-21 20:30,2021,Everton,Universidad de Chile,1,0,14,7,1
+1036,104696,09-10-21 17:30,2021,Audax Italiano,Palestino,2,3,11,0,0
+1037,104697,07-10-21 01:30,2021,Universidad Católica,Unión Española,2,1,20,13,1
+1038,104698,06-10-21 01:30,2021,Ñublense,Deportes La Serena,0,1,5,9,0
+1039,104699,05-10-21 02:00,2021,Huachipato,Curicó Unido,1,4,16,8,0
+1040,104700,04-10-21 23:30,2021,Deportes Melipilla,Santiago Wanderers,1,1,19,22,
+1041,104701,04-10-21 16:00,2021,Cobresal,Audax Italiano,1,2,0,1,0
+1042,104702,04-10-21 01:30,2021,Unión Española,O'Higgins,3,2,10,20,1
+1043,104703,03-10-21 23:00,2021,Universidad de Chile,Deportes Antofagasta,2,2,17,14,
+1044,104704,03-10-21 20:30,2021,Palestino,Colo-Colo,1,2,2,11,0
+1045,104705,03-10-21 01:30,2021,Unión La Calera,Universidad Católica,0,2,13,12,0
+1046,104706,01-10-21 02:00,2021,Audax Italiano,Unión Española,2,0,20,0,1
+1047,104707,30-09-21 23:30,2021,Colo-Colo,Ñublense,0,1,9,2,0
+1048,104708,30-09-21 21:00,2021,Curicó Unido,Cobresal,1,0,1,16,1
+1049,104709,30-09-21 02:00,2021,Universidad Católica,Deportes Melipilla,4,0,22,13,1
+1050,104710,29-09-21 23:30,2021,Deportes Antofagasta,Unión La Calera,1,3,12,17,0
+1051,104711,29-09-21 21:00,2021,Santiago Wanderers,Universidad de Chile,2,1,14,19,1
+1052,104712,29-09-21 02:00,2021,O'Higgins,Huachipato,2,0,8,10,1
+1053,104713,28-09-21 21:00,2021,Deportes La Serena,Everton,0,2,7,5,0
+1054,104714,26-09-21 21:30,2021,Universidad de Chile,Colo-Colo,1,3,2,14,0
+1055,104715,26-09-21 17:00,2021,Ñublense,Santiago Wanderers,1,2,19,9,0
+1056,104716,26-09-21 01:00,2021,Everton,Curicó Unido,0,0,16,7,
+1057,104717,25-09-21 22:30,2021,Deportes Melipilla,Audax Italiano,1,1,0,22,
+1058,104718,25-09-21 20:00,2021,Unión Española,Deportes La Serena,2,1,5,20,1
+1059,104719,25-09-21 17:00,2021,Cobresal,Deportes Antofagasta,2,0,17,1,1
+1060,104720,25-09-21 02:00,2021,Unión La Calera,O'Higgins,2,0,10,12,1
+1061,104721,24-09-21 23:30,2021,Huachipato,Palestino,1,1,11,8,
+1062,104722,17-09-21 16:00,2021,Cobresal,Huachipato,1,1,8,1,
+1063,104723,15-09-21 21:00,2021,Palestino,Deportes Melipilla,3,1,22,11,1
+1064,104724,15-09-21 00:00,2021,Colo-Colo,Everton,2,0,7,2,1
+1065,104725,14-09-21 19:00,2021,Deportes La Serena,O'Higgins,2,0,10,5,1
+1066,104726,14-09-21 00:00,2021,Unión Española,Universidad de Chile,2,3,14,20,0
+1067,104727,13-09-21 21:30,2021,Ñublense,Huachipato,2,2,8,9,
+1068,104728,13-09-21 01:00,2021,Curicó Unido,Universidad Católica,2,4,13,16,0
+1069,104729,12-09-21 22:30,2021,Audax Italiano,Unión La Calera,2,3,12,0,0
+1070,104730,12-09-21 20:00,2021,Santiago Wanderers,Cobresal,2,1,1,19,1
+1071,104731,09-09-21 01:30,2021,Everton,Palestino,1,0,11,7,1
+1072,104732,08-09-21 23:00,2021,O'Higgins,Colo-Colo,2,3,2,10,0
+1073,104733,08-09-21 20:30,2021,Unión La Calera,Santiago Wanderers,0,1,19,12,0
+1074,104734,08-09-21 01:00,2021,Universidad Católica,Audax Italiano,3,1,0,13,1
+1075,104735,07-09-21 22:30,2021,Deportes Antofagasta,Curicó Unido,1,1,16,17,
+1076,104736,07-09-21 20:00,2021,Deportes Melipilla,Unión Española,0,3,20,22,0
+1077,104737,07-09-21 01:00,2021,Universidad de Chile,Deportes La Serena,1,1,5,14,
+1078,104738,06-09-21 16:00,2021,Cobresal,Ñublense,4,1,9,1,1
+1079,104739,31-08-21 03:00,2021,Curicó Unido,Deportes La Serena,2,0,5,16,1
+1080,104740,31-08-21 00:30,2021,Audax Italiano,O'Higgins,1,0,10,0,1
+1081,104741,30-08-21 01:00,2021,Unión Española,Unión La Calera,2,1,12,20,1
+1082,104742,29-08-21 22:30,2021,Colo-Colo,Cobresal,0,1,1,2,0
+1083,104743,29-08-21 20:00,2021,Huachipato,Universidad de Chile,1,1,14,8,
+1084,104744,29-08-21 17:30,2021,Everton,Deportes Antofagasta,1,1,17,7,
+1085,104745,29-08-21 02:00,2021,Ñublense,Deportes Melipilla,3,0,22,9,1
+1086,104746,28-08-21 21:00,2021,Palestino,Universidad Católica,3,0,13,11,1
+1087,104747,27-08-21 01:00,2021,O'Higgins,Everton,1,0,7,10,1
+1088,104748,26-08-21 22:30,2021,Santiago Wanderers,Unión Española,1,2,20,19,0
+1089,104749,26-08-21 20:00,2021,Deportes La Serena,Audax Italiano,0,2,0,5,0
+1090,104750,26-08-21 01:00,2021,Universidad Católica,Ñublense,2,2,9,13,
+1091,104751,25-08-21 22:30,2021,Unión La Calera,Colo-Colo,1,1,2,12,
+1092,104752,25-08-21 20:00,2021,Deportes Antofagasta,Palestino,2,1,11,17,1
+1093,104753,25-08-21 17:30,2021,Deportes Melipilla,Curicó Unido,1,1,16,22,
+1094,104754,23-08-21 01:00,2021,Universidad Católica,Everton,2,0,7,13,1
+1095,104755,22-08-21 22:30,2021,Unión La Calera,Universidad de Chile,1,4,14,12,0
+1096,104756,22-08-21 20:00,2021,Deportes Melipilla,Huachipato,1,2,8,22,0
+1097,104757,22-08-21 17:00,2021,Cobresal,Unión Española,2,0,20,1,1
+1098,104758,22-08-21 01:00,2021,Curicó Unido,Audax Italiano,2,2,0,16,
+1099,104759,21-08-21 22:30,2021,Colo-Colo,Deportes Antofagasta,2,0,17,2,1
+1100,104760,21-08-21 20:00,2021,Ñublense,Palestino,2,2,11,9,
+1101,104761,21-08-21 17:30,2021,Santiago Wanderers,Deportes La Serena,2,2,5,19,
+1102,104762,16-08-21 01:00,2021,Huachipato,Universidad Católica,2,1,13,8,1
+1103,104763,15-08-21 22:30,2021,Universidad de Chile,Cobresal,0,2,1,14,0
+1104,104764,15-08-21 20:00,2021,Palestino,Curicó Unido,0,2,16,11,0
+1105,104765,15-08-21 01:00,2021,Everton,Deportes Melipilla,1,2,22,7,0
+1106,104766,14-08-21 22:30,2021,Unión Española,Colo-Colo,0,1,2,20,0
+1107,104767,14-08-21 20:00,2021,Deportes La Serena,Unión La Calera,1,2,12,5,0
+1108,104768,14-08-21 17:30,2021,Deportes Antofagasta,O'Higgins,2,1,10,17,1
+1109,104769,14-08-21 01:00,2021,Audax Italiano,Santiago Wanderers,1,0,19,0,1
+1110,104770,09-08-21 17:00,2021,Cobresal,Palestino,3,1,11,1,1
+1111,104771,09-08-21 02:00,2021,Unión La Calera,Everton,1,0,7,12,1
+1112,104772,08-08-21 23:30,2021,Colo-Colo,Curicó Unido,2,0,16,2,1
+1113,104773,08-08-21 21:00,2021,Deportes Antofagasta,Audax Italiano,0,1,0,17,0
+1114,104774,08-08-21 18:30,2021,Santiago Wanderers,Huachipato,1,4,8,19,0
+1115,104775,08-08-21 02:00,2021,Universidad Católica,Deportes La Serena,4,3,5,13,1
+1116,104776,07-08-21 23:30,2021,Unión Española,Ñublense,3,2,9,20,1
+1117,104777,07-08-21 21:00,2021,O'Higgins,Universidad de Chile,1,3,14,10,0
+1118,104778,04-08-21 02:30,2021,Everton,Cobresal,3,0,1,7,1
+1119,104779,03-08-21 02:30,2021,Curicó Unido,Santiago Wanderers,2,1,19,16,1
+1120,104780,03-08-21 00:00,2021,Ñublense,O'Higgins,0,0,10,9,
+1121,104781,02-08-21 20:30,2021,Deportes La Serena,Deportes Antofagasta,1,1,17,5,
+1122,104782,02-08-21 02:00,2021,Deportes Melipilla,Colo-Colo,2,4,2,22,0
+1123,104783,01-08-21 22:00,2021,Universidad de Chile,Universidad Católica,2,1,13,14,1
+1124,104784,01-08-21 19:30,2021,Palestino,Unión Española,3,2,20,11,1
+1125,104785,01-08-21 17:00,2021,Huachipato,Unión La Calera,0,0,12,8,
+1126,104786,30-07-21 01:00,2021,Universidad de Chile,Ñublense,1,1,9,14,
+1127,104787,29-07-21 21:00,2021,Santiago Wanderers,Colo-Colo,0,4,2,19,0
+1128,104788,29-07-21 18:30,2021,Deportes Antofagasta,Universidad Católica,3,2,13,17,1
+1129,104789,29-07-21 02:30,2021,Unión La Calera,Palestino,2,1,11,12,1
+1130,104790,29-07-21 00:00,2021,O'Higgins,Curicó Unido,2,2,16,10,
+1131,104791,28-07-21 21:30,2021,Unión Española,Huachipato,3,1,8,20,1
+1132,104792,28-07-21 17:00,2021,Cobresal,Deportes Melipilla,1,1,22,1,
+1133,104793,28-07-21 01:00,2021,Audax Italiano,Everton,0,2,7,0,0
+1134,104794,26-07-21 02:00,2021,Universidad Católica,O'Higgins,3,0,10,13,1
+1135,104795,25-07-21 23:30,2021,Curicó Unido,Universidad de Chile,1,2,14,16,0
+1136,104796,25-07-21 21:00,2021,Palestino,Santiago Wanderers,2,0,19,11,1
+1137,104797,25-07-21 18:30,2021,Huachipato,Deportes La Serena,0,0,5,8,
+1138,104798,25-07-21 02:00,2021,Colo-Colo,Audax Italiano,1,1,0,2,
+1139,104799,24-07-21 23:30,2021,Deportes Melipilla,Unión La Calera,3,3,12,22,
+1140,104800,24-07-21 21:00,2021,Ñublense,Deportes Antofagasta,0,0,17,9,
+1141,104801,24-07-21 02:30,2021,Everton,Unión Española,2,0,20,7,1
+1142,104802,21-07-21 02:30,2021,Universidad de Chile,Deportes Melipilla,2,0,22,14,1
+1143,104803,20-07-21 21:00,2021,Deportes La Serena,Palestino,4,3,11,5,1
+1144,104804,20-07-21 02:30,2021,Everton,Ñublense,0,0,9,7,
+1145,104805,20-07-21 00:00,2021,Audax Italiano,Huachipato,3,3,8,0,
+1146,104806,17-07-21 22:00,2021,Universidad Católica,Colo-Colo,0,0,2,13,
+1147,104807,17-07-21 02:30,2021,Unión La Calera,Curicó Unido,1,0,16,12,1
+1148,104808,16-07-21 18:30,2021,Deportes Antofagasta,Santiago Wanderers,1,0,19,17,1
+1149,104809,16-07-21 02:00,2021,O'Higgins,Cobresal,1,1,1,10,
+1150,104810,15-07-21 18:30,2021,Palestino,Huachipato,2,0,8,11,1
+1151,104811,15-06-21 18:30,2021,Palestino,Audax Italiano,0,2,0,11,0
+1152,104812,08-06-21 02:30,2021,Ñublense,Audax Italiano,1,0,0,9,1
+1153,104813,07-06-21 02:30,2021,Deportes Melipilla,O'Higgins,3,1,10,22,1
+1154,104814,07-06-21 00:00,2021,Colo-Colo,Deportes La Serena,2,0,5,2,1
+1155,104815,06-06-21 17:30,2021,Unión Española,Deportes Antofagasta,1,1,17,20,
+1156,104816,06-06-21 02:30,2021,Huachipato,Everton,0,0,7,8,
+1157,104817,05-06-21 21:30,2021,Palestino,Universidad de Chile,0,0,14,11,
+1158,104818,05-06-21 19:00,2021,Santiago Wanderers,Universidad Católica,0,1,13,19,0
+1159,104819,05-06-21 16:30,2021,Cobresal,Unión La Calera,0,1,12,1,0
+1160,104820,01-06-21 02:30,2021,Audax Italiano,Universidad de Chile,2,1,14,0,1
+1161,104821,01-06-21 00:00,2021,Unión La Calera,Ñublense,1,0,9,12,1
+1162,104822,31-05-21 21:30,2021,Deportes Antofagasta,Huachipato,1,0,8,17,1
+1163,104823,31-05-21 01:00,2021,Universidad Católica,Cobresal,2,1,1,13,1
+1164,104824,30-05-21 22:00,2021,Everton,Santiago Wanderers,1,0,19,7,1
+1165,104825,29-05-21 23:30,2021,O'Higgins,Palestino,1,0,11,10,1
+1166,104826,29-05-21 21:00,2021,Deportes La Serena,Deportes Melipilla,5,1,22,5,1
+1167,104827,29-05-21 02:00,2021,Curicó Unido,Unión Española,1,2,20,16,0
+1168,104828,24-05-21 02:30,2021,Universidad de Chile,Everton,0,1,7,14,0
+1169,104829,23-05-21 21:00,2021,Huachipato,Colo-Colo,0,2,2,8,0
+1170,104830,23-05-21 18:30,2021,Deportes Melipilla,Deportes Antofagasta,1,1,17,22,
+1171,104831,23-05-21 02:30,2021,Unión Española,Universidad Católica,3,2,13,20,1
+1172,104832,23-05-21 00:00,2021,Santiago Wanderers,O'Higgins,0,0,10,19,
+1173,104833,22-05-21 21:30,2021,Ñublense,Curicó Unido,2,0,16,9,1
+1174,104834,22-05-21 17:00,2021,Cobresal,Deportes La Serena,2,0,5,1,1
+1175,104835,10-05-21 00:00,2021,Audax Italiano,Cobresal,0,0,1,0,
+1176,104836,09-05-21 21:30,2021,Deportes Antofagasta,Universidad de Chile,1,2,14,17,0
+1177,104837,09-05-21 18:00,2021,Curicó Unido,Huachipato,2,2,8,16,
+1178,104838,09-05-21 02:30,2021,Colo-Colo,Palestino,1,2,11,2,0
+1179,104839,09-05-21 00:00,2021,Santiago Wanderers,Deportes Melipilla,0,3,22,19,0
+1180,104840,08-05-21 21:30,2021,Deportes La Serena,Ñublense,1,0,9,5,1
+1181,104841,08-05-21 18:00,2021,Universidad Católica,Unión La Calera,3,0,12,13,1
+1182,104842,08-05-21 02:00,2021,O'Higgins,Unión Española,1,4,20,10,0
+1183,104843,04-05-21 02:30,2021,Universidad de Chile,Santiago Wanderers,1,0,19,14,1
+1184,104844,03-05-21 00:00,2021,Deportes Melipilla,Universidad Católica,2,0,13,22,1
+1185,104845,02-05-21 21:30,2021,Huachipato,O'Higgins,0,1,10,8,0
+1186,104846,02-05-21 17:00,2021,Cobresal,Curicó Unido,2,0,16,1,1
+1187,104847,02-05-21 00:00,2021,Ñublense,Colo-Colo,5,1,2,9,1
+1188,104848,01-05-21 21:30,2021,Unión Española,Audax Italiano,1,1,0,20,
+1189,104849,01-05-21 18:30,2021,Unión La Calera,Deportes Antofagasta,2,1,17,12,1
+1190,104850,01-05-21 02:00,2021,Everton,Deportes La Serena,0,4,5,7,0
+1191,104851,27-04-21 02:30,2021,Audax Italiano,Deportes Melipilla,1,0,22,0,1
+1192,104852,25-04-21 22:00,2021,Colo-Colo,Universidad de Chile,1,0,14,2,1
+1193,104853,25-04-21 02:30,2021,Santiago Wanderers,Ñublense,1,2,9,19,0
+1194,104854,25-04-21 00:00,2021,O'Higgins,Unión La Calera,1,0,12,10,1
+1195,104855,24-04-21 21:30,2021,Deportes La Serena,Unión Española,0,0,20,5,
+1196,104856,24-04-21 18:00,2021,Deportes Antofagasta,Cobresal,2,1,1,17,1
+1197,104857,24-04-21 02:00,2021,Curicó Unido,Everton,1,1,7,16,
+1198,104858,20-04-21 02:30,2021,Universidad de Chile,Unión Española,2,1,20,14,1
+1199,104859,18-04-21 21:00,2021,Everton,Colo-Colo,0,2,2,7,0
+1200,104860,18-04-21 17:00,2021,Cobresal,Santiago Wanderers,2,1,19,1,1
+1201,104861,18-04-21 02:30,2021,Unión La Calera,Audax Italiano,1,1,0,12,
+1202,104862,18-04-21 00:00,2021,O'Higgins,Deportes La Serena,0,0,5,10,
+1203,104863,17-04-21 02:30,2021,Universidad Católica,Curicó Unido,2,1,16,13,1
+1204,104864,17-04-21 00:00,2021,Huachipato,Ñublense,5,3,9,8,1
+1205,104865,16-04-21 21:30,2021,Deportes Melipilla,Palestino,0,1,11,22,0
+1206,104866,12-04-21 23:15,2021,Curicó Unido,Deportes Antofagasta,1,1,17,16,
+1207,104867,12-04-21 21:00,2021,Palestino,Everton,1,1,7,11,
+1208,104868,12-04-21 18:00,2021,Ñublense,Cobresal,3,1,1,9,1
+1209,104869,12-04-21 02:00,2021,Colo-Colo,O'Higgins,1,2,10,2,0
+1210,104870,11-04-21 23:30,2021,Santiago Wanderers,Unión La Calera,1,2,12,19,0
+1211,104871,11-04-21 21:00,2021,Deportes La Serena,Universidad de Chile,0,0,14,5,
+1212,104872,11-04-21 00:30,2021,Audax Italiano,Universidad Católica,1,0,13,0,1
+1213,104873,10-04-21 22:00,2021,Unión Española,Deportes Melipilla,0,2,22,20,0
+1214,104874,05-04-21 03:30,2021,O'Higgins,Audax Italiano,0,0,0,10,
+1215,104875,05-04-21 01:15,2021,Universidad Católica,Palestino,2,1,11,13,1
+1216,104876,04-04-21 23:00,2021,Deportes La Serena,Curicó Unido,2,0,16,5,1
+1217,104877,04-04-21 01:30,2021,Cobresal,Colo-Colo,1,2,2,1,0
+1218,104878,03-04-21 23:00,2021,Universidad de Chile,Huachipato,1,1,8,14,
+1219,104879,03-04-21 16:00,2021,Deportes Melipilla,Ñublense,1,1,9,22,
+1220,104880,03-04-21 00:00,2021,Unión La Calera,Unión Española,1,0,20,12,1
+1221,104881,02-04-21 21:00,2021,Deportes Antofagasta,Everton,1,2,7,17,0
+1222,104882,31-03-21 01:00,2021,Audax Italiano,Deportes La Serena,2,1,5,0,1
+1223,104883,29-03-21 00:30,2021,Ñublense,Universidad Católica,0,1,13,9,0
+1224,104884,28-03-21 22:00,2021,Huachipato,Cobresal,0,0,1,8,
+1225,104885,28-03-21 15:45,2021,Palestino,Deportes Antofagasta,2,4,17,11,0
+1226,104886,28-03-21 01:00,2021,Unión Española,Santiago Wanderers,3,1,19,20,1
+1227,104887,27-03-21 22:30,2021,Colo-Colo,Unión La Calera,0,0,12,2,
+1228,104888,27-03-21 20:00,2021,Everton,O'Higgins,1,1,10,7,
+1229,104889,27-03-21 15:00,2021,Curicó Unido,Deportes Melipilla,2,0,22,16,1
+1230,104311,17-02-21 22:00,2020,Colo-Colo,Universidad de Concepción,1,0,15,2,1
+1231,104312,15-02-21 14:30,2020,Cobresal,Unión Española,4,1,20,1,1
+1232,104313,14-02-21 22:00,2020,Deportes Iquique,Santiago Wanderers,2,0,19,18,1
+1233,104314,14-02-21 22:00,2020,Deportes La Serena,Audax Italiano,0,2,0,5,0
+1234,104315,14-02-21 22:00,2020,O'Higgins,Colo-Colo,1,1,2,10,
+1235,104316,14-02-21 22:00,2020,Palestino,Coquimbo Unido,2,2,3,11,
+1236,104317,14-02-21 14:30,2020,Everton,Huachipato,1,0,8,7,1
+1237,104318,14-02-21 14:30,2020,Universidad de Concepción,Universidad Católica,1,2,13,15,0
+1238,104319,13-02-21 22:30,2020,Universidad de Chile,Deportes Antofagasta,3,1,17,14,1
+1239,104320,13-02-21 22:30,2020,Unión La Calera,Curicó Unido,2,3,16,12,0
+1240,104321,12-02-21 01:00,2020,Huachipato,Palestino,1,0,11,8,1
+1241,104322,11-02-21 22:30,2020,Audax Italiano,Deportes Iquique,1,1,18,0,
+1242,104323,11-02-21 22:30,2020,Colo-Colo,Cobresal,0,0,1,2,
+1243,104324,11-02-21 22:30,2020,Coquimbo Unido,Everton,3,0,7,3,1
+1244,104325,11-02-21 22:30,2020,Santiago Wanderers,Universidad de Concepción,1,1,15,19,
+1245,104326,11-02-21 01:30,2020,Universidad Católica,Unión La Calera,0,0,12,13,
+1246,104327,10-02-21 22:30,2020,Curicó Unido,Universidad de Chile,0,0,14,16,
+1247,104328,10-02-21 22:30,2020,Unión Española,Deportes La Serena,1,1,5,20,
+1248,104329,10-02-21 14:30,2020,Deportes Antofagasta,O'Higgins,1,0,10,17,1
+1249,104330,08-02-21 01:45,2020,Cobresal,Huachipato,2,1,8,1,1
+1250,104331,07-02-21 21:00,2020,Universidad de Concepción,Coquimbo Unido,2,1,3,15,1
+1251,104332,07-02-21 01:30,2020,Deportes Iquique,Colo-Colo,0,0,2,18,
+1252,104333,06-02-21 23:15,2020,Universidad de Chile,Unión Española,3,0,20,14,1
+1253,104334,06-02-21 21:00,2020,Everton,Palestino,1,3,11,7,0
+1254,104335,06-02-21 14:30,2020,O'Higgins,Audax Italiano,0,0,0,10,
+1255,104336,06-02-21 01:30,2020,Curicó Unido,Santiago Wanderers,1,3,19,16,0
+1256,104337,05-02-21 23:15,2020,Unión La Calera,Deportes Antofagasta,1,1,17,12,
+1257,104338,05-02-21 21:00,2020,Deportes La Serena,Universidad Católica,1,2,13,5,0
+1258,104339,05-02-21 00:00,2020,Coquimbo Unido,Cobresal,0,1,1,3,0
+1259,104340,02-02-21 01:00,2020,Deportes Iquique,Coquimbo Unido,2,2,3,18,
+1260,104341,01-02-21 01:00,2020,Curicó Unido,Unión Española,2,4,20,16,0
+1261,104342,31-01-21 22:30,2020,Colo-Colo,Unión La Calera,2,1,12,2,1
+1262,104343,30-01-21 23:00,2020,O'Higgins,Universidad Católica,2,0,13,10,1
+1263,104344,29-01-21 23:00,2020,Coquimbo Unido,Universidad de Chile,0,1,14,3,0
+1264,104345,29-01-21 00:00,2020,Unión La Calera,Deportes Iquique,1,2,18,12,0
+1265,104346,27-01-21 00:00,2020,Unión Española,Coquimbo Unido,0,1,3,20,0
+1266,104347,26-01-21 00:00,2020,Universidad Católica,Palestino,2,3,11,13,0
+1267,104348,24-01-21 23:15,2020,Universidad de Chile,Deportes Iquique,2,2,18,14,
+1268,104349,24-01-21 21:00,2020,Deportes La Serena,Curicó Unido,2,0,16,5,1
+1269,104350,24-01-21 00:30,2020,Cobresal,Unión La Calera,1,1,12,1,
+1270,104351,23-01-21 22:00,2020,Colo-Colo,Coquimbo Unido,2,1,3,2,1
+1271,104352,21-01-21 01:30,2020,Coquimbo Unido,Curicó Unido,0,0,16,3,
+1272,104353,20-01-21 01:30,2020,O'Higgins,Universidad de Concepción,0,0,15,10,
+1273,104354,19-01-21 23:15,2020,Universidad Católica,Everton,1,1,7,13,
+1274,104355,19-01-21 21:00,2020,Huachipato,Unión Española,4,1,20,8,1
+1275,104356,19-01-21 14:30,2020,Deportes Antofagasta,Deportes Iquique,3,1,18,17,1
+1276,104357,18-01-21 23:15,2020,Audax Italiano,Unión La Calera,1,3,12,0,0
+1277,104358,18-01-21 21:00,2020,Santiago Wanderers,Deportes La Serena,0,0,5,19,
+1278,104359,18-01-21 14:30,2020,Palestino,Cobresal,3,2,1,11,1
+1279,104360,17-01-21 22:00,2020,Colo-Colo,Universidad de Chile,0,0,14,2,
+1280,104361,16-01-21 01:30,2020,Huachipato,Santiago Wanderers,4,0,19,8,1
+1281,104362,15-01-21 23:15,2020,Curicó Unido,O'Higgins,1,3,10,16,0
+1282,104363,15-01-21 21:00,2020,Deportes La Serena,Unión La Calera,0,3,12,5,0
+1283,104364,15-01-21 14:30,2020,Cobresal,Deportes Antofagasta,3,1,17,1,1
+1284,104365,15-01-21 01:30,2020,Unión Española,Universidad Católica,1,1,13,20,
+1285,104366,14-01-21 23:15,2020,Universidad de Chile,Palestino,1,1,11,14,
+1286,104367,14-01-21 21:00,2020,Everton,Audax Italiano,2,1,0,7,1
+1287,104368,13-01-21 21:00,2020,Universidad de Concepción,Colo-Colo,1,1,2,15,
+1288,104369,12-01-21 14:30,2020,O'Higgins,Deportes Iquique,2,2,18,10,
+1289,104370,12-01-21 01:30,2020,Audax Italiano,Huachipato,2,0,8,0,1
+1290,104371,11-01-21 23:15,2020,Santiago Wanderers,Cobresal,1,0,1,19,1
+1291,104372,11-01-21 21:00,2020,Deportes Antofagasta,Deportes La Serena,2,2,5,17,
+1292,104373,11-01-21 14:30,2020,Palestino,Unión Española,2,2,20,11,
+1293,104374,11-01-21 01:00,2020,Unión La Calera,Universidad de Concepción,1,2,15,12,0
+1294,104375,10-01-21 22:30,2020,Colo-Colo,Everton,1,0,7,2,1
+1295,104376,10-01-21 14:30,2020,Universidad Católica,Curicó Unido,1,1,16,13,
+1296,104377,08-01-21 14:30,2020,Cobresal,Audax Italiano,1,2,0,1,0
+1297,104378,08-01-21 01:30,2020,Deportes Iquique,Universidad Católica,0,1,13,18,0
+1298,104379,07-01-21 23:15,2020,Huachipato,Unión La Calera,4,3,12,8,1
+1299,104380,07-01-21 21:00,2020,Universidad de Concepción,Palestino,1,1,11,15,
+1300,104381,07-01-21 14:30,2020,Curicó Unido,Deportes Antofagasta,2,0,17,16,1
+1301,104382,06-01-21 23:15,2020,Universidad de Chile,O'Higgins,0,1,10,14,0
+1302,104383,06-01-21 21:00,2020,Deportes La Serena,Everton,1,1,7,5,
+1303,104384,06-01-21 14:30,2020,Santiago Wanderers,Colo-Colo,3,0,2,19,1
+1304,104385,05-01-21 01:30,2020,Audax Italiano,Unión Española,2,2,20,0,
+1305,104386,04-01-21 23:15,2020,Universidad Católica,Huachipato,3,0,8,13,1
+1306,104387,04-01-21 14:30,2020,Palestino,Curicó Unido,4,2,16,11,1
+1307,104388,03-01-21 23:15,2020,Universidad de Chile,Universidad de Concepción,2,0,15,14,1
+1308,104389,03-01-21 14:30,2020,Deportes Antofagasta,Colo-Colo,0,1,2,17,0
+1309,104390,02-01-21 23:15,2020,Unión La Calera,Santiago Wanderers,3,0,19,12,1
+1310,104391,02-01-21 21:00,2020,Everton,Deportes Iquique,1,0,18,7,1
+1311,104392,02-01-21 14:30,2020,O'Higgins,Deportes La Serena,1,1,5,10,
+1312,104393,31-12-20 00:30,2020,Universidad Católica,Santiago Wanderers,1,1,19,13,
+1313,104394,30-12-20 14:30,2020,Unión La Calera,O'Higgins,0,1,10,12,0
+1314,104395,28-12-20 23:30,2020,Universidad de Concepción,Everton,0,0,7,15,
+1315,104396,28-12-20 21:00,2020,Cobresal,Universidad de Chile,2,0,14,1,1
+1316,104397,28-12-20 14:30,2020,Deportes Iquique,Palestino,0,2,11,18,0
+1317,104398,27-12-20 23:15,2020,Audax Italiano,Universidad Católica,2,2,13,0,
+1318,104399,27-12-20 21:00,2020,Huachipato,Coquimbo Unido,0,1,3,8,0
+1319,104400,27-12-20 14:30,2020,Unión Española,Deportes Antofagasta,1,1,17,20,
+1320,104401,27-12-20 00:30,2020,Santiago Wanderers,O'Higgins,1,0,10,19,1
+1321,104402,23-12-20 22:30,2020,Universidad de Chile,Universidad Católica,0,0,13,14,
+1322,104403,23-12-20 14:30,2020,Coquimbo Unido,Deportes Antofagasta,0,1,17,3,0
+1323,104404,22-12-20 14:30,2020,Everton,Cobresal,3,0,1,7,1
+1324,104405,21-12-20 22:00,2020,Universidad de Concepción,Deportes La Serena,0,2,5,15,0
+1325,104406,21-12-20 01:30,2020,Coquimbo Unido,O'Higgins,0,3,10,3,0
+1326,104407,20-12-20 23:15,2020,Universidad de Chile,Huachipato,2,2,8,14,
+1327,104408,20-12-20 21:00,2020,Deportes Antofagasta,Santiago Wanderers,1,1,19,17,
+1328,104409,20-12-20 14:30,2020,Palestino,Audax Italiano,1,0,0,11,1
+1329,104410,19-12-20 22:00,2020,Universidad Católica,Colo-Colo,0,0,2,13,
+1330,104411,17-12-20 23:30,2020,Huachipato,Curicó Unido,1,0,16,8,1
+1331,104412,17-12-20 21:00,2020,Deportes La Serena,Universidad de Chile,0,0,14,5,
+1332,104413,17-12-20 14:30,2020,Audax Italiano,Deportes Antofagasta,3,0,17,0,1
+1333,104414,17-12-20 00:30,2020,Everton,Unión Española,1,2,20,7,0
+1334,104415,16-12-20 22:00,2020,Deportes Iquique,Universidad de Concepción,4,0,15,18,1
+1335,104416,16-12-20 14:30,2020,Palestino,Santiago Wanderers,3,1,19,11,1
+1336,104417,14-12-20 22:00,2020,Curicó Unido,Cobresal,0,1,1,16,0
+1337,104418,14-12-20 14:30,2020,Deportes Antofagasta,Huachipato,2,1,8,17,1
+1338,104419,13-12-20 23:15,2020,Santiago Wanderers,Everton,2,1,7,19,1
+1339,104420,13-12-20 21:00,2020,Deportes La Serena,Coquimbo Unido,1,0,3,5,1
+1340,104421,13-12-20 00:30,2020,Universidad de Concepción,Audax Italiano,3,1,0,15,1
+1341,104422,12-12-20 22:00,2020,Unión Española,Colo-Colo,1,2,2,20,0
+1342,104423,11-12-20 01:30,2020,Everton,Curicó Unido,3,1,16,7,1
+1343,104424,09-12-20 22:30,2020,Audax Italiano,Universidad de Chile,1,3,14,0,0
+1344,104425,09-12-20 14:30,2020,Palestino,Unión La Calera,3,1,12,11,1
+1345,104426,09-12-20 01:00,2020,O'Higgins,Huachipato,2,1,8,10,1
+1346,104427,08-12-20 22:30,2020,Colo-Colo,Deportes La Serena,0,2,5,2,0
+1347,104428,08-12-20 19:45,2020,Deportes Iquique,Unión Española,1,1,20,18,
+1348,104429,08-12-20 14:30,2020,Cobresal,Universidad de Concepción,3,1,15,1,1
+1349,104430,06-12-20 23:30,2020,Unión La Calera,Everton,6,2,7,12,1
+1350,104431,06-12-20 14:30,2020,Santiago Wanderers,Coquimbo Unido,1,1,3,19,
+1351,104432,05-12-20 21:00,2020,Huachipato,Colo-Colo,2,2,2,8,
+1352,104433,04-12-20 21:00,2020,Deportes La Serena,Deportes Iquique,1,0,18,5,1
+1353,104434,04-12-20 14:30,2020,Cobresal,O'Higgins,1,1,10,1,
+1354,104435,04-12-20 00:00,2020,Unión Española,Universidad de Concepción,1,1,15,20,
+1355,104436,03-12-20 14:30,2020,Curicó Unido,Audax Italiano,4,1,0,16,1
+1356,104437,02-12-20 14:30,2020,Deportes Antofagasta,Palestino,1,1,11,17,
+1357,104438,25-11-20 22:00,2020,Colo-Colo,Curicó Unido,0,2,16,2,0
+1358,104439,25-11-20 01:30,2020,Audax Italiano,Santiago Wanderers,1,1,19,0,
+1359,104440,24-11-20 01:30,2020,Unión Española,O'Higgins,0,2,10,20,0
+1360,104441,23-11-20 23:15,2020,Universidad de Concepción,Huachipato,0,1,8,15,0
+1361,104442,23-11-20 21:00,2020,Deportes Iquique,Cobresal,0,0,1,18,
+1362,104443,23-11-20 01:30,2020,Universidad Católica,Deportes Antofagasta,5,3,17,13,1
+1363,104444,22-11-20 23:15,2020,Everton,Universidad de Chile,1,1,14,7,
+1364,104445,22-11-20 14:30,2020,Palestino,Deportes La Serena,1,3,5,11,0
+1365,104446,21-11-20 23:15,2020,Coquimbo Unido,Unión La Calera,1,2,12,3,0
+1366,104447,20-11-20 01:00,2020,Santiago Wanderers,Unión Española,1,0,20,19,1
+1367,104448,19-11-20 22:30,2020,Colo-Colo,Audax Italiano,1,0,0,2,1
+1368,104449,19-11-20 20:15,2020,Huachipato,Deportes Iquique,1,1,18,8,
+1369,104450,19-11-20 14:30,2020,Deportes Antofagasta,Everton,1,1,7,17,
+1370,104451,19-11-20 01:30,2020,Coquimbo Unido,Universidad Católica,2,1,13,3,1
+1371,104452,18-11-20 23:15,2020,Unión La Calera,Universidad de Chile,1,0,14,12,1
+1372,104453,18-11-20 21:00,2020,Cobresal,Deportes La Serena,1,2,5,1,0
+1373,104454,18-11-20 14:30,2020,Curicó Unido,Universidad de Concepción,2,2,15,16,
+1374,104455,17-11-20 14:30,2020,O'Higgins,Palestino,1,0,11,10,1
+1375,104456,16-11-20 01:00,2020,Universidad Católica,Cobresal,2,1,1,13,1
+1376,104457,15-11-20 22:30,2020,Universidad de Chile,Santiago Wanderers,3,0,19,14,1
+1377,104458,15-11-20 20:00,2020,Deportes La Serena,Huachipato,1,0,8,5,1
+1378,104459,15-11-20 15:00,2020,Universidad de Concepción,Deportes Antofagasta,2,0,17,15,1
+1379,104460,15-11-20 01:00,2020,Audax Italiano,Coquimbo Unido,2,0,3,0,1
+1380,104461,14-11-20 22:30,2020,Unión Española,Unión La Calera,3,2,12,20,1
+1381,104462,14-11-20 20:00,2020,Deportes Iquique,Curicó Unido,1,2,16,18,0
+1382,104463,14-11-20 15:00,2020,Palestino,Colo-Colo,3,1,2,11,1
+1383,104464,13-11-20 17:30,2020,Everton,O'Higgins,0,1,10,7,0
+1384,104465,11-11-20 20:00,2020,Curicó Unido,Universidad Católica,3,2,13,16,1
+1385,104466,10-11-20 15:00,2020,Colo-Colo,Deportes Antofagasta,1,0,17,2,1
+1386,104467,08-11-20 20:00,2020,Palestino,Universidad Católica,1,4,13,11,0
+1387,104468,01-11-20 22:30,2020,Universidad Católica,Deportes La Serena,3,0,5,13,1
+1388,104469,01-11-20 20:00,2020,Coquimbo Unido,Unión Española,1,1,20,3,
+1389,104470,31-10-20 22:30,2020,Audax Italiano,Everton,1,2,7,0,0
+1390,104471,31-10-20 20:00,2020,Curicó Unido,Palestino,1,0,11,16,1
+1391,104472,31-10-20 17:30,2020,Huachipato,O'Higgins,2,0,10,8,1
+1392,104473,31-10-20 15:00,2020,Colo-Colo,Deportes Iquique,0,2,18,2,0
+1393,104474,30-10-20 15:00,2020,Deportes Antofagasta,Unión La Calera,3,1,12,17,1
+1394,104475,29-10-20 20:00,2020,Universidad de Concepción,Universidad de Chile,1,0,14,15,1
+1395,104476,29-10-20 17:30,2020,Cobresal,Santiago Wanderers,1,0,19,1,1
+1396,104477,28-10-20 20:00,2020,Everton,Colo-Colo,1,1,2,7,
+1397,104478,21-10-20 23:30,2020,Unión Española,Cobresal,1,0,1,20,1
+1398,104479,21-10-20 21:00,2020,Universidad de Chile,Audax Italiano,2,2,0,14,
+1399,104480,21-10-20 18:30,2020,Coquimbo Unido,Universidad de Concepción,0,2,15,3,0
+1400,104481,21-10-20 16:00,2020,Santiago Wanderers,Deportes Antofagasta,2,1,17,19,1
+1401,104482,20-10-20 21:00,2020,O'Higgins,Curicó Unido,2,2,16,10,
+1402,104483,20-10-20 18:30,2020,Unión La Calera,Huachipato,3,0,8,12,1
+1403,104484,20-10-20 16:00,2020,Deportes Iquique,Deportes La Serena,2,0,5,18,1
+1404,104485,15-10-20 23:30,2020,Audax Italiano,O'Higgins,2,1,10,0,1
+1405,104486,15-10-20 21:00,2020,Deportes Antofagasta,Universidad de Chile,1,0,14,17,1
+1406,104487,15-10-20 18:30,2020,Santiago Wanderers,Unión La Calera,0,3,12,19,0
+1407,104488,15-10-20 16:00,2020,Universidad de Concepción,Deportes Iquique,1,1,18,15,
+1408,104489,14-10-20 23:30,2020,Colo-Colo,Unión Española,3,5,20,2,0
+1409,104490,14-10-20 21:00,2020,Huachipato,Everton,1,0,7,8,1
+1410,104491,14-10-20 18:30,2020,Cobresal,Coquimbo Unido,0,1,3,1,0
+1411,104492,14-10-20 16:00,2020,Deportes La Serena,Palestino,4,2,11,5,1
+1412,104493,11-10-20 23:30,2020,Universidad de Chile,Deportes La Serena,3,0,5,14,1
+1413,104494,11-10-20 21:00,2020,Unión La Calera,Palestino,1,0,11,12,1
+1414,104495,10-10-20 23:30,2020,Universidad Católica,Universidad de Concepción,1,1,15,13,
+1415,104496,10-10-20 21:00,2020,Everton,Santiago Wanderers,2,2,19,7,
+1416,104497,10-10-20 18:30,2020,Huachipato,Deportes Antofagasta,0,0,17,8,
+1417,104498,10-10-20 16:00,2020,Deportes Iquique,Audax Italiano,2,1,0,18,1
+1418,104499,09-10-20 23:00,2020,Coquimbo Unido,Colo-Colo,2,2,2,3,
+1419,104500,09-10-20 20:30,2020,Unión Española,Curicó Unido,2,1,16,20,1
+1420,104501,08-10-20 16:00,2020,O'Higgins,Cobresal,0,2,1,10,0
+1421,104502,04-10-20 21:30,2020,Unión La Calera,Audax Italiano,3,2,0,12,1
+1422,104503,04-10-20 19:00,2020,Universidad Católica,Universidad de Chile,3,0,14,13,1
+1423,104504,03-10-20 23:30,2020,Colo-Colo,Huachipato,0,1,8,2,0
+1424,104505,03-10-20 21:00,2020,Curicó Unido,Everton,1,3,7,16,0
+1425,104506,03-10-20 18:30,2020,Deportes Antofagasta,Cobresal,2,1,1,17,1
+1426,104507,03-10-20 16:00,2020,Deportes La Serena,Unión Española,0,2,20,5,0
+1427,104508,02-10-20 21:00,2020,O'Higgins,Coquimbo Unido,1,4,3,10,0
+1428,104509,02-10-20 16:00,2020,Santiago Wanderers,Deportes Iquique,3,1,18,19,1
+1429,104510,01-10-20 18:30,2020,Palestino,Universidad de Concepción,0,1,15,11,0
+1430,104511,27-09-20 21:00,2020,Unión Española,Universidad de Chile,3,1,14,20,1
+1431,104512,26-09-20 23:30,2020,Audax Italiano,Curicó Unido,0,0,16,0,
+1432,104513,26-09-20 21:00,2020,Everton,Universidad Católica,2,2,13,7,
+1433,104514,25-09-20 23:30,2020,Huachipato,Deportes La Serena,1,1,5,8,
+1434,104515,25-09-20 21:00,2020,Coquimbo Unido,Santiago Wanderers,2,1,19,3,1
+1435,104516,24-09-20 21:00,2020,Cobresal,Palestino,2,1,11,1,1
+1436,104517,24-09-20 18:30,2020,Universidad de Concepción,O'Higgins,1,4,10,15,0
+1437,104518,24-09-20 16:00,2020,Deportes Iquique,Unión La Calera,0,3,12,18,0
+1438,104519,17-09-20 16:00,2020,Deportes Antofagasta,Unión Española,2,0,20,17,1
+1439,104520,16-09-20 17:00,2020,Palestino,Deportes Iquique,2,0,18,11,1
+1440,104521,15-09-20 21:00,2020,Curicó Unido,Coquimbo Unido,2,1,3,16,1
+1441,104522,15-09-20 16:00,2020,Deportes La Serena,Universidad de Concepción,0,1,15,5,0
+1442,104523,14-09-20 21:00,2020,Universidad de Chile,Cobresal,2,1,1,14,1
+1443,104524,13-09-20 23:30,2020,O'Higgins,Everton,1,2,7,10,0
+1444,104525,13-09-20 21:00,2020,Universidad Católica,Audax Italiano,3,0,0,13,1
+1445,104526,13-09-20 16:00,2020,Santiago Wanderers,Huachipato,3,2,8,19,1
+1446,104527,12-09-20 23:30,2020,Unión La Calera,Colo-Colo,0,0,2,12,
+1447,104528,10-09-20 23:30,2020,Everton,Deportes Antofagasta,0,0,17,7,
+1448,104529,10-09-20 21:00,2020,Deportes Iquique,Universidad de Chile,0,2,14,18,0
+1449,104530,10-09-20 16:00,2020,Audax Italiano,Deportes La Serena,2,1,5,0,1
+1450,104531,09-09-20 23:30,2020,Coquimbo Unido,Palestino,1,0,11,3,1
+1451,104532,09-09-20 21:00,2020,Colo-Colo,O'Higgins,0,1,10,2,0
+1452,104533,09-09-20 18:30,2020,Cobresal,Curicó Unido,4,0,16,1,1
+1453,104534,09-09-20 16:00,2020,Huachipato,Universidad Católica,1,3,13,8,0
+1454,104535,08-09-20 23:30,2020,Unión Española,Santiago Wanderers,2,1,19,20,1
+1455,104536,08-09-20 16:00,2020,Universidad de Concepción,Unión La Calera,2,1,12,15,1
+1456,104537,06-09-20 19:00,2020,Universidad de Chile,Colo-Colo,1,1,2,14,
+1457,104538,06-09-20 16:00,2020,Deportes Antofagasta,Audax Italiano,2,2,0,17,
+1458,104539,06-09-20 00:30,2020,Santiago Wanderers,Curicó Unido,2,0,16,19,1
+1459,104540,05-09-20 20:30,2020,Universidad Católica,Coquimbo Unido,4,1,3,13,1
+1460,104541,05-09-20 17:00,2020,Deportes Iquique,Huachipato,1,0,8,18,1
+1461,104542,05-09-20 00:30,2020,Deportes La Serena,O'Higgins,1,1,10,5,
+1462,104543,04-09-20 17:00,2020,Unión La Calera,Cobresal,2,2,1,12,
+1463,104544,03-09-20 19:30,2020,Palestino,Everton,1,0,7,11,1
+1464,104545,03-09-20 17:00,2020,Universidad de Concepción,Unión Española,2,3,20,15,0
+1465,104546,01-09-20 18:00,2020,Coquimbo Unido,Audax Italiano,0,0,0,3,
+1466,104547,31-08-20 00:30,2020,Curicó Unido,Unión La Calera,0,2,12,16,0
+1467,104548,30-08-20 22:00,2020,Palestino,Universidad de Chile,2,2,14,11,
+1468,104549,30-08-20 16:30,2020,O'Higgins,Deportes Antofagasta,0,1,17,10,0
+1469,104550,30-08-20 00:30,2020,Universidad Católica,Unión Española,0,1,20,13,0
+1470,104551,29-08-20 22:00,2020,Coquimbo Unido,Huachipato,1,2,8,3,0
+1471,104552,29-08-20 19:30,2020,Colo-Colo,Santiago Wanderers,2,3,19,2,0
+1472,104553,16-03-20 00:30,2020,Audax Italiano,Universidad de Concepción,1,1,15,0,
+1473,104554,15-03-20 22:00,2020,Unión Española,Huachipato,4,4,8,20,
+1474,104555,15-03-20 16:00,2020,Coquimbo Unido,Deportes Iquique,0,3,18,3,0
+1475,104556,15-03-20 00:00,2020,Everton,Deportes La Serena,0,0,5,7,
+1476,104557,14-03-20 16:00,2020,Cobresal,Universidad Católica,0,1,13,1,0
+1477,104558,11-03-20 00:30,2020,Huachipato,Audax Italiano,2,1,0,8,1
+1478,104559,10-03-20 22:00,2020,Santiago Wanderers,Palestino,1,2,11,19,0
+1479,104560,09-03-20 22:30,2020,Unión La Calera,Coquimbo Unido,2,0,3,12,1
+1480,104561,08-03-20 00:00,2020,Deportes Iquique,O'Higgins,1,0,10,18,1
+1481,104562,07-03-20 21:30,2020,Deportes Antofagasta,Curicó Unido,0,0,16,17,
+1482,104563,07-03-20 16:00,2020,Deportes La Serena,Colo-Colo,1,2,2,5,0
+1483,104564,06-03-20 00:30,2020,Universidad de Concepción,Cobresal,2,2,1,15,
+1484,104565,05-03-20 22:00,2020,Universidad de Chile,Everton,0,0,7,14,
+1485,104566,03-03-20 22:00,2020,Santiago Wanderers,Audax Italiano,3,3,0,19,
+1486,104567,03-03-20 00:30,2020,Curicó Unido,Huachipato,1,0,8,16,1
+1487,104568,02-03-20 00:30,2020,Palestino,Deportes Antofagasta,2,2,17,11,
+1488,104569,01-03-20 22:00,2020,O'Higgins,Universidad de Chile,2,3,14,10,0
+1489,104570,01-03-20 16:00,2020,Coquimbo Unido,Deportes La Serena,2,1,5,3,1
+1490,104571,01-03-20 00:30,2020,Unión Española,Everton,2,0,7,20,1
+1491,104572,29-02-20 22:00,2020,Colo-Colo,Universidad de Concepción,2,2,15,2,
+1492,104573,29-02-20 16:00,2020,Cobresal,Deportes Iquique,1,1,18,1,
+1493,104574,28-02-20 22:30,2020,Unión La Calera,Universidad Católica,1,1,13,12,
+1494,104575,25-02-20 00:30,2020,O'Higgins,Unión Española,1,3,20,10,0
+1495,104576,24-02-20 22:00,2020,Curicó Unido,Colo-Colo,1,0,2,16,1
+1496,104577,24-02-20 00:00,2020,Audax Italiano,Palestino,0,1,11,0,0
+1497,104578,23-02-20 21:30,2020,Universidad de Chile,Coquimbo Unido,1,1,3,14,
+1498,104579,23-02-20 16:00,2020,Deportes La Serena,Santiago Wanderers,3,0,19,5,1
+1499,104580,23-02-20 00:30,2020,Everton,Unión La Calera,0,1,12,7,0
+1500,104581,22-02-20 16:00,2020,Huachipato,Cobresal,1,0,1,8,1
+1501,104582,21-02-20 22:30,2020,Universidad Católica,Deportes Iquique,3,1,18,13,1
+1502,104583,21-02-20 16:00,2020,Deportes Antofagasta,Universidad de Concepción,1,1,15,17,
+1503,104584,17-02-20 23:30,2020,Unión Española,Audax Italiano,1,2,0,20,0
+1504,104585,17-02-20 01:00,2020,Universidad de Concepción,Curicó Unido,1,2,16,15,0
+1505,104586,16-02-20 22:00,2020,Colo-Colo,Universidad Católica,0,2,13,2,0
+1506,104587,16-02-20 16:00,2020,Cobresal,Everton,1,1,7,1,
+1507,104588,16-02-20 01:30,2020,Deportes Iquique,Deportes Antofagasta,0,4,17,18,0
+1508,104589,15-02-20 21:30,2020,Palestino,O'Higgins,0,0,10,11,
+1509,104590,15-02-20 16:00,2020,Santiago Wanderers,Universidad de Chile,1,2,14,19,0
+1510,104591,14-02-20 22:30,2020,Unión La Calera,Deportes La Serena,2,1,5,12,1
+1511,104592,11-02-20 00:30,2020,Everton,Coquimbo Unido,1,0,3,7,1
+1512,104593,10-02-20 22:00,2020,O'Higgins,Santiago Wanderers,2,1,19,10,1
+1513,104594,10-02-20 00:30,2020,Unión Española,Palestino,1,1,11,20,
+1514,104595,09-02-20 22:00,2020,Audax Italiano,Colo-Colo,2,1,2,0,1
+1515,104596,09-02-20 16:00,2020,Deportes Antofagasta,Universidad Católica,2,3,13,17,0
+1516,104597,09-02-20 00:30,2020,Curicó Unido,Deportes Iquique,1,0,18,16,1
+1517,104598,08-02-20 22:00,2020,Universidad de Chile,Unión La Calera,3,0,12,14,1
+1518,104599,08-02-20 16:00,2020,Huachipato,Universidad de Concepción,1,1,15,8,
+1519,104600,08-02-20 01:00,2020,Deportes La Serena,Cobresal,1,2,1,5,0
+1520,104601,03-02-20 23:30,2020,Deportes La Serena,Deportes Antofagasta,0,1,17,5,0
+1521,104602,03-02-20 00:30,2020,Deportes Iquique,Everton,2,2,7,18,
+1522,104603,02-02-20 22:00,2020,Universidad Católica,O'Higgins,3,2,10,13,1
+1523,104604,02-02-20 16:00,2020,Cobresal,Colo-Colo,2,1,2,1,1
+1524,104605,01-02-20 21:30,2020,Palestino,Huachipato,1,0,8,11,1
+1525,104606,01-02-20 21:30,2020,Universidad de Chile,Curicó Unido,5,1,16,14,1
+1526,104607,01-02-20 16:00,2020,Universidad de Concepción,Santiago Wanderers,0,2,19,15,0
+1527,104608,01-02-20 01:00,2020,Unión La Calera,Unión Española,1,0,20,12,1
+1528,104609,29-01-20 00:30,2020,Colo-Colo,Palestino,3,0,11,2,1
+1529,104610,28-01-20 22:00,2020,Curicó Unido,Deportes La Serena,1,0,5,16,1
+1530,104611,27-01-20 00:30,2020,Unión Española,Deportes Iquique,3,2,18,20,1
+1531,104612,26-01-20 22:00,2020,Huachipato,Universidad de Chile,2,1,14,8,1
+1532,104613,26-01-20 16:00,2020,Santiago Wanderers,Universidad Católica,0,3,13,19,0
+1533,104614,26-01-20 00:30,2020,Audax Italiano,Cobresal,4,1,1,0,1
+1534,104615,25-01-20 16:00,2020,Deportes Antofagasta,Coquimbo Unido,2,1,3,17,1
+1535,104616,25-01-20 01:00,2020,O'Higgins,Unión La Calera,1,2,12,10,0
+1536,104617,24-01-20 22:30,2020,Everton,Universidad de Concepción,2,1,15,7,1
