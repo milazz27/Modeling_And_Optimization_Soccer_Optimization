@@ -1,0 +1,17 @@
+name,city,stadium,capacity,stadium_url,latitude,longitude,rival_teams
+Audax Italiano,Santiago (La Florida),Bicentenario de La Florida,11637,https://en.wikipedia.org/wiki/Estadio_Bicentenario_de_La_Florida,-33.54083,-70.57833,Unión Española | Palestino
+Cobresal,El Salvador,El Cobre,11240,https://en.wikipedia.org/wiki/Estadio_El_Cobre_de_El_Salvador,-26.25194,-69.62861,Cobreloa
+Colo-Colo,Santiago (Macul),Monumental David Arellano,43667,https://en.wikipedia.org/wiki/Estadio_Monumental_David_Arellano,-33.50667,-70.60583,Universidad de Chile | Universidad Católica | Cobreloa
+Coquimbo Unido,Coquimbo,Francisco Sánchez Rumoroso,15809,https://en.wikipedia.org/wiki/Estadio_Municipal_Francisco_Sánchez_Rumoroso,-29.96528,-71.33833,
+Deportes Concepción,Concepción,Ester Roa Rebolledo,30448,https://en.wikipedia.org/wiki/Estadio_Ester_Roa,-36.81528,-73.02333,
+Deportes La Serena,La Serena,La Portada,17134,https://en.wikipedia.org/wiki/Estadio_La_Portada,-29.91111,-71.25194,
+Deportes Limache,Limache,Nicolás Chahuán Nazar,8353,https://en.wikipedia.org/wiki/Nicolás_Chahuán_Nazar_Municipal_Stadium,-32.78417,-71.19944,
+Everton,Viña del Mar,Sausalito,21754,https://en.wikipedia.org/wiki/Sausalito_Stadium,-33.01444,-71.535,Santiago Wanderers
+Huachipato,Talcahuano,Huachipato-CAP Acero,10032,https://en.wikipedia.org/wiki/Estadio_CAP,-36.75556,-73.10722,
+Ñublense,Chillán,Nelson Oyarzún Arenas,11319,https://en.wikipedia.org/wiki/Estadio_Municipal_Nelson_Oyarzún_Arenas,-36.61806,-72.1075,
+O'Higgins,Rancagua,El Teniente,12476,https://en.wikipedia.org/wiki/Estadio_El_Teniente,-34.17778,-70.7375,
+Palestino,Santiago (La Cisterna),Municipal de La Cisterna,8000,https://en.wikipedia.org/wiki/Estadio_Municipal_de_La_Cisterna,-33.521,-70.673,Unión Española | Audax Italiano
+Unión La Calera,La Calera,Nicolás Chahuán Nazar,8353,https://en.wikipedia.org/wiki/Nicolás_Chahuán_Nazar_Municipal_Stadium,-32.78417,-71.19944,
+Universidad Católica,Santiago (Las Condes),Claro Arena,20249,https://en.wikipedia.org/wiki/Claro_Arena,-33.39583,-70.50056,Universidad de Chile | Colo-Colo
+Universidad de Chile,Santiago (Ñuñoa),Nacional Julio Martínez Prádanos,46190,https://en.wikipedia.org/wiki/Estadio_Nacional_Julio_Martínez_Prádanos,-33.46444,-70.61056,Colo-Colo | Universidad Católica
+Universidad de Concepción,Concepción,Ester Roa Rebolledo,30448,https://en.wikipedia.org/wiki/Estadio_Ester_Roa,-36.81528,-73.02333,
