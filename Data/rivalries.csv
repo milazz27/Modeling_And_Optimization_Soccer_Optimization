@@ -1,0 +1,9 @@
+team_id,team_name,rival_team,rival_team_id
+0,Audax Italiano,Palestino,11
+2,Colo-Colo,Universidad de Chile,14
+2,Colo-Colo,Universidad Católica,13
+11,Palestino,Audax Italiano,0
+13,Universidad Católica,Universidad de Chile,14
+13,Universidad Católica,Colo-Colo,2
+14,Universidad de Chile,Colo-Colo,2
+14,Universidad de Chile,Universidad Católica,13

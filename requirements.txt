@@ -1,4 +1,5 @@
 pandas
 beautifulsoup4
 requests
-dotenv
+python-dotenv
+gurobipy
