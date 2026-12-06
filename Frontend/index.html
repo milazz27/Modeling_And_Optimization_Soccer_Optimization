@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>An Optimal Match Scheduler</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dai+Banna+SIL:wght@400;500;700&family=Inter:wght@400&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="icon-library" aria-hidden="true">
+    <symbol id="pitch" viewBox="0 0 24 18" fill="none" stroke="currentColor">
+      <rect x="1" y="1" width="22" height="16" rx="2"/>
+      <path d="M12 1v16M1 5h4v8H1m22-8h-4v8h4"/>
+      <circle cx="12" cy="9" r="3"/>
+    </symbol>
+    <symbol id="home" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+      <path d="m3 10 9-7 9 7M6 8v12h12V8m-8 12v-6h4v6"/>
+    </symbol>
+  </svg>
+
+  <main class="dashboard">
+    <header>
+      <div class="masthead split">
+        <span class="pitch-mark">
+          <svg aria-hidden="true"><use href="#pitch"/></svg>
+        </span>
+        <span class="eyebrow status">Illustrative data</span>
+      </div>
+
+      <div class="hero split">
+        <div>
+          <h1>An Optimal Match Scheduler</h1>
+          <p>Explore how travel and home advantage shape a season.</p>
+        </div>
+        <div class="season">
+          <p class="eyebrow">Season</p>
+          <ul class="years" aria-label="Seasons">
+            <li>2021</li><li>2022</li><li>2023</li><li>2024</li>
+            <li aria-current="true">2025</li>
+          </ul>
+          <p><em>explore optimal schedules...</em></p>
+        </div>
+      </div>
+    </header>
+
+    <section class="panel weights" aria-labelledby="weights-title">
+      <div class="weight-heading">
+        <p class="eyebrow">Schedule settings</p>
+        <h2 id="weights-title">Optimization weights</h2>
+        <p>Higher = more important</p>
+      </div>
+      <div class="weight">
+        <div class="split">
+          <span>Travel distance</span><span class="badge">0.80</span>
+        </div>
+        <div class="track" style="--position: 77.78%" aria-hidden="true"></div>
+        <div class="split endpoints"><span>0.1</span><span>1.0</span></div>
+      </div>
+      <div class="weight">
+        <div class="split">
+          <span>Home / away split</span><span class="badge">0.60</span>
+        </div>
+        <div class="track" style="--position: 55.56%" aria-hidden="true"></div>
+        <div class="split endpoints"><span>0.1</span><span>1.0</span></div>
+      </div>
+    </section>
+
+    <div class="columns">
+      <section class="panel schedule" aria-labelledby="schedule-title">
+        <header class="section-heading split">
+          <div>
+            <p class="eyebrow">01 / The fixtures</p>
+            <h2 id="schedule-title">Match Schedule</h2>
+          </div>
+          <span class="badge eyebrow">6 matches</span>
+        </header>
+
+        <div class="fixture-grid">
+          <article class="fixture">
+            <p class="match-number">Match 01</p>
+            <h3><svg role="img" aria-label="Home team"><use href="#home"/></svg> Alder City <span>vs</span> Riverside FC</h3>
+            <div class="details">
+              <p class="split"><span>Alder Park</span><span>32,400 seats</span></p>
+              <p class="split"><span>Team travel</span><span>Home 0 km · Away 148 km</span></p>
+            </div>
+          </article>
+          <article class="fixture">
+            <p class="match-number">Match 02</p>
+            <h3><svg role="img" aria-label="Home team"><use href="#home"/></svg> Northgate FC <span>vs</span> Eastport United</h3>
+            <div class="details">
+              <p class="split"><span>Northgate Arena</span><span>41,200 seats</span></p>
+              <p class="split"><span>Team travel</span><span>Home 0 km · Away 212 km</span></p>
+            </div>
+          </article>
+          <article class="fixture">
+            <p class="match-number">Match 03</p>
+            <h3><svg role="img" aria-label="Home team"><use href="#home"/></svg> Westbridge FC <span>vs</span> Cedar Athletic</h3>
+            <div class="details">
+              <p class="split"><span>Bridgefield Stadium</span><span>28,750 seats</span></p>
+              <p class="split"><span>Team travel</span><span>Home 0 km · Away 96 km</span></p>
+            </div>
+          </article>
+          <article class="fixture">
+            <p class="match-number">Match 04</p>
+            <h3><svg role="img" aria-label="Home team"><use href="#home"/></svg> Riverside FC <span>vs</span> Northgate FC</h3>
+            <div class="details">
+              <p class="split"><span>Riverbank Ground</span><span>35,600 seats</span></p>
+              <p class="split"><span>Team travel</span><span>Home 0 km · Away 164 km</span></p>
+            </div>
+          </article>
+          <article class="fixture">
+            <p class="match-number">Match 05</p>
+            <h3><svg role="img" aria-label="Home team"><use href="#home"/></svg> Eastport United <span>vs</span> Westbridge FC</h3>
+            <div class="details">
+              <p class="split"><span>Harbor Stadium</span><span>38,500 seats</span></p>
+              <p class="split"><span>Team travel</span><span>Home 0 km · Away 128 km</span></p>
+            </div>
+          </article>
+          <article class="fixture">
+            <p class="match-number">Match 06</p>
+            <h3><svg role="img" aria-label="Home team"><use href="#home"/></svg> Cedar Athletic <span>vs</span> Alder City</h3>
+            <div class="details">
+              <p class="split"><span>Cedar Bowl</span><span>24,800 seats</span></p>
+              <p class="split"><span>Team travel</span><span>Home 0 km · Away 236 km</span></p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <aside class="panel metrics" aria-labelledby="metrics-title">
+        <header class="section-heading">
+          <p class="eyebrow">02 / Analysis</p>
+          <h2 id="metrics-title">Schedule Metrics</h2>
+        </header>
+        <ul class="metric-list" aria-label="Metric views">
+          <li aria-current="true">Travel distance</li>
+          <li>Match attractiveness</li>
+          <li>Historic comparison</li>
+          <li>Random comparison</li>
+          <li>Team-specific view</li>
+        </ul>
+
+        <figure class="travel">
+          <p class="eyebrow">Total travel distance</p>
+          <p class="total"><strong>984</strong> km</p>
+          <figcaption>Away-team travel by match</figcaption>
+          <div class="chart">
+            <div class="bar-column"><span class="bar" style="--height: 62.7%" title="148 km"></span><span>01</span></div>
+            <div class="bar-column"><span class="bar" style="--height: 89.8%" title="212 km"></span><span>02</span></div>
+            <div class="bar-column"><span class="bar" style="--height: 40.7%" title="96 km"></span><span>03</span></div>
+            <div class="bar-column"><span class="bar" style="--height: 69.5%" title="164 km"></span><span>04</span></div>
+            <div class="bar-column"><span class="bar" style="--height: 54.2%" title="128 km"></span><span>05</span></div>
+            <div class="bar-column"><span class="bar" style="--height: 100%" title="236 km"></span><span>06</span></div>
+          </div>
+        </figure>
+      </aside>
+    </div>
+
+    <footer class="split eyebrow">
+      <span>Soccer Schedule Optimizer</span>
+      <span>2025 season · Sample fixtures</span>
+    </footer>
+  </main>
+</body>
+</html>
