@@ -17,6 +17,7 @@ from gurobipy import GRB
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = PROJECT_ROOT / "Data"
+RESULTS_FOLDER = PROJECT_ROOT / "Data" / "Results"
 
 
 def haversine(la1, lo1, la2, lo2):
@@ -107,7 +108,7 @@ def pretty_print(schedule, sequences, *, status, objective, objective_terms):
     }))
 
 
-def model():
+def model(away_split_weight, travel_split_weight):
     # ============================================================
     # 1. LOAD DATA
     # ============================================================
@@ -294,11 +295,19 @@ def model():
     # 8. OBJECTIVE
     # ============================================================
     # Weights
-    P_AWAY    = 5.0      # P: penalty per consecutive same-venue sequence
-    LAMBDA    = 0.001    # λ: weight on travel distance
+
+    # matches user-side value to actual weight for model to use
+    travel_weight_mappings = {1: 0.0005, 2: 0.0006, 3: 0.0007, 4: 0.0008, 5: 0.0009, 6: 0.001, 7: 0.0011, 
+                              8: 0.0012, 9: 0.0013, 10: 0.0014, 11: 0.0015}
+
+    # weights between 3-5 from user side, no need to perform conversion
+    P_AWAY    = away_split_weight      # P: penalty per consecutive same-venue sequence
+
+    LAMBDA    = travel_weight_mappings[travel_split_weight]    # λ: weight on travel distance
     # (λ is small because distances are in km, whereas a-values are O(1) and
     #  consec counts are small integers. Tune per your report.)
 
+    print("TRAVEL WEIGHT!!", LAMBDA)
     attractiveness = gp.quicksum(
         a[i, j] * x[i, j, k]
         for i in team_ids for j in team_ids if i != j for k in rounds
@@ -354,8 +363,10 @@ def model():
                             "distance_km": round(dist[i, j], 1),
                         })
 
+        result_file = "schedule_output_" + str(P_AWAY) + '_' + str(LAMBDA) + '.csv' 
+        RESULT_FILE_PATH = RESULTS_FOLDER / result_file
         out = pd.DataFrame(sched).sort_values(["round", "home"])
-        out.to_csv("schedule_output.csv", index=False)
+        out.to_csv(RESULT_FILE_PATH, index=False)
 
         sequences = pd.DataFrame([
             {
@@ -382,4 +393,48 @@ def model():
 
 
 if __name__ == "__main__":
-    model()
+    # Weights that can be inputted to the model
+    # 1 -- Away Split Weight: 3, 4, 5
+    # Travel Weight: 1-11
+
+    print('Batch #1')
+    model(3,1)
+    model(3,2)
+    model(3,3)
+    model(3,4)
+    model(3,5)
+    model(3,6)
+    model(3,7)
+    model(3,8)
+    model(3,9)
+    model(3,10)
+    model(3,11)
+    print('Batch #1 Complete!! ====================================')
+
+    print('Batch #2')
+    model(4,1)
+    model(4,2)
+    model(4,3)
+    model(4,4)
+    model(4,5)
+    model(4,6)
+    model(4,7)
+    model(4,8)
+    model(4,9)
+    model(4,10)
+    model(4,11)
+    print('Batch #2 Complete!! ====================================')
+
+    print('Batch #3')
+    model(5,1)
+    model(5,2)
+    model(5,3)
+    model(5,4)
+    model(5,5)
+    model(5,6)
+    model(5,7)
+    model(5,8)
+    model(5,9)
+    model(5,10)
+    model(5,11)
+    print('Batch #3 Complete!! ====================================')
