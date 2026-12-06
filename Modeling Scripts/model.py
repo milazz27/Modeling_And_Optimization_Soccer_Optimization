@@ -28,6 +28,85 @@ def haversine(la1, lo1, la2, lo2):
     return 2 * R * math.asin(math.sqrt(a2))
 
 
+def report_infeasibility(m, team_count, round_count):
+    print("\nSchedule is infeasible.")
+
+    # Each match uses two team slots and covers one ordered home/away pair.
+    matches_in_rounds = team_count * round_count // 2
+    required_matches = team_count * (team_count - 1)
+    if matches_in_rounds != required_matches:
+        print(
+            f"  one_match requires {matches_in_rounds} matches across {round_count} rounds, "
+            f"but pair requires {required_matches} matches (one per ordered pair)."
+        )
+
+    print("Computing a Gurobi infeasibility report (IIS)...", flush=True)
+    try:
+        m.computeIIS()
+    except gp.GurobiError as error:
+        print(f"Gurobi could not compute an IIS ({error}).")
+        return
+
+    if m.IISMinimal:
+        print("\nConflicting constraints and variable bounds in one IIS")
+    else:
+        print("\nConflicting constraints and variable bounds found before IIS computation stopped")
+
+    for constraint in m.getConstrs():
+        if constraint.IISConstr:
+            print(f"  {constraint.ConstrName}")
+
+    for var in m.getVars():
+        if var.IISLB:
+            print(f"  {var.VarName} >= {var.LB:g} (lower bound)")
+        if var.IISUB:
+            print(f"  {var.VarName} <= {var.UB:g} (upper bound)")
+
+    report_path = Path("schedule_infeasibility.ilp").resolve()
+    m.write(str(report_path))
+    print(f"Infeasibility report saved to {report_path}")
+
+
+def pretty_print(schedule, sequences, *, status, objective, objective_terms):
+    """Print the objective, fixtures by round, and consecutive games by team."""
+    status_label = {
+        GRB.OPTIMAL: "Optimal",
+        GRB.TIME_LIMIT: "Time limit reached (feasible schedule)",
+        GRB.SUBOPTIMAL: "Suboptimal (feasible schedule)",
+    }.get(status, str(status))
+
+    print("\nSchedule result")
+    print(f"  Status      {status_label}")
+    print(f"  Objective   {objective:,.2f}")
+    print(f"  Fixtures    {len(schedule):,} matches in {schedule['round'].nunique()} rounds")
+
+    print("\nObjective breakdown")
+    for label, contribution, detail in objective_terms:
+        print(f"  {label:<20} {contribution:+z12,.2f}  {detail}".rstrip())
+
+    fixture_labels = {
+        "home": "Home",
+        "away": "Away",
+        "attractiveness": "Attractiveness",
+        "rivalry": "Rivalry",
+        "distance_km": "Distance (km)",
+    }
+    for round_number, matches in schedule.groupby("round"):
+        print(f"\nRound {round_number}")
+        table = matches[list(fixture_labels)].rename(columns=fixture_labels)
+        print(table.to_string(index=False, formatters={
+            "Attractiveness": "{:.3f}".format,
+            "Rivalry": "{:g}".format,
+            "Distance (km)": "{:,.1f}".format,
+        }))
+
+    print("\nConsecutive games by team")
+    print(sequences.sort_values("Team").to_string(index=False, formatters={
+        "Home-home": "{:.0f}".format,
+        "Away-away": "{:.0f}".format,
+    }))
+
+
 def model():
     # ============================================================
     # 1. LOAD DATA
@@ -56,9 +135,10 @@ def model():
 
     n = len(team_ids)
     if n % 2 != 0:
-        raise ValueError("Need even teams for a single round-robin.")
-    rounds = list(range(1, n))        # k
-    half   = len(rounds) // 2
+        raise ValueError("Need an even number of teams for everyone to play each round.")
+
+    # Each team plays every opponent twice, once at home and once away.
+    rounds = list(range(1, 2 * (n - 1) + 1))
 
     # ============================================================
     # 2. DISTANCES
@@ -182,17 +262,23 @@ def model():
     for i in team_ids:
         for k in rounds:
             if k + 1 in rounds:
-                m.addConstr(consec_home[i, k] <= home_now(i, k))
-                m.addConstr(consec_home[i, k] <= home_now(i, k + 1))
-                m.addConstr(consec_home[i, k] >= home_now(i, k) + home_now(i, k + 1) - 1)
+                m.addConstr(consec_home[i, k] <= home_now(i, k),
+                            name=f"consec_home_first_{i}_{k}")
+                m.addConstr(consec_home[i, k] <= home_now(i, k + 1),
+                            name=f"consec_home_next_{i}_{k}")
+                m.addConstr(consec_home[i, k] >= home_now(i, k) + home_now(i, k + 1) - 1,
+                            name=f"consec_home_both_{i}_{k}")
 
     # z[i,k] = 1  ⇔  i away in k AND i away in k+1
     for i in team_ids:
         for k in rounds:
             if k + 1 in rounds:
-                m.addConstr(consec_away[i, k] <= away_now(i, k))
-                m.addConstr(consec_away[i, k] <= away_now(i, k + 1))
-                m.addConstr(consec_away[i, k] >= away_now(i, k) + away_now(i, k + 1) - 1)
+                m.addConstr(consec_away[i, k] <= away_now(i, k),
+                            name=f"consec_away_first_{i}_{k}")
+                m.addConstr(consec_away[i, k] <= away_now(i, k + 1),
+                            name=f"consec_away_next_{i}_{k}")
+                m.addConstr(consec_away[i, k] >= away_now(i, k) + away_now(i, k + 1) - 1,
+                            name=f"consec_away_both_{i}_{k}")
 
     # t[i,j,k] >= dist[i,j] * x[i,j,k]   (pay distance when the match is played)
     # Since we MINIMIZE the penalty (i.e. subtract lam*t), and t is continuous >= 0,
@@ -201,7 +287,8 @@ def model():
         for j in team_ids:
             if i != j:
                 for k in rounds:
-                    m.addConstr(t[i, j, k] >= dist[i, j] * x[i, j, k])
+                    m.addConstr(t[i, j, k] >= dist[i, j] * x[i, j, k],
+                                name=f"travel_link_{i}_{j}_{k}")
 
     # ============================================================
     # 8. OBJECTIVE
@@ -235,27 +322,23 @@ def model():
     # 9. SOLVE
     # ============================================================
     m.optimize()
+    if m.Status == GRB.INF_OR_UNBD:
+        m.Params.DualReductions = 0
+        m.reset()
+        m.optimize()
 
     # ============================================================
     # 10. EXPORT & REPORT
     # ============================================================
-    if m.Status in (GRB.OPTIMAL, GRB.TIME_LIMIT, GRB.SUBOPTIMAL):
-        print(f"\nStatus: {m.Status}   Objective: {m.ObjVal:,.2f}")
-
+    if m.Status == GRB.INFEASIBLE:
+        report_infeasibility(m, n, len(rounds))
+    elif m.Status in (GRB.OPTIMAL, GRB.TIME_LIMIT, GRB.SUBOPTIMAL) and m.SolCount:
         attract_val = sum(a[i, j] * x[i, j, k].X
                         for i in team_ids for j in team_ids if i != j
                         for k in rounds)
-        penalty_val = sum(consec_home[i, k].X + consec_away[i, k].X
-                        for i in team_ids for k in rounds if k + 1 in rounds)
         travel_val  = sum(t[i, j, k].X
                         for i in team_ids for j in team_ids if i != j
                         for k in rounds)
-
-        print(f"  Attractiveness term:  +{attract_val:,.2f}")
-        print(f"  Consecutive penalty:  -{P_AWAY * penalty_val:,.2f}  "
-            f"(raw count = {penalty_val:.0f})")
-        print(f"  Travel penalty:       -{LAMBDA * travel_val:,.2f}  "
-            f"(raw km = {travel_val:,.0f})")
 
         sched = []
         for k in rounds:
@@ -273,18 +356,30 @@ def model():
 
         out = pd.DataFrame(sched).sort_values(["round", "home"])
         out.to_csv("schedule_output.csv", index=False)
-        print("\n" + out.to_string(index=False))
 
-        # Consecutive-sequence breakdown per team
-        print("\n" + "=" * 60)
-        print("CONSECUTIVE SEQUENCES PER TEAM")
-        print("=" * 60)
-        for i in team_ids:
-            ch = sum(consec_home[i, k].X for k in rounds if k + 1 in rounds)
-            ca = sum(consec_away[i, k].X for k in rounds if k + 1 in rounds)
-            print(f"  {names[i]:30s}  home-home: {ch:2.0f}   away-away: {ca:2.0f}")
+        sequences = pd.DataFrame([
+            {
+                "Team": names[i],
+                "Home-home": sum(consec_home[i, k].X for k in rounds if k + 1 in rounds),
+                "Away-away": sum(consec_away[i, k].X for k in rounds if k + 1 in rounds),
+            }
+            for i in team_ids
+        ])
+        sequence_count = sequences[["Home-home", "Away-away"]].to_numpy().sum()
+        pretty_print(
+            out,
+            sequences,
+            status=m.Status,
+            objective=m.ObjVal,
+            objective_terms=[
+                ("Attractiveness", attract_val, ""),
+                ("Consecutive penalty", -P_AWAY * sequence_count, f"({sequence_count:.0f} pairs)"),
+                ("Travel penalty", -LAMBDA * travel_val, f"({travel_val:,.0f} km)"),
+            ],
+        )
     else:
         print(f"No solution found. Gurobi status = {m.Status}")
+
 
 if __name__ == "__main__":
     model()

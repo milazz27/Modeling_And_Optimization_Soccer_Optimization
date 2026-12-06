@@ -163,6 +163,7 @@ figcaption { color: var(--muted); font-size: 13px; }
 .bar-column:last-child .bar { background: var(--secondary); }
 
 footer { padding-top: 12px; border-top: 1px solid var(--border); }
+.footer-link { display: block; width: fit-content; margin: 12px auto 0; padding: 6px 10px; color: var(--accent); }
 
 @media (max-width: 1100px) {
   .columns { grid-template-columns: minmax(0, 1fr) 270px; }
@@ -180,5 +181,5 @@ footer { padding-top: 12px; border-top: 1px solid var(--border); }
   .weights { grid-template-columns: 1fr; }
   .years li { padding-inline: 9px; }
   .schedule .section-heading { flex-wrap: wrap; }
-  footer { flex-wrap: wrap; }
+  footer .split { flex-wrap: wrap; }
 }
