@@ -1,0 +1,7 @@
+# Add one FotMob league standings URL per line.
+https://www.fotmob.com/leagues/273/table/liga-de-primera?season=2020
+https://www.fotmob.com/leagues/273/table/liga-de-primera?season=2021
+https://www.fotmob.com/leagues/273/table/liga-de-primera?season=2022
+https://www.fotmob.com/leagues/273/table/liga-de-primera?season=2023
+https://www.fotmob.com/leagues/273/table/liga-de-primera?season=2024
+https://www.fotmob.com/leagues/273/table/liga-de-primera?season=2025

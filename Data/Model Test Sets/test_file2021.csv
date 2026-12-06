@@ -1,0 +1,18 @@
+,season,team_name,team_id,name,city,stadium,latitude,longitude,rank,win_ratio_recency
+0,2021,Audax Italiano,0,Audax Italiano,Santiago (La Florida),Bicentenario de La Florida,-33.54083,-70.57833,13.0,0.43478260869565216
+1,2021,Cobresal,1,Cobresal,El Salvador,El Cobre,-26.25194,-69.62861,7.0,0.5
+2,2021,Colo-Colo,2,Colo-Colo,Santiago (Macul),Monumental David Arellano,-33.50667,-70.60583,16.0,0.43478260869565216
+3,2021,Curicó Unido,16,Curicó Unido,Curicó,La Granja,-34.974356,-71.230707,9.0,0.48148148148148145
+4,2021,Deportes Antofagasta,17,Deportes Antofagasta,Antofagasta,Calvo y Bascuñán,-23.67013889,-70.40458333,6.0,0.5454545454545454
+5,2021,Deportes La Serena,5,Deportes La Serena,La Serena,La Portada,-29.91111,-71.25194,15.0,0.4
+6,2021,Deportes Melipilla,22,Deportes Melipilla,Melipilla,Soinca Bata,-33.681553,-71.187221,8.0,0.48148148148148145
+7,2021,Everton,7,Everton,Viña del Mar,Sausalito,-33.01444,-71.535,12.0,0.47619047619047616
+8,2021,Huachipato,8,Huachipato,Talcahuano,Huachipato-CAP Acero,-36.75556,-73.10722,8.0,0.48148148148148145
+9,2021,O'Higgins,10,O'Higgins,Rancagua,El Teniente,-34.17778,-70.7375,10.0,0.48
+10,2021,Palestino,11,Palestino,Santiago (La Cisterna),Municipal de La Cisterna,-33.521,-70.673,5.0,0.56
+11,2021,Santiago Wanderers,19,Santiago Wanderers,Valparaíso,Elías Figueroa,-33.02227778,-71.64,11.0,0.46153846153846156
+12,2021,Universidad Católica,13,Universidad Católica,Santiago (Las Condes),Claro Arena,-33.39583,-70.50056,1.0,0.782608695652174
+13,2021,Universidad de Chile,14,Universidad de Chile,Santiago (Ñuñoa),Nacional Julio Martínez Prádanos,-33.46444,-70.61056,3.0,0.6190476190476191
+14,2021,Unión Española,20,Unión Española,Santiago,Santa Laura,-33.404553,-70.659017,4.0,0.5833333333333334
+15,2021,Unión La Calera,12,Unión La Calera,La Calera,Nicolás Chahuán Nazar,-32.78417,-71.19944,2.0,0.6071428571428571
+16,2021,Ñublense,9,Ñublense,Chillán,Nelson Oyarzún Arenas,-36.61806,-72.1075,8.0,0.48148148148148145

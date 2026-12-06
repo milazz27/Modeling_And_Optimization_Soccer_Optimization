@@ -1,0 +1,17 @@
+,season,team_name,team_id,name,city,stadium,latitude,longitude,rank,win_ratio_recency
+0,2023,Audax Italiano,0,Audax Italiano,Santiago (La Florida),Bicentenario de La Florida,-33.54083,-70.57833,7.0,0.5714285714285714
+1,2023,Cobresal,1,Cobresal,El Salvador,El Cobre,-26.25194,-69.62861,5.0,0.5416666666666666
+2,2023,Colo-Colo,2,Colo-Colo,Santiago (Macul),Monumental David Arellano,-33.50667,-70.60583,1.0,0.8571428571428571
+3,2023,Coquimbo Unido,3,Coquimbo Unido,Coquimbo,Francisco Sánchez Rumoroso,-29.96528,-71.33833,14.0,0.2916666666666667
+4,2023,Curicó Unido,16,Curicó Unido,Curicó,La Granja,-34.974356,-71.230707,3.0,0.65
+5,2023,Deportes Copiapó,21,Deportes Copiapó,Copiapó,Luis Valenzuela Hermosilla,-27.37667,-70.32083,7.5,0.5565476190476191
+6,2023,Everton,7,Everton,Viña del Mar,Sausalito,-33.01444,-71.535,9.0,0.6
+7,2023,Huachipato,8,Huachipato,Talcahuano,Huachipato-CAP Acero,-36.75556,-73.10722,12.0,0.4
+8,2023,Magallanes,24,Magallanes,San Bernardo,Municipal Luis Navarro Avilés,-33.594481,-70.690268,7.5,0.5565476190476191
+9,2023,O'Higgins,10,O'Higgins,Rancagua,El Teniente,-34.17778,-70.7375,8.0,0.5789473684210527
+10,2023,Palestino,11,Palestino,Santiago (La Cisterna),Municipal de La Cisterna,-33.521,-70.673,4.0,0.5789473684210527
+11,2023,Universidad Católica,13,Universidad Católica,Santiago (Las Condes),Claro Arena,-33.39583,-70.50056,6.0,0.5416666666666666
+12,2023,Universidad de Chile,14,Universidad de Chile,Santiago (Ñuñoa),Nacional Julio Martínez Prádanos,-33.46444,-70.61056,13.0,0.3333333333333333
+13,2023,Unión Española,20,Unión Española,Santiago,Santa Laura,-33.404553,-70.659017,11.0,0.43478260869565216
+14,2023,Unión La Calera,12,Unión La Calera,La Calera,Nicolás Chahuán Nazar,-32.78417,-71.19944,10.0,0.5
+15,2023,Ñublense,9,Ñublense,Chillán,Nelson Oyarzún Arenas,-36.61806,-72.1075,2.0,0.7
