@@ -8,3 +8,4 @@ gurobi.lic
 /Data/Results/five_team/
 /Data/Results/schedule_output*.csv
 /Data/Results/random_benchmark_*.csv
+/Frontend/schedules.json
