@@ -1,63 +1,39 @@
-# Modeling_And_Optimization_Soccer_Optimization
+# Six-team soccer schedule optimizer
 
-past matches data source ==> [](https://footiqo.com/database/leagues/chile-liga-de-primera/)
+Gurobi schedules Audax Italiano, Cobresal, Colo-Colo, Coquimbo Unido, Deportes Iquique, and Universidad de Chile in a single round robin. The season has 15 matches over five rounds.
 
-The model and random benchmark use a single round robin. The 16 teams play 120 fixtures across 15 matchdays, with exactly one fixture per pair and either team eligible to host. The objective combines match attractiveness and a penalty for consecutive home or away games.
+## Decision variables
 
-## Five-team prototype
+All decision variables are binary. The streak variables cover the four transitions between rounds.
 
-Audax Italiano, Cobresal, Colo-Colo, Coquimbo Unido, and Universidad de Chile play a single round robin over five matchdays. Each matchday has two fixtures and one bye. A bye breaks a consecutive home or away streak. The back-to-back opponent restriction applies to the top two teams.
+- $x_{ijk}$ is 1 if team $i$ hosts team $j$ in round $k$, and 0 otherwise.
+- $y_{ik}$ is 1 if team $i$ plays at home in both rounds $k$ and $k+1$.
+- $z_{ik}$ is 1 if team $i$ plays away in both rounds $k$ and $k+1$.
 
-Set the rivalry score for **Colo-Colo vs. Universidad de Chile** to `1.5`, `2.0`, `2.5`, `3.0`, `3.5`, `4.0`, `4.5`, or `5.0`. That score is the fixture's attractiveness in either venue and any round. The other nine matchups score one point each. The consecutive-game penalty can be `2`, `3`, `4`, or `5`.
+## Objective
 
-```powershell
-python "Modeling Scripts/model.py"
-```
+Maximize fixture attractiveness and host preference, minus the penalty for consecutive home or away matches.
 
-This calls Gurobi for each of the 32 weight combinations and writes the optimal schedules under `Data/Generated Schedules`. The `weight_results.csv` index records Gurobi's status and links each combination to a file named `schedule_rivalry_<score>_consecutive_<penalty>.csv`, such as `schedule_rivalry_1.5_consecutive_2.csv`. Every matchup is mandatory, and Gurobi can select any optimal fixture order with zero consecutive same-venue pairs.
+$$
+\max \quad
+\sum_{i\ne j,\,k} \bigl[b_{ij}+\eta(q_i-q_j)\bigr]x_{ijk}
+-
+P\sum_{i,\,k=1}^{4}(y_{ik}+z_{ik}).
+$$
 
-Copy `rivalry_input_template.csv` from the output folder and edit its `rivalry` value. Then look up the result with both inputs.
+- $b_{ij}$ adds the two teams' average normalized recent form, average normalized rank points, and $0.2$ times the rivalry score. The Colo-Colo–Universidad de Chile rivalry scores 5. Every other pairing scores 1.
+- $q_i$ is the average of team $i$'s normalized recent form and rank points. The host-preference weight $\eta$ rewards the higher-appeal team for hosting.
+- The consecutive-game weight $P$ penalizes every pair of back-to-back home matches or back-to-back away matches.
 
-```powershell
-python "Modeling Scripts/precompute_five_team.py" lookup --rivalries my_rivalries.csv --consecutive-weight 4
-```
+Recent form is each team's recent win ratio divided by the highest ratio in the roster. Rank points scale from 0 for the worst rank to 1 for the best.
 
-### Frontend and GitHub Pages
+Every pair plays once, so the base attractiveness total is fixed. Host preference and the consecutive-game penalty determine how feasible schedules are scored. Travel distance is calculated after the solve for reporting.
 
-The site starts at `docs/index.html`. The home screen uses the two selected weights to look up precomputed fixtures and byes in `docs/schedules.json`. The metrics sidebar displays illustrative data.
+## Constraints
 
-With the 32 schedule CSVs generated, package the data and serve the frontend locally.
-
-```powershell
-python "Modeling Scripts/export_frontend_schedules.py"
-python -m http.server 8000 --bind 127.0.0.1 --directory docs
-```
-
-Open `http://127.0.0.1:8000`. On GitHub, choose **Settings → Pages → Build and deployment → Source → GitHub Actions**. On pushes to `main`, the workflow generates the Gurobi schedules, writes `docs/schedules.json`, and publishes `docs/` as the site root. The schedule CSVs and compiled JSON are gitignored build outputs. [GitHub Pages source configuration](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
-
-## Matchup attractiveness weights
-
-Pass `--full-league` to run the 16-team optimizer with defaults, or pass either of the full-league weight flags shown below.
-
-Copy `Data/matchup_weights_example.csv` and fill in team IDs from `Data/Model Test Sets/test_file2025.csv`. Each `weight` multiplies the matchup's form-and-rivalry score. Weights are nonnegative numbers. A weight of `1` keeps the original score, `2` doubles it, and `0` removes the attractiveness points for that fixture.
-
-Each row applies to the listed hosting direction. Leave `round` blank or omit the column to apply a weight throughout the season. A row for a specific round takes priority over a season-wide row for the same hosting direction. Fixtures with no matching row use `1`. To favor the same matchday with either team hosting, list both directions.
-
-```powershell
-python "Modeling Scripts/model.py" --away-split-weight 3 --matchup-weights Data/matchup_weights_example.csv
-```
-
-The fixture CSV's `attractiveness` column shows the weighted score for the selected round. Pass the same `--matchup-weights` file to `random_benchmark.py` for a comparable objective score. Python callers can use `model(3, matchup_weights_csv="../Data/matchup_weights_example.csv")` from `Modeling Scripts`.
-
-## Schedule and route reports
-
-After solving, the route report measures straight-line distance from each team's home stadium to its first match, between successive match venues, and from the last match back home. Clubs that share a stadium use the same venue. The fixture CSV's `distance_km` column is the distance between the two clubs' home stadiums.
-
-The solver writes the fixture list to `Data/Results/schedule_output_<away weight>.csv`. The console reports each team's travel subtotal by leg type and the league-wide route total.
-
-Run a single solve from `Modeling Scripts` with `model(3, time_limit=60)`. The optional `initial_fixtures` argument accepts `(home_team_id, away_team_id, round)` tuples from a single-round-robin schedule for a Gurobi starting solution. To score a random schedule with the same consecutive-game penalty, run this from the project root.
-
-```powershell
-python "Modeling Scripts/random_benchmark.py" --seed 42 --away-split-weight 3
-```
-
+- Each pair of teams meets exactly once, with either team allowed to host.
+- Each team plays exactly once per round, so every round has three matches.
+- Each team hosts two or three matches over the season and hosts at least once in every three consecutive rounds.
+- At most one team with the same city value in the roster can host in a given round.
+- Colo-Colo and Universidad de Chile must meet in the selected derby round.
+- The streak indicators equal 1 exactly when the corresponding two rounds are both home or both away for that team.

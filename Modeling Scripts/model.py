@@ -32,22 +32,24 @@ def haversine(la1, lo1, la2, lo2):
     return 2 * R * math.asin(math.sqrt(a2))
 
 
-def matchup_metrics(teams_df, riv_df):
+def matchup_metrics(teams_df, riv_df, *, default_rivalry=0.0, rivalry_weights=None):
     teams = teams_df.set_index("team_id")
     coordinates = dict(zip(teams.index, zip(teams["latitude"], teams["longitude"])))
     dist = {
         (i, j): haversine(*coordinates[i], *coordinates[j])
         for i in teams.index for j in teams.index if i != j
     }
-    rivalry = dict.fromkeys(dist, 0.0)
+    rivalry = dict.fromkeys(dist, default_rivalry)
     for row in riv_df.itertuples(index=False):
         rivalry[row.team_id, row.rival_team_id] = float(row.intensity)
         rivalry[row.rival_team_id, row.team_id] = float(row.intensity)
 
     form = teams["win_ratio_recency"].to_dict()
     max_form = max(form.values())
+    rivalry_weights = rivalry_weights or {}
     attractiveness = {
-        (i, j): (form[i] + form[j]) / (2 * max_form) + 2.0 * (rivalry[i, j] / 10.0)
+        (i, j): (form[i] + form[j]) / (2 * max_form)
+        + 2.0 * (rivalry[i, j] * rivalry_weights.get((i, j), 1.0) / 10.0)
         for i, j in dist
     }
     return attractiveness, rivalry, dist

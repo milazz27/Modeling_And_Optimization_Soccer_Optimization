@@ -1,0 +1,7 @@
+team_id,team_name,city,rank,win_ratio_recency,latitude,longitude,stadium
+0,Audax Italiano,Santiago (La Florida),10.0,0.38461538461538464,-33.54083,-70.57833,Bicentenario de La Florida
+1,Cobresal,El Salvador,13.0,0.38095238095238093,-26.25194,-69.62861,El Cobre
+2,Colo-Colo,Santiago (Macul),1.0,0.8076923076923077,-33.50667,-70.60583,Monumental David Arellano
+3,Coquimbo Unido,Coquimbo,8.0,0.5714285714285714,-29.96528,-71.33833,Francisco Sánchez Rumoroso
+18,Deportes Iquique,Iquique,3.0,0.5833333333333334,-20.242413,-70.132937,Tierra de Campeones
+14,Universidad de Chile,Santiago (Ñuñoa),2.0,0.8636363636363636,-33.46444,-70.61056,Nacional Julio Martínez Prádanos

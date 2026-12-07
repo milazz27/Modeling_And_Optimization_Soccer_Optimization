@@ -6,6 +6,8 @@ gurobi.lic
 # Generated schedule results
 /Data/Generated Schedules/
 /Data/Results/five_team/
+/Data/Results/six_team/
 /Data/Results/schedule_output*.csv
 /Data/Results/random_benchmark_*.csv
 /docs/schedules.json
+/docs/six-team-schedules.json

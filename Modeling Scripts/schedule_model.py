@@ -3,7 +3,7 @@
 from itertools import combinations, pairwise
 
 
-def add_schedule_constraints(m, teams, rounds, *, top_k):
+def add_schedule_constraints(m, teams, rounds, *, top_k=0):
     import gurobipy as gp
     from gurobipy import GRB
 
@@ -45,13 +45,14 @@ def add_schedule_constraints(m, teams, rounds, *, top_k):
             m.addConstr(home[i, first] + home[i, second] + home[i, third] >= 1,
                         name=f"cashflow_{i}_{first}")
 
-    top_tier = teams.sort_values("rank", kind="stable").head(top_k)["team_id"].tolist()
-    for i in team_ids:
-        if i in top_tier:
-            continue
-        for k, next_round in round_pairs:
-            top_games = gp.quicksum(x[i, j, day] + x[j, i, day] for j in top_tier for day in (k, next_round))
-            m.addConstr(top_games <= 1, name=f"avoid_top_{i}_{k}")
+    if top_k:
+        top_tier = teams.sort_values("rank", kind="stable").head(top_k)["team_id"].tolist()
+        for i in team_ids:
+            if i in top_tier:
+                continue
+            for k, next_round in round_pairs:
+                top_games = gp.quicksum(x[i, j, day] + x[j, i, day] for j in top_tier for day in (k, next_round))
+                m.addConstr(top_games <= 1, name=f"avoid_top_{i}_{k}")
 
     # A bye sets both home and away indicators to zero and breaks the streak.
     for consecutive, venue, label in ((consecutive_home, home, "home"), (consecutive_away, away, "away")):
