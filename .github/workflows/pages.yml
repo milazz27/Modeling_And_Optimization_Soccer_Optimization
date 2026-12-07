@@ -31,13 +31,9 @@ jobs:
         run: |
           python "Modeling Scripts/model.py"
           python "Modeling Scripts/export_frontend_schedules.py"
-      - name: Stage static site
-        run: |
-          mkdir -p "$RUNNER_TEMP/schedule-site"
-          cp Frontend/index.html Frontend/styles.css Frontend/schedule.js Frontend/schedules.json "$RUNNER_TEMP/schedule-site/"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
-          path: ${{ runner.temp }}/schedule-site
+          path: docs
       - id: deployment
         uses: actions/deploy-pages@v4

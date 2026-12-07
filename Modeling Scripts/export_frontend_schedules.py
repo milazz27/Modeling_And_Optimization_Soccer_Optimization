@@ -47,7 +47,7 @@ def export_schedules():
     if expected:
         raise ValueError(f"Missing {len(expected)} weight combinations. Run model.py to regenerate the results.")
 
-    output = Path(__file__).resolve().parents[1] / "Frontend" / "schedules.json"
+    output = Path(__file__).resolve().parents[1] / "docs" / "schedules.json"
     output.write_text(json.dumps(schedules, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     print(f"Packed {len(schedules)} schedules into {output}")
 
