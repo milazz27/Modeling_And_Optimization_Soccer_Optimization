@@ -2,3 +2,9 @@ uv.lock
 pyproject.toml
 .env
 gurobi.lic
+
+# Generated schedule results
+/Data/Generated Schedules/
+/Data/Results/five_team/
+/Data/Results/schedule_output*.csv
+/Data/Results/random_benchmark_*.csv

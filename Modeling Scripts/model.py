@@ -2,22 +2,25 @@
 Soccer League Scheduling — Maximization Model
 
 Objective
-    max  sum_{i!=j,k} a[i,j] * x[i,j,k]
+    max  sum_{i!=j,k} a[i,j,k] * x[i,j,k]
        - P    * sum_{i,k} (consec_home[i,k] + consec_away[i,k])
-       - lam  * sum_{i,j,k} t[i,j,k]
 
 """
 
+import argparse
+import csv
 import math
+from itertools import pairwise
 from pathlib import Path
 
-import gurobipy as gp
 import pandas as pd
-from gurobipy import GRB
+
+from schedule_model import add_schedule_constraints
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = PROJECT_ROOT / "Data"
 RESULTS_FOLDER = PROJECT_ROOT / "Data" / "Results"
+TOP_K = 3
 
 
 def haversine(la1, lo1, la2, lo2):
@@ -29,16 +32,164 @@ def haversine(la1, lo1, la2, lo2):
     return 2 * R * math.asin(math.sqrt(a2))
 
 
+def matchup_metrics(teams_df, riv_df):
+    teams = teams_df.set_index("team_id")
+    coordinates = dict(zip(teams.index, zip(teams["latitude"], teams["longitude"])))
+    dist = {
+        (i, j): haversine(*coordinates[i], *coordinates[j])
+        for i in teams.index for j in teams.index if i != j
+    }
+    rivalry = dict.fromkeys(dist, 0.0)
+    for row in riv_df.itertuples(index=False):
+        rivalry[row.team_id, row.rival_team_id] = float(row.intensity)
+        rivalry[row.rival_team_id, row.team_id] = float(row.intensity)
+
+    form = teams["win_ratio_recency"].to_dict()
+    max_form = max(form.values())
+    attractiveness = {
+        (i, j): (form[i] + form[j]) / (2 * max_form) + 2.0 * (rivalry[i, j] / 10.0)
+        for i, j in dist
+    }
+    return attractiveness, rivalry, dist
+
+
+class MatchupWeightsError(ValueError):
+    """Invalid matchup weights file."""
+
+
+def fixture_attractiveness(base_scores, rounds, weights_csv=None):
+    """Apply round overrides, then matchup weights, then the default multiplier of 1."""
+    weights = {}
+    if weights_csv is not None:
+        try:
+            with Path(weights_csv).open(encoding="utf-8-sig", newline="") as source:
+                reader = csv.DictReader(source, strict=True)
+                required = {"home_team_id", "away_team_id", "weight"}
+                columns = reader.fieldnames or []
+                missing = required.difference(columns)
+                if missing:
+                    raise MatchupWeightsError(f"{weights_csv}: missing columns {', '.join(sorted(missing))}.")
+                if len(columns) != len(set(columns)):
+                    raise MatchupWeightsError(f"{weights_csv}: column names must be unique.")
+
+                for row in reader:
+                    entry = f"{weights_csv}:{reader.line_num}"
+                    if None in row:
+                        raise MatchupWeightsError(f"{entry}: more values than columns.")
+                    try:
+                        i = int(row["home_team_id"])
+                        j = int(row["away_team_id"])
+                        round_value = (row.get("round") or "").strip()
+                        k = int(round_value) if round_value else None
+                        weight = float(row["weight"])
+                    except (TypeError, ValueError) as error:
+                        raise MatchupWeightsError(
+                            f"{entry}: expected integer team IDs, a number for weight, and an optional integer round."
+                        ) from error
+
+                    if (i, j) not in base_scores:
+                        raise MatchupWeightsError(f"{entry}: use two different team IDs from the season data.")
+                    if k is not None and k not in rounds:
+                        raise MatchupWeightsError(f"{entry}: round {k} is outside the season.")
+                    if not math.isfinite(weight) or weight < 0 or not math.isfinite(base_scores[i, j] * weight):
+                        raise MatchupWeightsError(f"{entry}: expected a finite, nonnegative multiplier and score.")
+                    if (i, j, k) in weights:
+                        raise MatchupWeightsError(f"{entry}: duplicate weight for this matchup and round.")
+                    weights[i, j, k] = weight
+        except (OSError, UnicodeError, csv.Error) as error:
+            raise MatchupWeightsError(f"Could not read matchup weights from {weights_csv}: {error}") from error
+
+    return {
+        (i, j, k): score * weights.get((i, j, k), weights.get((i, j, None), 1.0))
+        for (i, j), score in base_scores.items() for k in rounds
+    }
+
+
+def stadium_metrics(teams_df):
+    """Map teams sharing a stadium name to one physical venue."""
+    home_venues = {}
+    venue_ids = {}
+    venue_names = {}
+    coordinates = {}
+    for team in teams_df.itertuples(index=False):
+        if not isinstance(team.stadium, str) or not team.stadium.strip():
+            raise ValueError(f"Missing stadium for {team.team_name}.")
+        if not (math.isfinite(team.latitude) and math.isfinite(team.longitude)):
+            raise ValueError(f"Missing stadium coordinates for {team.team_name}.")
+
+        stadium = " ".join(team.stadium.split())
+        venue = venue_ids.setdefault(stadium.casefold(), len(venue_ids))
+        home_venues[team.team_id] = venue
+        venue_names.setdefault(venue, stadium)
+        coordinates.setdefault(venue, (team.latitude, team.longitude))
+
+    distances = {
+        (u, v): haversine(*origin, *destination)
+        for u, origin in coordinates.items() for v, destination in coordinates.items()
+    }
+    return home_venues, venue_names, distances
+
+
+def route_legs(fixtures, rounds, names, home_venues, venue_names, distances):
+    """Attribute each leg to its arrival round, with the return leg in the final round."""
+    match_venues = {}
+    for home, away, k in fixtures:
+        match_venues[home, k] = home_venues[home]
+        match_venues[away, k] = home_venues[home]
+
+    rows = []
+    for team, name in names.items():
+        home = home_venues[team]
+        path = [home, *(match_venues[team, k] for k in rounds), home]
+        for (from_round, to_round), (u, v) in zip(
+            pairwise([None, *rounds, None]), pairwise(path), strict=True,
+        ):
+            if from_round is None:
+                leg = "home_to_first"
+            elif to_round is None:
+                leg = "last_to_home"
+            else:
+                leg = "between_rounds"
+            rows.append({
+                "team": name,
+                "leg": leg,
+                "from_round": from_round,
+                "to_round": to_round,
+                "attributed_round": to_round if to_round is not None else rounds[-1],
+                "from_venue": venue_names[u],
+                "to_venue": venue_names[v],
+                "distance_km": distances[u, v],
+            })
+    return pd.DataFrame(rows).astype({"from_round": "Int64", "to_round": "Int64"})
+
+
+def schedule_table(fixtures, names, attractiveness, rivalry, dist):
+    rows = [
+        {
+            "round": k,
+            "home": names[i],
+            "away": names[j],
+            "attractiveness": round(attractiveness[i, j, k], 3),
+            "rivalry": rivalry[i, j],
+            "distance_km": round(dist[i, j], 1),
+        }
+        for i, j, k in fixtures
+    ]
+    return pd.DataFrame(rows).sort_values(["round", "home"])
+
+
 def report_infeasibility(m, team_count, round_count):
+    import gurobipy as gp
+
     print("\nSchedule is infeasible.")
 
-    # Each match uses two team slots and covers one ordered home/away pair.
+    # Each match uses two team slots and covers one pair of teams.
     matches_in_rounds = team_count * round_count // 2
-    required_matches = team_count * (team_count - 1)
+    required_matches = team_count * (team_count - 1) // 2
     if matches_in_rounds != required_matches:
         print(
             f"  one_match requires {matches_in_rounds} matches across {round_count} rounds, "
-            f"but pair requires {required_matches} matches (one per ordered pair)."
+            f"but pair requires {required_matches} matches (one per pair of teams)."
         )
 
     print("Computing a Gurobi infeasibility report (IIS)...", flush=True)
@@ -70,6 +221,8 @@ def report_infeasibility(m, team_count, round_count):
 
 def pretty_print(schedule, sequences, *, status, objective, objective_terms):
     """Print the objective, fixtures by round, and consecutive games by team."""
+    from gurobipy import GRB
+
     status_label = {
         GRB.OPTIMAL: "Optimal",
         GRB.TIME_LIMIT: "Time limit reached (feasible schedule)",
@@ -90,7 +243,7 @@ def pretty_print(schedule, sequences, *, status, objective, objective_terms):
         "away": "Away",
         "attractiveness": "Attractiveness",
         "rivalry": "Rivalry",
-        "distance_km": "Distance (km)",
+        "distance_km": "Pair distance (km)",
     }
     for round_number, matches in schedule.groupby("round"):
         print(f"\nRound {round_number}")
@@ -98,7 +251,7 @@ def pretty_print(schedule, sequences, *, status, objective, objective_terms):
         print(table.to_string(index=False, formatters={
             "Attractiveness": "{:.3f}".format,
             "Rivalry": "{:g}".format,
-            "Distance (km)": "{:,.1f}".format,
+            "Pair distance (km)": "{:,.1f}".format,
         }))
 
     print("\nConsecutive games by team")
@@ -108,12 +261,15 @@ def pretty_print(schedule, sequences, *, status, objective, objective_terms):
     }))
 
 
-def model(away_split_weight, travel_split_weight):
+def model(away_split_weight, *, matchup_weights_csv=None, time_limit=300, initial_fixtures=None):
+    """Solve the schedule, optionally seeded with (home_id, away_id, round) tuples."""
+    P_AWAY = away_split_weight
+
     # ============================================================
     # 1. LOAD DATA
     # ============================================================
 
-    test_file_2022 = DATA_DIR / "Model Test Sets" / "test_file2022.csv"
+    test_file_2022 = DATA_DIR / "Model Test Sets" / "test_file2025.csv"
     rivalry_file = DATA_DIR / "rivalries.csv"
 
     with open(test_file_2022, "r", encoding="utf-8") as f:
@@ -122,214 +278,55 @@ def model(away_split_weight, travel_split_weight):
                 print(i, repr(line))
     
     teams_df = pd.read_csv(test_file_2022)
-    riv_df   = pd.read_csv(rivalry_file).rename(
-        columns={"team_id": "team_a", "rival_team_id": "team_b"}
-    )
+    riv_df = pd.read_csv(rivalry_file)
 
     team_ids  = teams_df["team_id"].tolist()
     names     = dict(zip(teams_df["team_id"], teams_df["team_name"]))
-    wrr       = dict(zip(teams_df["team_id"], teams_df["win_ratio_recency"]))
-    placement = dict(zip(teams_df["team_id"], teams_df["rank"]))
-    lat       = dict(zip(teams_df["team_id"], teams_df["latitude"]))
-    lon       = dict(zip(teams_df["team_id"], teams_df["longitude"]))
     #region    = dict(zip(teams_df["team_id"], teams_df["region"]))
 
     n = len(team_ids)
-    if n % 2 != 0:
-        raise ValueError("Need an even number of teams for everyone to play each round.")
+    if n < 2 or n % 2 != 0:
+        raise ValueError("Need at least two teams and an even team count for everyone to play each round.")
 
-    # Each team plays every opponent twice, once at home and once away.
-    rounds = list(range(1, 2 * (n - 1) + 1))
-
-    # ============================================================
-    # 2. DISTANCES
-    # ============================================================
-    dist = {(i, j): haversine(lat[i], lon[i], lat[j], lon[j])
-            for i in team_ids for j in team_ids if i != j}
+    # Each team plays every opponent once, with either team hosting.
+    rounds = list(range(1, n))
 
     # ============================================================
-    # 3. ATTRACTIVENESS a[i,j]  (form + rivalry)
+    # 2–3. DISTANCES AND ATTRACTIVENESS (form + rivalry)
     # ============================================================
-    rivalry = {(i, j): 0.0 for i in team_ids for j in team_ids if i != j}
-    for _, r in riv_df.iterrows():
-        rivalry[(r.team_a, r.team_b)] = float(r.intensity)
-        rivalry[(r.team_b, r.team_a)] = float(r.intensity)
-
-    max_wrr = max(wrr[t] for t in team_ids)
-    W_FORM, W_RIV = 1.0, 2.0
-    a = {}
-    for i in team_ids:
-        for j in team_ids:
-            if i == j:
-                continue
-            form_score = (wrr[i] + wrr[j]) / (2 * max_wrr)
-            a[i, j] = W_FORM * form_score + W_RIV * (rivalry[i, j] / 10.0)
+    base_scores, rivalry, dist = matchup_metrics(teams_df, riv_df)
+    a = fixture_attractiveness(base_scores, rounds, matchup_weights_csv)
 
     # ============================================================
     # 4. MODEL
     # ============================================================
+    import gurobipy as gp
+    from gurobipy import GRB
+
     m = gp.Model("SoccerScheduling_Max")
-    m.Params.TimeLimit = 300
+    m.Params.TimeLimit = time_limit
     m.Params.MIPGap    = 0.01
 
-    # Core: x[i,j,k] = 1 if team i hosts j in round k
-    x = m.addVars(
-        [(i, j, k) for i in team_ids for j in team_ids if i != j for k in rounds],
-        vtype=GRB.BINARY, name="x"
-    )
-
-    # ============================================================
-    # 5. AUXILIARY VARIABLES  ( y, z, t)
-    # ============================================================
-    # y[i,k] = consec_home[i,k] = 1 if i plays at home in BOTH k and k+1
-    # z[i,k] = consec_away[i,k] = 1 if i plays away in BOTH k and k+1
-    consec_home = m.addVars(
-        [(i, k) for i in team_ids for k in rounds if k + 1 in rounds],
-        vtype=GRB.BINARY, name="y_consec_home"
-    )
-    consec_away = m.addVars(
-        [(i, k) for i in team_ids for k in rounds if k + 1 in rounds],
-        vtype=GRB.BINARY, name="z_consec_away"
-    )
-
-    # t[i,j,k] = travel distance incurred when i hosts j in round k
-    # (continuous, non-negative; zero if match not played)
-    t = m.addVars(
-        [(i, j, k) for i in team_ids for j in team_ids if i != j for k in rounds],
-        lb=0.0, vtype=GRB.CONTINUOUS, name="t"
-    )
-
-    # ============================================================
-    # 6. CORE CONSTRAINTS
-    # ============================================================
-    # (C1) Each team plays exactly once per round
-    for i in team_ids:
-        for k in rounds:
-            m.addConstr(
-                gp.quicksum(x[i, j, k] + x[j, i, k]
-                            for j in team_ids if j != i) == 1,
-                name=f"one_match_{i}_{k}")
-
-    # (C2) Each ordered pair (i home, j away) exactly once
-    for i in team_ids:
-        for j in team_ids:
-            if i != j:
-                m.addConstr(
-                    gp.quicksum(x[i, j, k] for k in rounds) == 1,
-                    name=f"pair_{i}_{j}")
-
-    # (C3) Security: same-city teams cannot both be home in same round
-    city_groups = teams_df.groupby("city")["team_id"].apply(list).to_dict()
-    for city, members in city_groups.items():
-        if len(members) > 1:
-            for k in rounds:
-                m.addConstr(
-                    gp.quicksum(x[i, j, k]
-                                for i in members
-                                for j in team_ids if j != i) <= 1,
-                    name=f"security_{city}_{k}")
-
-    # (C4) Cash-flow: at least one home game in any 3 consecutive rounds
-    for i in team_ids:
-        for k in rounds:
-            window = [k, k + 1, k + 2]
-            if all(w in rounds for w in window):
-                m.addConstr(
-                    gp.quicksum(x[i, j, w]
-                                for j in team_ids if j != i
-                                for w in window) >= 1,
-                    name=f"cashflow_{i}_{k}")
-
-    # (C5) Avoid back-to-back vs top-K (by last season placement)
-    TOP_K = 3
-    top_tier = sorted(team_ids, key=lambda tt: placement[tt])[:TOP_K]
-    for i in team_ids:
-        if i in top_tier:
-            continue
-        for k in rounds:
-            if k + 1 in rounds:
-                this_k = gp.quicksum(x[j, i, k]   + x[i, j, k]   for j in top_tier)
-                next_k = gp.quicksum(x[j, i, k+1] + x[i, j, k+1] for j in top_tier)
-                m.addConstr(this_k + next_k <= 1, name=f"avoid_top_{i}_{k}")
-
-    # ============================================================
-    # 7. LINKING CONSTRAINTS FOR y, z, t
-    # ============================================================
-    # Home indicator per (i,k)
-    home_now   = lambda i, k: gp.quicksum(x[i, j, k] for j in team_ids if j != i)
-    away_now   = lambda i, k: gp.quicksum(x[j, i, k] for j in team_ids if j != i)
-
-    # y[i,k] = 1  ⇔  i home in k AND i home in k+1
-    for i in team_ids:
-        for k in rounds:
-            if k + 1 in rounds:
-                m.addConstr(consec_home[i, k] <= home_now(i, k),
-                            name=f"consec_home_first_{i}_{k}")
-                m.addConstr(consec_home[i, k] <= home_now(i, k + 1),
-                            name=f"consec_home_next_{i}_{k}")
-                m.addConstr(consec_home[i, k] >= home_now(i, k) + home_now(i, k + 1) - 1,
-                            name=f"consec_home_both_{i}_{k}")
-
-    # z[i,k] = 1  ⇔  i away in k AND i away in k+1
-    for i in team_ids:
-        for k in rounds:
-            if k + 1 in rounds:
-                m.addConstr(consec_away[i, k] <= away_now(i, k),
-                            name=f"consec_away_first_{i}_{k}")
-                m.addConstr(consec_away[i, k] <= away_now(i, k + 1),
-                            name=f"consec_away_next_{i}_{k}")
-                m.addConstr(consec_away[i, k] >= away_now(i, k) + away_now(i, k + 1) - 1,
-                            name=f"consec_away_both_{i}_{k}")
-
-    # t[i,j,k] >= dist[i,j] * x[i,j,k]   (pay distance when the match is played)
-    # Since we MINIMIZE the penalty (i.e. subtract lam*t), and t is continuous >= 0,
-    # the solver will drive t to the smallest feasible value → t = dist[i,j]*x[i,j,k].
-    for i in team_ids:
-        for j in team_ids:
-            if i != j:
-                for k in rounds:
-                    m.addConstr(t[i, j, k] >= dist[i, j] * x[i, j, k],
-                                name=f"travel_link_{i}_{j}_{k}")
+    x, consec_home, consec_away = add_schedule_constraints(m, teams_df, rounds, top_k=TOP_K)
 
     # ============================================================
     # 8. OBJECTIVE
     # ============================================================
-    # Weights
+    attractiveness = x.prod(a)
 
-    # matches user-side value to actual weight for model to use
-    travel_weight_mappings = {1: 0.0005, 2: 0.0006, 3: 0.0007, 4: 0.0008, 5: 0.0009, 6: 0.001, 7: 0.0011, 
-                              8: 0.0012, 9: 0.0013, 10: 0.0014, 11: 0.0015}
-
-    # weights between 3-5 from user side, no need to perform conversion
-    P_AWAY    = away_split_weight      # P: penalty per consecutive same-venue sequence
-
-    LAMBDA    = travel_weight_mappings[travel_split_weight]    # λ: weight on travel distance
-    # (λ is small because distances are in km, whereas a-values are O(1) and
-    #  consec counts are small integers. Tune per your report.)
-
-    print("TRAVEL WEIGHT!!", LAMBDA)
-    attractiveness = gp.quicksum(
-        a[i, j] * x[i, j, k]
-        for i in team_ids for j in team_ids if i != j for k in rounds
-    )
-
-    consec_penalty = gp.quicksum(
-        consec_home[i, k] + consec_away[i, k]
-        for i in team_ids for k in rounds if k + 1 in rounds
-    )
-
-    travel = gp.quicksum(
-        t[i, j, k]
-        for i in team_ids for j in team_ids if i != j for k in rounds
-    )
+    consec_penalty = consec_home.sum() + consec_away.sum()
 
     m.setObjective(
-        attractiveness - P_AWAY * consec_penalty - LAMBDA * travel,
+        attractiveness - P_AWAY * consec_penalty,
         GRB.MAXIMIZE)
 
     # ============================================================
     # 9. SOLVE
     # ============================================================
+    if initial_fixtures is not None:
+        initial_fixtures = set(initial_fixtures)
+        for key, fixture in x.items():
+            fixture.Start = int(key in initial_fixtures)
     m.optimize()
     if m.Status == GRB.INF_OR_UNBD:
         m.Params.DualReductions = 0
@@ -342,31 +339,16 @@ def model(away_split_weight, travel_split_weight):
     if m.Status == GRB.INFEASIBLE:
         report_infeasibility(m, n, len(rounds))
     elif m.Status in (GRB.OPTIMAL, GRB.TIME_LIMIT, GRB.SUBOPTIMAL) and m.SolCount:
-        attract_val = sum(a[i, j] * x[i, j, k].X
-                        for i in team_ids for j in team_ids if i != j
-                        for k in rounds)
-        travel_val  = sum(t[i, j, k].X
-                        for i in team_ids for j in team_ids if i != j
-                        for k in rounds)
+        fixtures = [(i, j, k) for i, j, k in x if x[i, j, k].X > 0.5]
+        attract_val = sum(a[fixture] for fixture in fixtures)
+        home_venues, venue_names, venue_distances = stadium_metrics(teams_df)
+        legs = route_legs(fixtures, rounds, names, home_venues, venue_names, venue_distances)
+        travel_val = legs["distance_km"].sum()
 
-        sched = []
-        for k in rounds:
-            for i in team_ids:
-                for j in team_ids:
-                    if i != j and x[i, j, k].X > 0.5:
-                        sched.append({
-                            "round": k,
-                            "home": names[i],
-                            "away": names[j],
-                            "attractiveness": round(a[i, j], 3),
-                            "rivalry": rivalry[i, j],
-                            "distance_km": round(dist[i, j], 1),
-                        })
-
-        result_file = "schedule_output_" + str(P_AWAY) + '_' + str(LAMBDA) + '.csv' 
-        RESULT_FILE_PATH = RESULTS_FOLDER / result_file
-        out = pd.DataFrame(sched).sort_values(["round", "home"])
-        out.to_csv(RESULT_FILE_PATH, index=False)
+        suffix = f"{P_AWAY}.csv"
+        RESULTS_FOLDER.mkdir(parents=True, exist_ok=True)
+        out = schedule_table(fixtures, names, a, rivalry, dist)
+        out.to_csv(RESULTS_FOLDER / f"schedule_output_{suffix}", index=False)
 
         sequences = pd.DataFrame([
             {
@@ -385,56 +367,60 @@ def model(away_split_weight, travel_split_weight):
             objective_terms=[
                 ("Attractiveness", attract_val, ""),
                 ("Consecutive penalty", -P_AWAY * sequence_count, f"({sequence_count:.0f} pairs)"),
-                ("Travel penalty", -LAMBDA * travel_val, f"({travel_val:,.0f} km)"),
             ],
         )
+        leg_labels = {
+            "home_to_first": "Home to first (km)",
+            "between_rounds": "Between rounds (km)",
+            "last_to_home": "Last to home (km)",
+        }
+        route_summary = (
+            legs.groupby(["team", "leg"])["distance_km"].sum().unstack()
+            .reindex(columns=leg_labels, fill_value=0).rename(columns=leg_labels)
+        )
+        route_summary["Total (km)"] = route_summary.sum(axis=1)
+        print("\nSeason route by team")
+        print(route_summary.to_string(float_format="{:,.1f}".format))
+        print(f"Season route total {travel_val:,.1f} km")
     else:
         print(f"No solution found. Gurobi status = {m.Status}")
 
-
-if __name__ == "__main__":
-    # Weights that can be inputted to the model
-    # 1 -- Away Split Weight: 3, 4, 5
-    # Travel Weight: 1-11
-
+def batch1(*, matchup_weights_csv=None):
     print('Batch #1')
-    model(3,1)
-    model(3,2)
-    model(3,3)
-    model(3,4)
-    model(3,5)
-    model(3,6)
-    model(3,7)
-    model(3,8)
-    model(3,9)
-    model(3,10)
-    model(3,11)
+    model(3, matchup_weights_csv=matchup_weights_csv)
     print('Batch #1 Complete!! ====================================')
 
+def batch2(*, matchup_weights_csv=None):
+
     print('Batch #2')
-    model(4,1)
-    model(4,2)
-    model(4,3)
-    model(4,4)
-    model(4,5)
-    model(4,6)
-    model(4,7)
-    model(4,8)
-    model(4,9)
-    model(4,10)
-    model(4,11)
+    model(4, matchup_weights_csv=matchup_weights_csv)
     print('Batch #2 Complete!! ====================================')
 
+def batch3(*, matchup_weights_csv=None):
     print('Batch #3')
-    model(5,1)
-    model(5,2)
-    model(5,3)
-    model(5,4)
-    model(5,5)
-    model(5,6)
-    model(5,7)
-    model(5,8)
-    model(5,9)
-    model(5,10)
-    model(5,11)
+    model(5, matchup_weights_csv=matchup_weights_csv)
     print('Batch #3 Complete!! ====================================')
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description="Generate all five-team prototype schedules by default.")
+    batches = {3: batch1, 4: batch2, 5: batch3}
+    parser.add_argument("--full-league", action="store_true", help="Run the 16-team optimizer")
+    parser.add_argument("--away-split-weight", type=int, choices=batches, help="Run the full league with this penalty")
+    parser.add_argument("--matchup-weights", type=Path, help="Run the full league with matchup multipliers from this CSV")
+    args = parser.parse_args(argv)
+    if args.full_league or args.away_split_weight is not None or args.matchup_weights is not None:
+        try:
+            batches[args.away_split_weight or 3](matchup_weights_csv=args.matchup_weights)
+        except MatchupWeightsError as error:
+            parser.error(str(error))
+    else:
+        from precompute_five_team import OUTPUT_DIR, precompute
+
+        try:
+            precompute(OUTPUT_DIR)
+        except (OSError, ValueError) as error:
+            parser.error(str(error))
+
+
+if __name__ == "__main__":
+    main()
