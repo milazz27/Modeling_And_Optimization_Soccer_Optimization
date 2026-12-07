@@ -14,12 +14,9 @@ All decision variables are binary. The streak variables cover the four transitio
 
 Maximize fixture attractiveness and host preference, minus the penalty for consecutive home or away matches.
 
-$$
-\max \quad
+$$\max \quad
 \sum_{i\ne j,\,k} \bigl[b_{ij}+\eta(q_i-q_j)\bigr]x_{ijk}
--
-P\sum_{i,\,k=1}^{4}(y_{ik}+z_{ik}).
-$$
+- P\sum_{i,\,k=1}^{4}(y_{ik}+z_{ik}).$$
 
 - $b_{ij}$ adds the two teams' average normalized recent form, average normalized rank points, and $0.2$ times the rivalry score. The Colo-Colo–Universidad de Chile rivalry scores 5. Every other pairing scores 1.
 - $q_i$ is the average of team $i$'s normalized recent form and rank points. The host-preference weight $\eta$ rewards the higher-appeal team for hosting.
