@@ -1,4 +1,6 @@
-"""Solve the six-team 2025 single round robin with Gurobi."""
+"""
+Solve the six-team 2025 single round robin with Gurobi
+"""
 
 import argparse
 from contextlib import nullcontext

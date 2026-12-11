@@ -17,10 +17,6 @@
 ### Elements
 - **Title**
   - On the upper left in title font, says "An Optimal Match Scheduler"
-- **Timeline Year Selector**
-  - On the upper Right
-  - contains options for 2021-2025
-  - below and small italics says: "explore optimal schedules..."
 - **User Inputted Weights Selector**
   - weight for travel distance
   - importance of home/away game split
